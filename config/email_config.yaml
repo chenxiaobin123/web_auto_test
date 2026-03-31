@@ -1,0 +1,11 @@
+# 邮件配置
+smtp:
+  server: "smtp.qq.com"          # QQ邮箱SMTP服务器
+  port: 465                      # QQ邮箱SMTP端口（SSL）
+  username: "920002459@qq.com"    # 您的QQ邮箱地址
+  password: "gakywwnblpchbbgj"  # QQ邮箱授权码（非登录密码）
+
+email:
+  from: "920002459@qq.com"        # 发件人邮箱（与username一致）
+  to: ["920002459@qq.com"]  # 收件人邮箱列表
+  subject: "Web自动化测试报告"    # 邮件主题

@@ -1,0 +1,553 @@
+# 全局配置文件 - 支持多环境配置
+# 默认使用预发环境，可通过 --env 参数或 TEST_ENV 环境变量切换
+# 使用方法：
+# - 运行预发环境：python -m pytest tests/xxx.py -v -s
+# - 运行正式环境：python -m pytest tests/xxx.py -v -s --env=production
+# - 或设置环境变量：set TEST_ENV=production && python -m pytest tests/xxx.py -v -s
+
+# 环境配置
+environments:
+  # 预发环境配置（当前配置）
+  staging:
+    # 基础配置
+    base_url: "https://erpdm.jinsubao.cn/user/login"  # 预发环境登录页面URL
+    browser: "chrome"  # 使用的浏览器类型：chrome/firefox/edge
+    headless: false  # 是否使用无头模式（true=不显示浏览器窗口，false=显示浏览器窗口）
+    implicit_wait: 10  # 隐式等待时间（秒）：查找元素时的最长等待时间
+
+    # 测试数据配置
+    test_data:
+      # 登录用户配置
+      login:
+        # 有权限用户：有电子签章权限，可以操作提货、发货委托书等功能
+        valid_user:
+          phone: "18016788526"  # 有权限用户的手机号
+          password: "x9245733"  # 有权限用户的密码
+
+        # 无权限用户：没有电子签章权限，用于测试权限校验
+        no_perm_user:
+          phone: "18016788533"  # 无权限用户的手机号
+          password: "x9245733"  # 无权限用户的密码
+
+        # 无效用户：用于测试登录失败的场景
+        invalid_user:
+          # 手机号错误的用户
+          invalid_phone:
+            phone: "13899990000"  # 错误的手机号
+            password: "随便填123"  # 任意密码
+          # 密码错误的用户
+          invalid_password:
+            phone: "18016788526"  # 正确的手机号
+            password: "wrong123"  # 错误的密码
+
+        # 销售计划相关配置
+        sales_plan:
+          target_plan_no: "XJ232601200001"  # 目标销售计划编号
+          removed_salesman: "已移除-王五"  # 已移除的业务员名称
+          removed_creator: "已移除-赵六"  # 已移除的创建人名称
+
+      # 销售计划操作测试数据（test_sales_plan_operation.py）
+      sales_plan_operation:
+        star_plan_no: "XJ232601210006"  # 用于测试星标功能的计划编号（未星标）
+        starred_plan_no: "XJ232511270003"  # 用于测试取消星标的计划编号（已星标）
+        copy_plan_no: "XJ232601210004"  # 用于测试复制功能的计划编号
+        editable_plan_no: "XJ232601200001"  # 用于测试编辑功能的计划编号
+        completed_plan_no: "XJ232511270003"  # 已完成状态的计划编号
+        all_delivered_plan_no: "XJ232511270005"  # 全部发货状态的计划编号
+        pending_delivery_plan_no: "XJ232601210002"  # 待发货状态的计划编号
+        deposit_paid_plan_no: "XJ232601200001"  # 已付定金状态的计划编号
+        deposit_unpaid_plan_no: "XJ232601210001"  # 未付定金状态的计划编号
+        canceled_plan_no: "XJ232511270002"  # 已取消状态的计划编号
+
+      # 销售计划创建子单测试数据（test_sales_plan_create_sub_order.py）
+      sales_plan_create_sub_order:
+        create_sub_order_plan_no: "XJ232601260005"  # 用于创建子单的计划编号
+        trade_type: "期货"  # 交易类型
+        category: "PP"  # 品类
+        discount_price: "100.00"  # 优惠价格
+        undelivered_quantity: "10.000"  # 未发货数量
+        product_name: "LLDPE 任交 (福联7042、华星7042、浙石化7042)"  # 产品名称
+        quantity_validation_plan_no: "XJ232601260005"  # 用于数量验证的计划编号
+        validation_undelivered_quantity: "3"  # 验证用的未发货数量
+        quantity_deduction_plan_no: "XJ232601260005"  # 用于数量扣减的计划编号
+        deduction_undelivered_quantity: "1"  # 扣减用的未发货数量
+        sub_order_quantity: "0.5"  # 子单数量
+        brand: "pp"  # 品牌
+        manufacturer: "福建金塑宝"  # 厂家
+        contact: "测试"  # 联系人
+        phone: "18016788522"  # 联系电话
+        unmodifiable_fields_plan_no: "XJ232601260005"  # 用于测试不可修改字段的计划编号
+        future_trade_type: "期货"  # 期货交易类型
+
+      # AI智能录单测试数据（test_ai_intelligent_add_page.py）
+      ai_intelligent_add:
+        valid_order_info: |  # AI智能录单时输入的有效订单信息
+          采购日期: 2026.02.12
+          产品信息: 27.625吨 宁波华泰LLDPE 7042 = 6888 现货
+          是否含税: 含税
+          付款方式: 定金+款到, 定金2万, 15号前结清
+          交货时间: 02.20号开单, 02.23号配送
+          交货地址: 福建省厦门市思明区xxx地址
+          客户名称: 福建金塑宝科技有限公司-贸易
+          联系方式: 张嘻嘻/18016788522
+          业务员: 修改个人信息2
+          备注: 三米长的车
+        invalid_order_info: |  # AI智能录单时输入的无效订单信息（无关键字段）
+          这是一段完全无关的文字，没有任何订单关键字段
+        price_calculation_data:  # 总价计算测试数据
+          quantity: "10"
+          unit_price: "6888"
+          expected_total: "68880"
+        form_validation:  # 表单验证测试数据
+          required_field_error: "请完善必填项"
+          negative_quantity: "-10"
+          excess_decimal_quantity: "10.1234"
+          valid_quantity: "10.123"
+          negative_price: "-100"
+          excess_decimal_price: "100.123"
+          valid_price: "100.12"
+          phone_required_error: "此项必填"
+
+      # 采购订单文件重命名测试数据（test_purchase_order_file_rename.py）
+      purchase_order_file_rename:
+        order_number: "PO232602090002"  # 采购订单编号
+        long_filename: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"  # 超长文件名（测试字符数限制）
+        valid_filename: "测试文件重命名20260226"  # 有效的文件名
+        test_filename: "新文件名"  # 测试用的新文件名
+
+      # 在线签章测试数据（test_online_sign.py）
+      online_sign:
+        filter_order_no: "PO232511120001"  # 用于筛选测试的订单编号
+        filter_filename: "深圳魔方科技有限公司_20251111"  # 用于筛选测试的文件名
+        recognize_fail_order_no: "SO232601210005"  # 识别失败的订单编号
+        recognize_success_order_no: "SO232601210004"  # 识别成功的订单编号
+        normal_upload_order_no: "SO232601210003"  # 正常上传的订单编号
+
+      # 销售计划详情操作测试数据（test_sales_plan_detail_operation.py）
+      sales_plan_detail_operation:
+        test_plans:  # 不同状态的测试计划编号
+          not_started: "XJ232601260005"  # 未开始状态的计划编号
+          in_progress: "XJ232601200001"  # 进行中状态的计划编号
+          completed: "XJ232512010001"  # 已完成状态的计划编号
+          cancelled: "XJ232511270002"  # 已取消状态的计划编号
+          to_be_delivered: "XJ232512030003"  # 待发货状态的计划编号
+          deposit_not_paid: "XJ232601210002"  # 未付定金状态的计划编号
+          deposit_unpaid: "XJ232511280001"  # 未付定金状态的计划编号
+          deposit_paid: "XJ232511290002"  # 已付定金状态的计划编号
+        cancel_reason: "测试取消计划"  # 取消计划时的原因
+
+      # 提货委托书测试数据（test_pickup_authorization.py）
+      pickup_authorization:
+        test_order_no: "SO232601210002"  # 主要测试用的提货订单编号
+        special_order_no: "SO232511280003"  # 特殊订单编号（用于前置条件校验）
+        filter_orders:  # 用于测试上传提货委托书入口显示控制的订单列表
+          - order_no: "SO232510140001"  # 订单A：E管家订单，节点未开始，物流状态待提货（应显示上传按钮）
+            name: "订单A"
+            expected_display: true  # 预期是否显示上传按钮
+          - order_no: "SO232510100002"  # 订单B：E管家订单，节点进行中，物流状态已全部提货（不应显示上传按钮）
+            name: "订单B"
+            expected_display: false  # 预期是否显示上传按钮
+          - order_no: "12000066329"  # 订单C：非E管家订单（不应显示上传按钮）
+            name: "订单C"
+            expected_display: false  # 预期是否显示上传按钮
+
+      # 发货委托书测试数据（test_ship_authorization.py）
+      ship_authorization:
+        no_perm_order_no: "SO232601210004"  # 无权限用户测试用的订单编号
+        normal_order_no: "SO232602020005"  # 正常测试用的订单编号
+        valid_order_no: "SO232601210005"  # 有权限用户测试用的订单编号
+        delete_order_no: "SO232603170001"  # 用于删除测试的订单编号
+        special_order_no: "SO232602020005"  # 已全部发货订单（用于前置条件校验）
+        filter_orders:  # 用于测试上传发货委托书入口显示控制的订单列表
+          - order_no: "SO232602270001"  # 订单A：应显示上传按钮
+            name: "订单A"
+            expected_display: true  # 预期是否显示上传按钮
+          - order_no: "SO232602100005"  # 订单B：不应显示上传按钮
+            name: "订单B"
+            expected_display: false  # 预期是否显示上传按钮
+
+      # 销售订单编辑测试数据（test_sales_order_edit.py）
+      sales_order:
+        edit:
+          not_started_order_no: "SO232602020005"  # 未开始订单
+          in_progress_order_no: "SO232602020006"  # 进行中订单
+          completed_order_no: "SO232601210003"  # 已完成订单
+          cancelled_order_no: "SO232511290001"  # 已取消订单
+          paid_order_no: "SO232602020006"  # 已支付订单
+          invoiced_order_no: "SO232602020006"  # 已开票订单
+
+      # 采购批量生成测试数据（test_purchase_batch_generate.py）
+      purchase_batch_generate:
+          product_name_for_merge: "中煤榆林"  # 用于拖拽合并测试的商品名称
+
+      # 销售计划筛选测试数据（test_sales_plan_filter.py）
+      sales_plan_filter:
+        target_plan_no: "XJ232601220001"  # 测试用的计划编号（精确查询）
+        customer_keyword: "福建"  # 客户名称模糊搜索关键字
+        plan_status_list: ["未开始", "进行中", "已完成", "已取消"]  # 计划状态列表
+        top_filter_config:
+          "全部": {"skip_check": true}  # 全部：跳过自定义验证
+          "期货": {"check_field": "销售类型", "expected_value": "期货"}  # 期货：验证销售类型
+          "现货": {"check_field": "销售类型", "expected_value": "现货"}  # 现货：验证销售类型
+          "我的星标": {"check_field": "星标", "expected_value": "★"}  # 我的星标：验证星标
+
+      # 新增计划测试数据（test_add_plan_page.py）
+      add_plan:
+        salesman_required_error: "业务员为必填项"  # 业务员必填错误提示
+        trade_type_required_error: "交易方式为必填项"  # 交易方式必填错误提示
+        default_trade_type: "期货"  # 默认交易方式
+        trade_type_options: ["期货", "现货"]  # 交易方式选项
+        customer_required_error: "客户名称为必填项"  # 客户名称必填错误提示
+        futures_quantity_min_value: "0.001"  # 期货销售吨数最小值
+        deposit_required_error: "定金为必填项"  # 定金必填错误提示
+        total_price: "10000"  # 总价
+        deposit_max_percent: 85  # 定金最大百分比
+        exceed_deposit: "8001"  # 超过最大百分比的定金
+        deposit_exceed_error: "定金总额不可超过销售总价的 80%"  # 定金超限错误提示
+        other_modules: ["档案管理", "物流管理", "费用管理"]  # 其他模块列表
+
+      # 采销关联列表测试数据（test_purchase_sales_relation_list.py）
+      purchase_sales_relation_list:
+        pagination_size: "100"  # 分页大小
+        max_selection: 50  # 最大选择数量
+        payment_status_tabs: ["未收款", "未结清", "已收款"]  # 支付状态tab
+        cancelled_order_no: "SO232511290001"  # 已取消订单号
+        multi_product_order_no: "SO232601070001"  # 多商品订单号
+        tonnage_order_no: "SO232601210001"  # 吨数验证订单号
+        expected_tonnage:
+          associated: "25.000"  # 已关联吨数
+          unassociated: "75.000"  # 未关联吨数
+        price_priority_order_no: "SO232603300001"  # 优惠后单价测试订单号
+        expected_discounted_price: "5000"  # 预期优惠后单价
+        total_price_order_no: "SO232603100002"  # 销售总价测试订单号
+        expected_total_price: "99"  # 预期销售总价
+
+      # 采销关联筛选测试数据（test_purchase_sales_relation_filter.py）
+      purchase_sales_relation_filter:
+        test_orders:
+          valid_order_no: "SO232509040007"  # 有效订单编号
+          customer_name_keyword: "福建"  # 客户名称模糊搜索关键字
+          product_name_keyword: "中煤榆林"  # 商品名称模糊搜索关键字
+        payment_methods: ["全部", "款到发货", "定金+货到付款", "定金+尾款", "货到付款"]  # 付款方式下拉选项
+        payment_statuses:
+          status1: "未收款"  # 支付状态1
+          status2: "未结清"  # 支付状态2
+        logistics_statuses:
+          status1: "待发货"  # 物流状态1
+          status2: "已部分发货"  # 物流状态2
+
+      # 预约演示测试数据（test_reservation.py）
+      reservation:
+        test_data:
+          - ["", "测试联系人", "13800138000", "测试需求", "请输入企业名称", "企业名称为空校验"]
+          - ["金塑测试企业", "测试联系人", "13800138000", "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 500, "需求描述字数限制"]
+          - ["金塑测试企业", "测试联系人", "13800138000", "演示订单管理功能", "提交成功", "预约演示提交成功"]
+
+      # 成员与部门测试数据（test_department_management.py）
+      department_management:
+        test_dept_name: "测试部门-自动化"  # 测试用的部门名称，用于创建、编辑等操作
+        test_parent_dept_name: "测试部门-自动化"  # 测试用的父部门名称，用于添加子部门时的上级部门
+        test_sub_dept_name: "测试子部门-自动化"  # 测试用的子部门名称，用于验证子部门创建
+        test_new_dept_name: "测试部门-自动化"  # 测试用的新部门名称，用于部门编辑操作
+        test_move_dept_name: "测试部门-移动"  # 测试用的部门名称，用于部门移动操作
+        test_leader_dept_name: "测试部门-负责人"  # 测试用的部门名称，用于设置和变更部门负责人
+        test_leader_name: "修改个人信息2"  # 测试用的负责人名称，用于设置部门负责人
+        test_new_leader_name: "修改个人信息3"  # 测试用的新负责人名称，用于变更部门负责人
+        default_parent_dept: "测试部门-自动化"  # 默认的父部门，用于添加子部门时的默认上级部门
+        # 成员编辑测试数据
+        test_member_dept_name: "测试部门-自动化"  # 成员所属的测试部门
+        test_member_old_name: "测试223"  # 测试用的成员原名称，用于成员编辑操作
+        test_member_new_name: "测试223-编辑"  # 测试用的成员新名称，用于成员编辑操作
+        test_member_backup_name: "测试部门交接23"  # 测试用的备份成员名称，用于数据交接
+        test_member_backup_new_name: "测试部门交接23-编辑"  # 测试用的备份成员新名称，用于成员编辑操作
+        test_member_avatar_name: "eg修改个人信息2"  # 测试用的成员名称，用于头像上传测试
+
+  # 正式环境配置（请在此处填写正式环境的配置）
+  production:
+    # 基础配置
+    base_url: "https://eom.jinsubao.cn/user/login"  # 正式环境登录页面URL
+    browser: "chrome"  # 使用的浏览器类型：chrome/firefox/edge
+    headless: false  # 是否使用无头模式
+    implicit_wait: 10  # 隐式等待时间（秒）
+
+    # 测试数据配置（请填写正式环境对应的数据）
+    test_data:
+      # 登录用户配置
+      login:
+        # 有权限用户：有电子签章权限
+        valid_user:
+          phone: "18016788526"  # 正式环境有权限用户的手机号
+          password: "x9245733"  # 正式环境有权限用户的密码
+
+        # 无权限用户：没有电子签章权限
+        no_perm_user:
+          phone: "17679907492"  # 正式环境无权限用户的手机号
+          password: "x9245733"  # 正式环境无权限用户的密码
+
+        # 无效用户：用于测试登录失败的场景
+        invalid_user:
+          # 手机号错误的用户
+          invalid_phone:
+            phone: "13899990000"  # 错误的手机号
+            password: "随便填123"  # 任意密码
+          # 密码错误的用户
+          invalid_password:
+            phone: "18016788526"  # 正确的手机号
+            password: "wrong123"  # 错误的密码
+
+        # 销售计划相关配置
+        sales_plan:
+          target_plan_no: "XJ62511290001"  # 正式环境目标销售计划编号
+          removed_salesman: "正式环境已移除业务员"  # 正式环境已移除的业务员名称
+          removed_creator: "正式环境已移除创建人"  # 正式环境已移除的创建人名称
+
+      # 销售计划操作测试数据（请填写正式环境对应的数据）
+      sales_plan_operation:
+        star_plan_no: "XJ62511290002"  # 用于测试星标功能的计划编号
+        starred_plan_no: "XJ62511290003"  # 用于测试取消星标的计划编号
+        copy_plan_no: "XJ62511290007"  # 用于测试复制功能的计划编号
+        editable_plan_no: "XJ62511290012"  # 用于测试编辑功能的计划编号
+        completed_plan_no: "XJ62511290004"  # 已完成状态的计划编号
+        all_delivered_plan_no: "XJ62511290008"  # 全部发货状态的计划编号
+        pending_delivery_plan_no: "XJ62511290009"  # 待发货状态的计划编号
+        deposit_paid_plan_no: "XJ62511290013"  # 已付定金状态的计划编号
+        deposit_unpaid_plan_no: "XJ62511290009"  # 未付定金状态的计划编号
+        canceled_plan_no: "XJ62511290005"  # 已取消状态的计划编号
+
+      # 销售计划创建子单测试数据（请填写正式环境对应的数据）
+      sales_plan_create_sub_order:
+        create_sub_order_plan_no: "XJ62603050001"  # 用于创建子单的计划编号
+        trade_type: "期货"  # 交易类型
+        category: "PP"  # 品类
+        discount_price: "100.00"  # 优惠价格
+        undelivered_quantity: "10.000"  # 未发货数量
+        product_name: "LLDPE 任交 (福联7042、华星7042、浙石化7042)"  # 产品名称
+        quantity_validation_plan_no: "XJ62603050001"  # 用于数量验证的计划编号
+        validation_undelivered_quantity: "3"  # 验证用的未发货数量
+        quantity_deduction_plan_no: "XJ62603050001"  # 用于数量扣减的计划编号
+        deduction_undelivered_quantity: "1"  # 扣减用的未发货数量
+        sub_order_quantity: "0.5"  # 子单数量
+        brand: "pp"  # 品牌
+        manufacturer: "福建金塑宝"  # 厂家
+        contact: "测试"  # 联系人
+        phone: "18016788533"  # 联系电话
+        unmodifiable_fields_plan_no: "XJ62603050001"  # 用于测试不可修改字段的计划编号
+        future_trade_type: "期货"  # 期货交易类型
+
+      # AI智能录单测试数据（请填写正式环境对应的数据）
+      ai_intelligent_add:
+        valid_order_info: |  # AI智能录单时输入的有效订单信息
+          采购日期: 2026.02.12
+          产品信息: 27.625吨 宁波华泰LLDPE 7042 = 6888 现货
+          是否含税: 含税
+          付款方式: 定金+款到, 定金2万, 15号前结清
+          交货时间: 02.20号开单, 02.23号配送
+          交货地址: 福建省厦门市思明区xxx地址
+          客户名称: 福建金塑宝科技有限公司-贸易
+          联系方式: 张嘻嘻/18016788522
+          业务员: 测试斌22
+          备注: 三米长的车
+        invalid_order_info: |  # AI智能录单时输入的无效订单信息（无关键字段）
+          这是一段完全无关的文字，没有任何订单关键字段
+        price_calculation_data:  # 总价计算测试数据
+          quantity: "10"
+          unit_price: "6888"
+          expected_total: "68880"
+        form_validation:  # 表单验证测试数据
+          required_field_error: "请完善必填项"
+          negative_quantity: "-10"
+          excess_decimal_quantity: "10.1234"
+          valid_quantity: "10.123"
+          negative_price: "-100"
+          excess_decimal_price: "100.123"
+          valid_price: "100.12"
+          phone_required_error: "此项必填"
+
+      # 采购订单文件重命名测试数据（请填写正式环境对应的数据）
+      purchase_order_file_rename:
+        order_number: "PO62601080004"  # 正式环境采购订单编号
+        long_filename: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"  # 超长文件名
+        valid_filename: "测试文件重命名20260226"  # 有效的文件名
+        test_filename: "新文件名"  # 测试用的新文件名
+
+      # 在线签章测试数据（请填写正式环境对应的数据）
+      online_sign:
+        filter_order_no: "PO62511140002"  # 用于筛选测试的订单编号
+        filter_filename: "深圳魔方科技有限公司_20251111"  # 用于筛选测试的文件名
+        recognize_fail_order_no: "SO62602050021"  # 识别失败的订单编号
+        recognize_success_order_no: "SO62602050017"  # 识别成功的订单编号
+        normal_upload_order_no: "SO62512080003"  # 正常上传的订单编号
+
+      # 销售计划详情操作测试数据（请填写正式环境对应的数据）
+      sales_plan_detail_operation:
+        test_plans:  # 不同状态的测试计划编号
+          not_started: "XJ62511290001"  # 未开始状态的计划编号
+          in_progress: "XJ62511290008"  # 进行中状态的计划编号
+          completed: "XJ62511290004"  # 已完成状态的计划编号
+          cancelled: "XJ62511290005"  # 已取消状态的计划编号
+          to_be_delivered: "XJ62511290002"  # 待发货状态的计划编号
+          deposit_not_paid: "XJ62511290007"  # 未付定金状态的计划编号
+          deposit_unpaid: "XJ62601200002"  # 未结清定金状态的计划编号
+          deposit_paid: "XJ62511290012"  # 已付定金状态的计划编号
+        cancel_reason: "测试取消计划"  # 取消计划时的原因
+
+      # 提货委托书测试数据（请填写正式环境对应的数据）
+      pickup_authorization:
+        test_order_no: "SO62602050020"  # 主要测试用的提货订单编号
+        special_order_no: "SO62602050021"  # 特殊订单编号（用于前置条件校验）
+        filter_orders:  # 用于测试上传提货委托书入口显示控制的订单列表
+          - order_no: "SO62602050020"  # 订单A：应显示上传按钮
+            name: "订单A"
+            expected_display: true  # 预期是否显示上传按钮
+          - order_no: "SO62511290002"  # 订单B：不应显示上传按钮
+            name: "订单B"
+            expected_display: false  # 预期是否显示上传按钮
+          - order_no: "12000164921"  # 订单C：非E管家订单（不应显示上传按钮）
+            name: "订单C"
+            expected_display: false  # 预期是否显示上传按钮
+
+      # 发货委托书测试数据（请填写正式环境对应的数据）
+      ship_authorization:
+        no_perm_order_no: "SO62602050018"  # 无权限用户测试用的订单编号
+        normal_order_no: "SO62602050018"  # 正常测试用的订单编号
+        valid_order_no: "SO62603060005"  # 有权限用户测试用的订单编号
+        delete_order_no: "SO62603060003"  # 用于删除测试的订单编号
+        special_order_no: "SO62602050017"  # 特殊订单编号（用于前置条件校验）
+        filter_orders:  # 用于测试上传发货委托书入口显示控制的订单列表
+          - order_no: "SO62602050018"  # 订单A：应显示上传按钮
+            name: "订单A"
+            expected_display: true  # 预期是否显示上传按钮
+          - order_no: "SO62510100002"  # 订单B：不应显示上传按钮
+            name: "订单B"
+            expected_display: false  # 预期是否显示上传按钮
+
+      # 销售订单编辑测试数据（请填写正式环境对应的数据）
+      sales_order:
+        edit:
+          not_started_order_no: "SO62603110003"  # 未开始订单
+          in_progress_order_no: "SO62603110004"  # 进行中订单
+          completed_order_no: "SO62508230006"  # 已完成订单
+          cancelled_order_no: "SO62602050006"  # 已取消订单
+          paid_order_no: "SO62603060001"  # 已支付订单
+          invoiced_order_no: "SO62603060001"  # 已开票订单
+
+      # 采购批量生成测试数据（请填写正式环境对应的数据）
+      purchase_batch_generate:
+        product_name_for_merge: "美国英力士"  # 用于拖拽合并测试的商品名称
+
+      # 销售计划筛选测试数据（请填写正式环境对应的数据）
+      sales_plan_filter:
+        target_plan_no: "XJ62511290001"  # 测试用的计划编号（精确查询）
+        customer_keyword: "测试"  # 客户名称模糊搜索关键字
+        plan_status_list: ["未开始", "进行中", "已完成", "已取消"]  # 计划状态列表
+        top_filter_config:
+          "全部": {"skip_check": true}  # 全部：跳过自定义验证
+          "期货": {"check_field": "销售类型", "expected_value": "期货"}  # 期货：验证销售类型
+          "现货": {"check_field": "销售类型", "expected_value": "现货"}  # 现货：验证销售类型
+          "我的星标": {"check_field": "星标", "expected_value": "★"}  # 我的星标：验证星标
+
+      # 新增计划测试数据（请填写正式环境对应的数据）
+      add_plan:
+        salesman_required_error: "业务员为必填项"  # 业务员必填错误提示
+        trade_type_required_error: "交易方式为必填项"  # 交易方式必填错误提示
+        default_trade_type: "期货"  # 默认交易方式
+        trade_type_options: ["期货", "现货"]  # 交易方式选项
+        customer_required_error: "客户名称为必填项"  # 客户名称必填错误提示
+        futures_quantity_min_value: "0.001"  # 期货销售吨数最小值
+        deposit_required_error: "定金为必填项"  # 定金必填错误提示
+        total_price: "10000"  # 总价
+        deposit_max_percent: 85  # 定金最大百分比
+        exceed_deposit: "8001"  # 超过最大百分比的定金
+        deposit_exceed_error: "定金总额不可超过销售总价的 80%"  # 定金超限错误提示
+        other_modules: ["档案管理", "物流管理", "费用管理"]  # 其他模块列表
+
+      # 采销关联列表测试数据（请填写正式环境对应的数据）
+      purchase_sales_relation_list:
+        pagination_size: "100"  # 分页大小
+        max_selection: 50  # 最大选择数量
+        payment_status_tabs: ["未收款", "未结清", "已收款"]  # 支付状态tab
+        cancelled_order_no: "SO62602050006"  # 已取消订单号
+        multi_product_order_no: "SO62603060002"  # 多商品订单号
+        tonnage_order_no: "SO62603060003"  # 吨数验证订单号
+        expected_tonnage:
+          associated: "25.000"  # 已关联吨数
+          unassociated: "75.000"  # 未关联吨数
+        price_priority_order_no: "SO62602050018"  # 优惠后单价测试订单号
+        expected_discounted_price: "1.00"  # 预期优惠后单价
+        total_price_order_no: "SO62602050018"  # 销售总价测试订单号
+        expected_total_price: "1.00"  # 预期销售总价
+
+      # 采销关联筛选测试数据（请填写正式环境对应的数据）
+      purchase_sales_relation_filter:
+        test_orders:
+          valid_order_no: "SO62603110003"  # 有效订单编号
+          customer_name_keyword: "福建"  # 客户名称模糊搜索关键字
+          product_name_keyword: "美国英力士"  # 商品名称模糊搜索关键字
+        payment_methods: ["全部", "款到发货", "定金+货到付款", "定金+尾款", "货到付款"]  # 付款方式下拉选项
+        payment_statuses:
+          status1: "未收款"  # 支付状态1
+          status2: "未结清"  # 支付状态2
+        logistics_statuses:
+          status1: "待发货"  # 物流状态1
+          status2: "已部分发货"  # 物流状态2
+
+      # 预约演示测试数据（请填写正式环境对应的数据）
+      reservation:
+        test_data:
+          - ["", "测试联系人", "13800138000", "测试需求", "请输入企业名称", "企业名称为空校验"]
+          - ["金塑测试企业", "测试联系人", "13800138000", "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 500, "需求描述字数限制"]
+          - ["金塑测试企业", "测试联系人", "13800138000", "演示订单管理功能", "提交成功", "预约演示提交成功"]
+
+      # 成员与部门测试数据（请填写正式环境对应的数据）
+      department_management:
+        test_dept_name: "测试部门-自动化"  # 测试用的部门名称，用于创建、编辑等操作
+        test_parent_dept_name: "测试部门-自动化"  # 测试用的父部门名称，用于添加子部门时的上级部门
+        test_sub_dept_name: "测试子部门-自动化"  # 测试用的子部门名称，用于验证子部门创建
+        test_new_dept_name: "测试部门-自动化"  # 测试用的新部门名称，用于部门编辑操作
+        test_move_dept_name: "测试部门-移动"  # 测试用的部门名称，用于部门移动操作
+        test_leader_dept_name: "测试部门-负责人"  # 测试用的部门名称，用于设置和变更部门负责人
+        test_leader_name: "测试熊"  # 测试用的负责人名称，用于设置部门负责人
+        test_new_leader_name: "测试斌22"  # 测试用的新负责人名称，用于变更部门负责人
+        default_parent_dept: "测试部门-自动化"  # 默认的父部门，用于添加子部门时的默认上级部门
+        # 成员编辑测试数据
+        test_member_dept_name: "测试部门-自动化"  # 成员所属的测试部门
+        test_member_old_name: "测试熊"  # 测试用的成员原名称，用于成员编辑操作
+        test_member_new_name: "测试熊-编辑"  # 测试用的成员新名称，用于成员编辑操作
+        test_member_backup_name: "测试斌22"  # 测试用的备份成员名称，用于数据交接
+        test_member_backup_new_name: "测试斌22-编辑"  # 测试用的备份成员新名称，用于成员编辑操作
+        test_member_avatar_name: "测试斌22"  # 测试用的成员名称，用于头像上传测试
+
+# 默认环境配置（不指定环境时使用）
+default_env: "staging"
+
+# 为了保持向后兼容，复制当前环境配置到旧的配置结构
+#（旧的测试文件仍然可以正常读取，无需修改）
+test_env:
+
+  base_url: "https://erpdm.jinsubao.cn/user/login"
+  browser: "chrome"
+  headless: false
+  implicit_wait: 10
+
+test_data:
+  login:
+    valid_user:
+      phone: "18016788526"
+      password: "x9245733"
+
+    no_perm_user:
+      phone: "18016788533"
+      password: "x9245733"
+
+    invalid_user:
+      invalid_phone:
+        phone: "13899990000"
+        password: "随便填123"
+      invalid_password:
+        phone: "18016788526"
+        password: "wrong123"
+
+    sales_plan:
+      target_plan_no: "XJ232601200001"
+      removed_salesman: "已移除-王五"
+      removed_creator: "已移除-赵六"

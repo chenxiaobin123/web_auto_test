@@ -1,0 +1,102 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:142 使用本地驱动路径：drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:156 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:167 chrome浏览器驱动创建成功（原生模式），会话ID: 4a2e2d5857c32b6047f3eec6f37389aa
+[32mINFO    [0m web_auto_test:conftest.py:172 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:179 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_department_management.py:241 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:242 开始测试：部门删除验证
+[32mINFO    [0m web_auto_test:test_department_management.py:243 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:248 📌 步骤1：登录系统
+[32mINFO    [0m web_auto_test:test_department_management.py:53 当前登录用户数据：手机号=18016788526，密码=x9245733
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:220 ℹ️  未检测到多企业选择弹窗，跳过企业选择
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:65 ✅ 账号18016788526登录成功，已进入工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:251 📌 步骤2：进入成员与部门模块
+[32mINFO    [0m web_auto_test:department_management_page.py:94 🔍 开始进入成员与部门模块...
+[33mWARNING [0m web_auto_test:base_page.py:105 ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:base_page.py:107 ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:97 ✅ 已进入成员与部门模块
+[32mINFO    [0m web_auto_test:test_department_management.py:253 ✅ 已进入成员与部门页面
+[32mINFO    [0m web_auto_test:test_department_management.py:255 📌 步骤3：执行删除部门流程（先移除成员再删除部门）
+[32mINFO    [0m web_auto_test:department_management_page.py:442 🔍 开始删除部门【测试部门-编辑后】的流程...
+[32mINFO    [0m web_auto_test:department_management_page.py:445 📌 先移除部门的所有成员...
+[32mINFO    [0m web_auto_test:department_management_page.py:316 🔍 点击部门【测试部门-编辑后】查看成员...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-编辑后']")
+[32mINFO    [0m web_auto_test:department_management_page.py:321 ✅ 已点击部门【测试部门-编辑后】
+[32mINFO    [0m web_auto_test:department_management_page.py:328 🔍 点击变更部门按钮...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:333 ✅ 已点击变更部门按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:340 🔍 从部门选择中移除【测试部门-编辑后】...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-编辑后']//span[contains(@class, 'ant-select-selection-item-remove')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:345 ✅ 已移除部门【测试部门-编辑后】
+[32mINFO    [0m web_auto_test:department_management_page.py:372 🔍 点击确认按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:375    找到 13 个按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='添加部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='查 询'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='重 置'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='设置负责人'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='添加成员'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='邀请新成员'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='取 消'
+[32mINFO    [0m web_auto_test:department_management_page.py:380    按钮: text='确 定'
+[32mINFO    [0m web_auto_test:department_management_page.py:352 🔍 检查成员列表是否为空...
+[32mINFO    [0m web_auto_test:base_page.py:77 ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:356    成员列表行数: 1, 是否为空: False
+[33mWARNING [0m web_auto_test:department_management_page.py:451 ⚠️ 成员可能未完全移除，但继续尝试删除部门
+[32mINFO    [0m web_auto_test:department_management_page.py:455 📌 执行删除部门操作...
+[32mINFO    [0m web_auto_test:department_management_page.py:221 🔍 鼠标移入部门【测试部门-编辑后】并点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:224    使用XPath直接查找包含部门名称的li元素...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[2]/div/div/div[1]/div[1]/div[1]/ul/li[contains(., '测试部门-编辑后')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:226    找到包含部门名称【测试部门-编辑后】的li元素
+[32mINFO    [0m web_auto_test:department_management_page.py:228    在目标li元素中查找操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:231    找到操作图标，class: anticon anticon-more px-1 border rounded   text-[18px] text-[#999] hover:text-[#ff8500] text-[#FF8500] bg-[#FFF9F2] rounded-md ant-dropdown-trigger
+[32mINFO    [0m web_auto_test:department_management_page.py:236    使用JavaScript点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:240    操作图标点击完成
+[32mINFO    [0m web_auto_test:department_management_page.py:401 🔍 点击删除部门选项...
+[32mINFO    [0m web_auto_test:department_management_page.py:403    查找包含'删除'的下拉菜单项...
+[32mINFO    [0m web_auto_test:department_management_page.py:420 🔍 点击确认删除按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:422    查找所有包含'确 认'的按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:582 🔍 检查部门【测试部门-编辑后】是否存在...
+[32mINFO    [0m web_auto_test:department_management_page.py:584    在ul/li结构中查找部门...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//li[contains(., '测试部门-编辑后')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:586 ✅ 部门【测试部门-编辑后】存在（ul/li结构）
+[32mINFO    [0m web_auto_test:test_department_management.py:258 📌 步骤4：验证部门是否删除成功
+[32mINFO    [0m web_auto_test:department_management_page.py:582 🔍 检查部门【测试部门-编辑后】是否存在...
+[32mINFO    [0m web_auto_test:department_management_page.py:584    在ul/li结构中查找部门...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//li[contains(., '测试部门-编辑后')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:586 ✅ 部门【测试部门-编辑后】存在（ul/li结构）
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\delete_dept_failure_测试部门-编辑后_20260313_114401.png
+[31m[1mERROR   [0m web_auto_test:test_department_management.py:266 ❌ 用例4测试失败（部门：测试部门-编辑后）：部门删除失败，部门仍存在：测试部门-编辑后
+assert not True
+[32mINFO    [0m web_auto_test:conftest.py:222 chrome浏览器驱动已正常关闭（原生模式），会话ID: 4a2e2d5857c32b6047f3eec6f37389aa
+[32mINFO    [0m web_auto_test:conftest.py:228 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:229 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:230 ==================================================

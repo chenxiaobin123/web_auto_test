@@ -1,0 +1,104 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:142 使用本地驱动路径：drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:156 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:167 chrome浏览器驱动创建成功（原生模式），会话ID: b56942f4d9839e27280b3f771fc16c28
+[32mINFO    [0m web_auto_test:conftest.py:172 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:179 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_department_management.py:330 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:331 开始测试：部门负责人设置验证
+[32mINFO    [0m web_auto_test:test_department_management.py:332 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:338 📌 步骤1：登录系统
+[32mINFO    [0m web_auto_test:test_department_management.py:53 当前登录用户数据：手机号=18016788526，密码=x9245733
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:220 ℹ️  未检测到多企业选择弹窗，跳过企业选择
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:65 ✅ 账号18016788526登录成功，已进入工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:341 📌 步骤2：进入成员与部门模块
+[32mINFO    [0m web_auto_test:department_management_page.py:94 🔍 开始进入成员与部门模块...
+[33mWARNING [0m web_auto_test:base_page.py:105 ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:base_page.py:107 ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:97 ✅ 已进入成员与部门模块
+[32mINFO    [0m web_auto_test:test_department_management.py:343 ✅ 已进入成员与部门页面
+[32mINFO    [0m web_auto_test:test_department_management.py:345 📌 步骤3：检查测试部门【测试部门-负责人】是否存在
+[32mINFO    [0m web_auto_test:department_management_page.py:813 🔍 检查部门【测试部门-负责人】是否存在...
+[32mINFO    [0m web_auto_test:department_management_page.py:815    在ul/li结构中查找部门...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//li[contains(., '测试部门-负责人')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:817 ✅ 部门【测试部门-负责人】存在（ul/li结构）
+[32mINFO    [0m web_auto_test:test_department_management.py:351 📌 步骤4：点击部门【测试部门-负责人】
+[32mINFO    [0m web_auto_test:department_management_page.py:330 🔍 点击部门【测试部门-负责人】查看成员...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+[32mINFO    [0m web_auto_test:department_management_page.py:335 ✅ 已点击部门【测试部门-负责人】
+[32mINFO    [0m web_auto_test:test_department_management.py:354 📌 步骤5：点击设置负责人按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:761 🔍 点击设置负责人按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:763    查找包含'设置负责人'或'变更负责人'的按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:765    找到 10 个按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:770    按钮: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:770    按钮: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:770    按钮: text='添加部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:770    按钮: text='查 询'
+[32mINFO    [0m web_auto_test:department_management_page.py:770    按钮: text='重 置'
+[32mINFO    [0m web_auto_test:department_management_page.py:770    按钮: text='变更负责人'
+[32mINFO    [0m web_auto_test:department_management_page.py:772    找到按钮: 变更负责人
+[32mINFO    [0m web_auto_test:department_management_page.py:775 ✅ 已点击变更负责人按钮
+[32mINFO    [0m web_auto_test:test_department_management.py:357 📌 步骤6：选择负责人：修改个人信息2
+[32mINFO    [0m web_auto_test:department_management_page.py:663 🔍 选择负责人: 修改个人信息2
+[32mINFO    [0m web_auto_test:department_management_page.py:665    查找负责人选择框...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and (.//div[contains(text(), '设置负责人')] or .//div[contains(text(), '变更负责人')])]//div[contains(@class, 'ant-select-selector')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:677    点击负责人选择框...
+[33mWARNING [0m web_auto_test:department_management_page.py:682    未找到ant-select-selector，尝试直接点击leader_select...
+[32mINFO    [0m web_auto_test:department_management_page.py:686    查找搜索输入框...
+[32mINFO    [0m web_auto_test:department_management_page.py:690    在leader_select下找到搜索输入框
+[32mINFO    [0m web_auto_test:department_management_page.py:699    先点击搜索输入框...
+[32mINFO    [0m web_auto_test:department_management_page.py:703    输入负责人名称: 修改个人信息2
+[32mINFO    [0m web_auto_test:department_management_page.py:707    等待下拉选项加载...
+[32mINFO    [0m web_auto_test:department_management_page.py:710    获取下拉选项中的内容...
+[32mINFO    [0m web_auto_test:department_management_page.py:712    找到 2 个选项
+[32mINFO    [0m web_auto_test:department_management_page.py:717    选项[0]: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动、测试部门-负责人、测试部门-自动化、测试部门-自动化）
+[32mINFO    [0m web_auto_test:department_management_page.py:717    选项[1]: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动、测试部门-负责人、测试部门-自动化、测试部门-自动化）
+[32mINFO    [0m web_auto_test:department_management_page.py:727    找到负责人选项: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动、测试部门-负责人、测试部门-自动化、测试部门-自动化）
+[32mINFO    [0m web_auto_test:department_management_page.py:735    已选择负责人: 修改个人信息2
+[32mINFO    [0m web_auto_test:test_department_management.py:360 📌 步骤7：点击设置负责人确认按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:742 🔍 点击设置负责人确认按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:744    查找所有包含'确 认'或'确 定'的按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:751 ✅ 已点击设置负责人确认按钮
+[32mINFO    [0m web_auto_test:test_department_management.py:362 ✅ 已设置部门 测试部门-负责人 的负责人为：修改个人信息2
+[32mINFO    [0m web_auto_test:test_department_management.py:364 📌 步骤8：验证负责人是否设置成功
+[32mINFO    [0m web_auto_test:department_management_page.py:825 🔍 获取部门【测试部门-负责人】的负责人...
+[32mINFO    [0m web_auto_test:department_management_page.py:330 🔍 点击部门【测试部门-负责人】查看成员...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+[32mINFO    [0m web_auto_test:department_management_page.py:335 ✅ 已点击部门【测试部门-负责人】
+[32mINFO    [0m web_auto_test:department_management_page.py:830    在成员列表中查找负责人...
+[32mINFO    [0m web_auto_test:base_page.py:77 ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+[32mINFO    [0m web_auto_test:department_management_page.py:832    找到 1 个成员
+[32mINFO    [0m web_auto_test:department_management_page.py:836    检查成员[0]...
+[32mINFO    [0m web_auto_test:department_management_page.py:838    成员姓名: eg修改个人信息2
+部门负责人
+[32mINFO    [0m web_auto_test:department_management_page.py:842    ✅ 找到部门负责人: eg修改个人信息2
+部门负责人
+[32mINFO    [0m web_auto_test:test_department_management.py:368 ✅ 用例6测试通过，部门 测试部门-负责人 的负责人已设置为：eg修改个人信息2
+部门负责人
+[32mINFO    [0m web_auto_test:conftest.py:222 chrome浏览器驱动已正常关闭（原生模式），会话ID: b56942f4d9839e27280b3f771fc16c28
+[32mINFO    [0m web_auto_test:conftest.py:228 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:229 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:230 ==================================================

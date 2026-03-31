@@ -1,0 +1,138 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:142 使用本地驱动路径：drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:156 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:167 chrome浏览器驱动创建成功（原生模式），会话ID: 241897ccb8b0ef239c126bbd11cb3237
+[32mINFO    [0m web_auto_test:conftest.py:172 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:179 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_department_management.py:81 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:82 开始测试：手动添加部门（添加部门按钮）验证
+[32mINFO    [0m web_auto_test:test_department_management.py:83 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:89 📌 步骤1：登录系统
+[32mINFO    [0m web_auto_test:test_department_management.py:53 当前登录用户数据：手机号=18016788526，密码=x9245733
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:220 ℹ️  未检测到多企业选择弹窗，跳过企业选择
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:65 ✅ 账号18016788526登录成功，已进入工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:92 📌 步骤2：进入成员与部门模块
+[32mINFO    [0m web_auto_test:department_management_page.py:89 🔍 开始进入成员与部门模块...
+[33mWARNING [0m web_auto_test:base_page.py:105 ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:base_page.py:107 ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:92 ✅ 已进入成员与部门模块
+[32mINFO    [0m web_auto_test:test_department_management.py:94 ✅ 已进入成员与部门页面
+[32mINFO    [0m web_auto_test:test_department_management.py:96 📌 步骤3：点击添加部门按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:104 🔍 点击添加部门按钮...
+[32mINFO    [0m web_auto_test:base_page.py:102 ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn') and .//span[text()='添加部门']]")
+[32mINFO    [0m web_auto_test:department_management_page.py:107 ✅ 已点击添加部门按钮
+[32mINFO    [0m web_auto_test:test_department_management.py:99 📌 步骤4：验证上级部门默认值
+[32mINFO    [0m web_auto_test:department_management_page.py:125 🔍 检查上级部门默认值是否为【企业部门】...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//span[contains(@class, 'ant-select-selection-item')]")
+[32mINFO    [0m web_auto_test:department_management_page.py:129    上级部门当前值: 福建金塑宝供应链有限公司
+[32mINFO    [0m web_auto_test:test_department_management.py:102 📌 步骤5：输入部门名称：测试部门-自动化
+[32mINFO    [0m web_auto_test:department_management_page.py:137 🔍 输入部门名称: 测试部门-自动化
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' or @placeholder='请输入部门名称']")
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' or @placeholder='请输入部门名称']")
+[32mINFO    [0m web_auto_test:test_department_management.py:105 📌 步骤6：选择部门负责人：修改个人信息2
+[32mINFO    [0m web_auto_test:department_management_page.py:144 🔍 选择部门负责人: 修改个人信息2
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@type='search' and @class='ant-select-selection-search-input' and @role='combobox']")
+[33mWARNING [0m web_auto_test:department_management_page.py:158 ⚠️ 使用搜索方式选择负责人失败，尝试点击选择器: Message: element click intercepted: Element <input type="search" id="form_item_id" autocomplete="off" class="ant-select-selection-search-input" role="combobox" aria-haspopup="listbox" aria-owns="form_item_id_list" aria-autocomplete="list" aria-controls="form_item_id_list" value=""> is not clickable at point (998, 256). Other element would receive the click: <span class="ant-select-selection-item" title="...">福建金塑宝供应链有限公司</span>
+  (Session info: chrome=145.0.7632.162); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff63270f3d5
+	0x7ff63270f430
+	0x7ff6324b10bd
+	0x7ff632514885
+	0x7ff632511f9a
+	0x7ff63250ee25
+	0x7ff63250dcc7
+	0x7ff6324feee6
+	0x7ff63253589a
+	0x7ff6324fe766
+	0x7ff632559d08
+	0x7ff6324fcb0c
+	0x7ff6324fda53
+	0x7ff6329eb470
+	0x7ff6329e586d
+	0x7ff632a0621a
+	0x7ff63272b235
+	0x7ff632733a5c
+	0x7ff632718844
+	0x7ff6327189f6
+	0x7ff6326feb87
+	0x7fff92e97374
+	0x7fff943fcc91
+
+[32mINFO    [0m web_auto_test:base_page.py:102 ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//div[contains(@class, 'ant-select-selector')]")
+[1m[31mERROR   [0m web_auto_test:base_page.py:56 ❌ 超时未找到元素: ('xpath', "//div[contains(@class, 'ant-select-item') and contains(., '修改个人信息2')]")
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//div[contains(@class, 'ant-select-item') and cont_20260313_090746.png
+[1m[31mERROR   [0m web_auto_test:department_management_page.py:166 ❌ 两种方式都失败: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff63270f3d5
+	0x7ff63270f430
+	0x7ff6324b10bd
+	0x7ff63250c2fe
+	0x7ff63250c60c
+	0x7ff63255d187
+	0x7ff632559d08
+	0x7ff6324fcb0c
+	0x7ff6324fda53
+	0x7ff6329eb470
+	0x7ff6329e586d
+	0x7ff632a0621a
+	0x7ff63272b235
+	0x7ff632733a5c
+	0x7ff632718844
+	0x7ff6327189f6
+	0x7ff6326feb87
+	0x7fff92e97374
+	0x7fff943fcc91
+
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\add_dept_failure_测试部门-自动化_20260313_090746.png
+[1m[31mERROR   [0m web_auto_test:test_department_management.py:119 ❌ 用例1测试失败（部门：测试部门-自动化）：Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff63270f3d5
+	0x7ff63270f430
+	0x7ff6324b10bd
+	0x7ff63250c2fe
+	0x7ff63250c60c
+	0x7ff63255d187
+	0x7ff632559d08
+	0x7ff6324fcb0c
+	0x7ff6324fda53
+	0x7ff6329eb470
+	0x7ff6329e586d
+	0x7ff632a0621a
+	0x7ff63272b235
+	0x7ff632733a5c
+	0x7ff632718844
+	0x7ff6327189f6
+	0x7ff6326feb87
+	0x7fff92e97374
+	0x7fff943fcc91
+[32mINFO    [0m web_auto_test:conftest.py:222 chrome浏览器驱动已正常关闭（原生模式），会话ID: 241897ccb8b0ef239c126bbd11cb3237
+[32mINFO    [0m web_auto_test:conftest.py:228 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:229 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:230 ==================================================

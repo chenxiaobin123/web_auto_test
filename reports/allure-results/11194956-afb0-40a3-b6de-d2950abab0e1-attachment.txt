@@ -1,0 +1,474 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:142 使用本地驱动路径：drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:156 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:167 chrome浏览器驱动创建成功（原生模式），会话ID: cf03b4b615cf8fd7c64609bb2c800e43
+[32mINFO    [0m web_auto_test:conftest.py:172 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:179 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_department_management.py:192 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:193 开始测试：部门编辑验证
+[32mINFO    [0m web_auto_test:test_department_management.py:194 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:200 📌 步骤1：登录系统
+[32mINFO    [0m web_auto_test:test_department_management.py:53 当前登录用户数据：手机号=18016788526，密码=x9245733
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:220 ℹ️  未检测到多企业选择弹窗，跳过企业选择
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:65 ✅ 账号18016788526登录成功，已进入工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:203 📌 步骤2：进入成员与部门模块
+[32mINFO    [0m web_auto_test:department_management_page.py:90 🔍 开始进入成员与部门模块...
+[33mWARNING [0m web_auto_test:base_page.py:105 ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:base_page.py:107 ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:93 ✅ 已进入成员与部门模块
+[32mINFO    [0m web_auto_test:test_department_management.py:205 ✅ 已进入成员与部门页面
+[32mINFO    [0m web_auto_test:test_department_management.py:207 📌 步骤3：鼠标移入部门【测试部门-自动化】并点击操作图标
+[32mINFO    [0m web_auto_test:department_management_page.py:217 🔍 鼠标移入部门【测试部门-自动化】并点击操作图标...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[2]/div/div/div[1]/div[1]/div[1]/ul/li[14]")
+[32mINFO    [0m web_auto_test:department_management_page.py:226    找到操作图标，准备点击...
+[32mINFO    [0m web_auto_test:department_management_page.py:230    第1次尝试点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:236    检查下拉菜单是否显示...
+[32mINFO    [0m web_auto_test:department_management_page.py:242    找到下拉菜单项: html, text='福建金塑宝供应链有限公司
+工作台
+商机中心
+企业库
+销售中心
+销售订单管理
+销售计划
+客户管理
+采购中心
+采购订单管理
+采销关联
+供应商管理
+合同中心
+合同管理
+在线签章
+财务中心
+费用管理
+物流中心
+提货管理
+配送管理
+货权转移管理
+地址管理
+报表中心
+数据看板
+订单关联表
+档案中心
+订单档案
+系统管理
+成员与部门
+角色管理
+企业设置
+消息中心
+消息中心
+收起菜单栏
+工作台
+成员与部门
+成员
+部门
+已离职成员
+福建金塑宝供应链有限公司
+测试部门添加5
+测试部门添加6
+7-7
+7-8
+7-9
+7-10
+7-11
+7-12
+7-13
+7-14
+7-15
+测试添加
+测试22
+测试部门-自动化
+添加部门
+数据范围
+仅展示部门直属成员
+姓名
+手机号码
+创建时间
+查 询
+重 置
+福建金塑宝供应链有限公司 总人数：18
+变更负责人
+添加成员
+邀请新成员
+序号 姓名 手机号码 部门 角色 创建时间 成员状态 操作
+01
+lucky
+部门负责人
+131 1563 2389
+福建金塑宝供应链有限公司,测试部门添加5,测试添加,7-15,7-9,测试22,测试331
+普通员工、产品（全权限）
+2025-11-11 11:28:10 正常
+编辑
+变更部门
+02
+超管2
+188 5922 8364
+福建金塑宝供应链有限公司
+超级管理员、测试、产品（全权限）
+2022-04-06 11:53:36 正常
+编辑
+变更部门
+03
+5555
+188 5922 8362
+福建金塑宝供应链有限公司,测试部门添加5,测试部门添加6
+普通员工
+2022-08-11 13:35:07 正常
+编辑
+变更部门
+04
+eg修改个人信息2
+166 2222 2222
+福建金塑宝供应链有限公司,测试部门-自动化,测试部门-自动化
+普通员工
+2023-11-11 16:12:21 正常
+编辑
+变更部门
+05
+egj_xCarkR
+188 0607 1096
+福建金塑宝供应链有限公司
+普通员工
+2024-01-16 10:16:37 正常
+编辑
+变更部门
+06
+egj_bsfCSL
+156 8903 8590
+福建金塑宝供应链有限公司,测试部门添加5
+普通员工
+2024-11-28 10:55:33 正常
+编辑
+变更部门
+07
+egj_u6wPrC
+136 6698 2637
+福建金塑宝供应链有限公司,7-7
+普通员工、产品（全权限）、测试
+2024-11-29 17:09:59 正常
+编辑
+变更部门
+08
+egj_O0qP2h
+188 7744 2255
+福建金塑宝供应链有限公司,测试部门添加5,测试部门添加6
+普通员工、产品（全权限）
+2025-07-01 09:30:45 正常
+编辑
+变更部门
+09
+测试223
+157 0000 1001
+福建金塑宝供应链有限公司,7-7,测试部门添加6,7-9
+普通员工、产品（全权限）、测试
+2025-08-08 09:51:24 正常
+编辑
+变更部门
+10
+张嘻嘻
+188 5055 9591
+福建金塑宝供应链有限公司,7-9
+普通员工
+2024-04-17 14:28:27 正常
+编辑
+变更部门
+11
+eom_CDoqpG
+195 8246 4521
+福建金塑宝供应链有限公司,7-10,7-9
+普通员工
+2025-10-14 13:44:48 正常
+编辑
+变更部门
+12
+修改个人信息
+180 1678 8526
+福建金塑宝供应链有限公司,7-11
+普通员工、测试、产品（全权限）
+2025-08-29 17:28:16 正常
+编辑
+变更部门
+13
+eom_U9QGrL
+198 5211 1111
+福建金塑宝供应链有限公司
+产品（全权限）
+2025-11-12 17:25:08 正常
+编辑
+变更部门
+14
+egj_1kH4CU
+176 8930 3853
+福建金塑宝供应链有限公司
+普通员工、产品（全权限）
+2024-06-14 11:33:25 正常
+编辑
+变更部门
+15
+eom_tT8aiT
+137 9979 9705
+福建金塑宝供应链有限公司,7-7
+产品（全权限）
+2025-12-08 09:25:16 正常
+编辑
+变更部门
+Copyright © 2020 - 2025 福建金塑宝科技有限公司 版权所有
+免责声明
+闽ICP备2020017542号
+闽公网安备 35020302034154号
+闽公网安备 35020302033830号
+增值电信业务经营许可证：闽B2-20201014'
+[32mINFO    [0m web_auto_test:department_management_page.py:243    操作图标点击成功，下拉菜单已显示
+[32mINFO    [0m web_auto_test:test_department_management.py:210 📌 步骤4：点击编辑部门选项
+[32mINFO    [0m web_auto_test:department_management_page.py:269 🔍 点击编辑部门选项...
+[32mINFO    [0m web_auto_test:department_management_page.py:271    遍历所有元素查找'编辑部门'...
+[32mINFO    [0m web_auto_test:department_management_page.py:291    尝试查找更宽泛的包含'编辑'的元素...
+[32mINFO    [0m web_auto_test:department_management_page.py:296    找到包含'编辑'的元素(索引0): html, text='福建金塑宝供应链有限公司
+工作台
+商机中心
+企业库
+销售中心
+销售订单管理
+销售计划
+客户管理
+采购中心
+采购订单管理
+采销关联
+供应商管理
+合同中心
+合同管理
+在线签章
+财务中心
+费用管理
+物流中心
+提货管理
+配送管理
+货权转移管理
+地址管理
+报表中心
+数据看板
+订单关联表
+档案中心
+订单档案
+系统管理
+成员与部门
+角色管理
+企业设置
+消息中心
+消息中心
+收起菜单栏
+工作台
+成员与部门
+成员
+部门
+已离职成员
+福建金塑宝供应链有限公司
+测试部门添加5
+测试部门添加6
+7-7
+7-8
+7-9
+7-10
+7-11
+7-12
+7-13
+7-14
+7-15
+测试添加
+测试22
+测试部门-自动化
+添加部门
+数据范围
+仅展示部门直属成员
+姓名
+手机号码
+创建时间
+查 询
+重 置
+福建金塑宝供应链有限公司 总人数：18
+变更负责人
+添加成员
+邀请新成员
+序号 姓名 手机号码 部门 角色 创建时间 成员状态 操作
+01
+lucky
+部门负责人
+131 1563 2389
+福建金塑宝供应链有限公司,测试部门添加5,测试添加,7-15,7-9,测试22,测试331
+普通员工、产品（全权限）
+2025-11-11 11:28:10 正常
+编辑
+变更部门
+02
+超管2
+188 5922 8364
+福建金塑宝供应链有限公司
+超级管理员、测试、产品（全权限）
+2022-04-06 11:53:36 正常
+编辑
+变更部门
+03
+5555
+188 5922 8362
+福建金塑宝供应链有限公司,测试部门添加5,测试部门添加6
+普通员工
+2022-08-11 13:35:07 正常
+编辑
+变更部门
+04
+eg修改个人信息2
+166 2222 2222
+福建金塑宝供应链有限公司,测试部门-自动化,测试部门-自动化
+普通员工
+2023-11-11 16:12:21 正常
+编辑
+变更部门
+05
+egj_xCarkR
+188 0607 1096
+福建金塑宝供应链有限公司
+普通员工
+2024-01-16 10:16:37 正常
+编辑
+变更部门
+06
+egj_bsfCSL
+156 8903 8590
+福建金塑宝供应链有限公司,测试部门添加5
+普通员工
+2024-11-28 10:55:33 正常
+编辑
+变更部门
+07
+egj_u6wPrC
+136 6698 2637
+福建金塑宝供应链有限公司,7-7
+普通员工、产品（全权限）、测试
+2024-11-29 17:09:59 正常
+编辑
+变更部门
+08
+egj_O0qP2h
+188 7744 2255
+福建金塑宝供应链有限公司,测试部门添加5,测试部门添加6
+普通员工、产品（全权限）
+2025-07-01 09:30:45 正常
+编辑
+变更部门
+09
+测试223
+157 0000 1001
+福建金塑宝供应链有限公司,7-7,测试部门添加6,7-9
+普通员工、产品（全权限）、测试
+2025-08-08 09:51:24 正常
+编辑
+变更部门
+10
+张嘻嘻
+188 5055 9591
+福建金塑宝供应链有限公司,7-9
+普通员工
+2024-04-17 14:28:27 正常
+编辑
+变更部门
+11
+eom_CDoqpG
+195 8246 4521
+福建金塑宝供应链有限公司,7-10,7-9
+普通员工
+2025-10-14 13:44:48 正常
+编辑
+变更部门
+12
+修改个人信息
+180 1678 8526
+福建金塑宝供应链有限公司,7-11
+普通员工、测试、产品（全权限）
+2025-08-29 17:28:16 正常
+编辑
+变更部门
+13
+eom_U9QGrL
+198 5211 1111
+福建金塑宝供应链有限公司
+产品（全权限）
+2025-11-12 17:25:08 正常
+编辑
+变更部门
+14
+egj_1kH4CU
+176 8930 3853
+福建金塑宝供应链有限公司
+普通员工、产品（全权限）
+2024-06-14 11:33:25 正常
+编辑
+变更部门
+15
+eom_tT8aiT
+137 9979 9705
+福建金塑宝供应链有限公司,7-7
+产品（全权限）
+2025-12-08 09:25:16 正常
+编辑
+变更部门
+Copyright © 2020 - 2025 福建金塑宝科技有限公司 版权所有
+免责声明
+闽ICP备2020017542号
+闽公网安备 35020302034154号
+闽公网安备 35020302033830号
+增值电信业务经营许可证：闽B2-20201014'
+[32mINFO    [0m web_auto_test:department_management_page.py:303    使用JavaScript点击编辑选项...
+[32mINFO    [0m web_auto_test:department_management_page.py:306    编辑选项已点击
+[32mINFO    [0m web_auto_test:test_department_management.py:213 📌 步骤5：修改部门名称为：测试部门-编辑后
+[32mINFO    [0m web_auto_test:department_management_page.py:315 🔍 修改部门名称为: 测试部门-编辑后
+[31m[1mERROR   [0m web_auto_test:base_page.py:56 ❌ 超时未找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '编辑部门')]]//input[@placeholder='请输入部门名称']")
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//div[contains(@class, 'ant-modal-content') and ./_20260313_103425.png
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\edit_dept_failure_测试部门-自动化_20260313_103425.png
+[31m[1mERROR   [0m web_auto_test:test_department_management.py:227 ❌ 用例3测试失败（原部门：测试部门-自动化）：Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff63270f3d5
+	0x7ff63270f430
+	0x7ff6324b10bd
+	0x7ff63250c2fe
+	0x7ff63250c60c
+	0x7ff63255d187
+	0x7ff632559d08
+	0x7ff6324fcb0c
+	0x7ff6324fda53
+	0x7ff6329eb470
+	0x7ff6329e586d
+	0x7ff632a0621a
+	0x7ff63272b235
+	0x7ff632733a5c
+	0x7ff632718844
+	0x7ff6327189f6
+	0x7ff6326feb87
+	0x7fff92e97374
+	0x7fff943fcc91
+[32mINFO    [0m web_auto_test:conftest.py:222 chrome浏览器驱动已正常关闭（原生模式），会话ID: cf03b4b615cf8fd7c64609bb2c800e43
+[32mINFO    [0m web_auto_test:conftest.py:228 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:229 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:230 ==================================================

@@ -1,0 +1,33 @@
+[pytest]
+markers =
+    smoke: 冒烟测试用例 - 核心功能快速验证
+    global_access: 全局访问模块测试 - 系统级访问控制验证
+    login: 登录相关测试 - 账号登录、权限验证等
+    regression: 回归测试用例 - 功能变更后的全面验证
+    reservation: 预约模块测试 - 预约流程相关功能
+    upload: 文件上传测试 - 各种文件上传场景验证
+    online_sign: 在线签章模块测试 - 电子签章功能验证
+    signature: 签章流程测试 - 完整签章业务流程验证
+    ship_core: 船舶授权核心测试 - 船舶授权核心功能
+    pickup_core: 提货核心业务测试 - 提货业务核心流程
+    filter_core: 销售计划筛选核心测试 - 销售计划筛选功能
+    operation_core: 销售计划操作核心测试 - 销售计划操作功能
+    create_sub_order: 销售计划创建子单测试 - 子单创建全流程验证
+    p2: 优先级P2测试用例 - 中等优先级功能验证
+    p0: 优先级P0测试用例 - 最高优先级功能验证
+    p1: 优先级P1测试用例 - 高优先级功能验证
+    p3: 优先级P3测试用例 - 低优先级功能验证
+    purchase_sales_relation: 采销关联模块测试 - 采销关联相关功能
+
+addopts =
+    --strict-markers
+    --tb=short
+    -v
+    --color=yes
+    --failed-first
+    --durations=5
+
+testpaths = tests
+python_files = test_*.py
+python_classes = Test*
+python_functions = test_*

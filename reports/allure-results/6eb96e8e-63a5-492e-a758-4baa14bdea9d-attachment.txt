@@ -1,0 +1,118 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:142 使用本地驱动路径：drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:156 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:167 chrome浏览器驱动创建成功（原生模式），会话ID: 38187707688fc2072e183509a1b8674e
+[32mINFO    [0m web_auto_test:conftest.py:172 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:179 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_department_management.py:192 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:193 开始测试：部门编辑验证
+[32mINFO    [0m web_auto_test:test_department_management.py:194 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:200 📌 步骤1：登录系统
+[32mINFO    [0m web_auto_test:test_department_management.py:53 当前登录用户数据：手机号=18016788526，密码=x9245733
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:220 ℹ️  未检测到多企业选择弹窗，跳过企业选择
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:65 ✅ 账号18016788526登录成功，已进入工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:203 📌 步骤2：进入成员与部门模块
+[32mINFO    [0m web_auto_test:department_management_page.py:90 🔍 开始进入成员与部门模块...
+[33mWARNING [0m web_auto_test:base_page.py:105 ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:base_page.py:107 ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:93 ✅ 已进入成员与部门模块
+[32mINFO    [0m web_auto_test:test_department_management.py:205 ✅ 已进入成员与部门页面
+[32mINFO    [0m web_auto_test:test_department_management.py:207 📌 步骤3：鼠标移入部门【测试部门-自动化】并点击操作图标
+[32mINFO    [0m web_auto_test:department_management_page.py:217 🔍 鼠标移入部门【测试部门-自动化】并点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:220    使用具体XPath定位操作图标...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[2]/div/div/div[1]/div[1]/div[1]/ul/li[14]/div/span[4]")
+[32mINFO    [0m web_auto_test:department_management_page.py:223    找到操作图标，class: anticon anticon-more px-1 border rounded   text-[18px] text-[#999] hover:text-[#ff8500] ant-dropdown-trigger
+[32mINFO    [0m web_auto_test:department_management_page.py:228    使用JavaScript点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:232    操作图标点击完成
+[32mINFO    [0m web_auto_test:test_department_management.py:210 📌 步骤4：点击编辑部门选项
+[32mINFO    [0m web_auto_test:department_management_page.py:239 🔍 点击编辑部门选项...
+[32mINFO    [0m web_auto_test:department_management_page.py:241    先查找所有ant-dropdown-menu-title-content元素...
+[32mINFO    [0m web_auto_test:department_management_page.py:243    找到 4 个ant-dropdown-menu-title-content元素
+[32mINFO    [0m web_auto_test:department_management_page.py:249    下拉菜单项0: text='编辑部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:270    使用JavaScript点击编辑部门选项...
+[32mINFO    [0m web_auto_test:department_management_page.py:273    编辑部门选项已点击
+[32mINFO    [0m web_auto_test:test_department_management.py:213 📌 步骤5：修改部门名称为：测试部门-编辑后
+[32mINFO    [0m web_auto_test:department_management_page.py:282 🔍 修改部门名称为: 测试部门-编辑后
+[32mINFO    [0m web_auto_test:department_management_page.py:285    尝试查找输入框...
+[1m[31mERROR   [0m web_auto_test:base_page.py:56 ❌ 超时未找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content')]//input[@placeholder='请输入部门名称']")
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//div[contains(@class, 'ant-modal-content')]//inpu_20260313_104649.png
+[33mWARNING [0m web_auto_test:department_management_page.py:289    没找到预期的输入框，尝试查找所有input元素...
+[32mINFO    [0m web_auto_test:department_management_page.py:291    找到 8 个input元素
+[32mINFO    [0m web_auto_test:department_management_page.py:297    input元素0: placeholder=''
+[32mINFO    [0m web_auto_test:department_management_page.py:297    input元素1: placeholder='请输入关键字'
+[32mINFO    [0m web_auto_test:test_department_management.py:216 📌 步骤6：点击编辑部门确认按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:313 🔍 点击编辑部门确认按钮...
+[1m[31mERROR   [0m web_auto_test:base_page.py:109 ❌ 元素不可点击或未找到: ('xpath', "//div[contains(@class, 'ant-modal-content')]//button[.//span/text()='确 认']")
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[contains(@class, 'ant-modal-content')]//butt_20260313_104700.png
+[33mWARNING [0m web_auto_test:department_management_page.py:317    没找到预期的确认按钮，尝试查找所有包含'确认'的按钮...
+[32mINFO    [0m web_auto_test:department_management_page.py:319    找到 41 个按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮0: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮1: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮2: text='添加部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮3: text='查 询'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮4: text='重 置'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮5: text='变更负责人'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮6: text='添加成员'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮7: text='邀请新成员'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮8: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮9: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮10: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮11: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮12: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮13: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮14: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮15: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮16: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮17: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮18: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮19: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮20: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮21: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮22: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮23: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮24: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮25: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮26: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮27: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮28: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮29: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮30: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮31: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮32: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮33: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮34: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮35: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮36: text='编辑'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮37: text='变更部门'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮38: text=''
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮39: text='取 消'
+[32mINFO    [0m web_auto_test:department_management_page.py:325    按钮40: text='确 定'
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\edit_dept_failure_测试部门-自动化_20260313_104700.png
+[1m[31mERROR   [0m web_auto_test:test_department_management.py:227 ❌ 用例3测试失败（原部门：测试部门-自动化）：未找到确认按钮
+[32mINFO    [0m web_auto_test:conftest.py:222 chrome浏览器驱动已正常关闭（原生模式），会话ID: 38187707688fc2072e183509a1b8674e
+[32mINFO    [0m web_auto_test:conftest.py:228 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:229 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:230 ==================================================
