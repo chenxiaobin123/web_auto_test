@@ -44,6 +44,15 @@ class LoginPage(BasePage):
         self.login_url = self.base_config.get('base_url', 'http://erp.jinsubao.test/user/login')
         self.logger.info(f"登录页URL已加载：{self.login_url}")
 
+    def is_already_logged_in(self):
+        """判断是否已经登录（通过检查是否有工作台元素）"""
+        try:
+            # 找一个只有登录后才有的元素（比如工作台标签）
+            self.find_element(("xpath", "//*[@id='rc-tabs-0-tab-/dashboard']/div"), timeout=3)
+            return True
+        except:
+            return False
+
     def check_agreement(self):
         """
         勾选“我已阅读并同意”协议 - 健壮性设计：尝试多种定位和点击方式（应对不同前端实现或加载异常）
@@ -163,6 +172,12 @@ class LoginPage(BasePage):
 
     def switch_to_password_login(self):
         """切换到“密码登录”选项卡（登录页可能有“验证码登录”和“密码登录”两种模式）"""
+        # ========== 新增：先判断是否已经登录 ==========
+        if self.is_already_logged_in():
+            self.logger.info("检测到已登录状态，跳过切换登录选项卡")
+            return  # 直接返回，不执行后面的代码
+        # ========== 新增结束 ==========
+
         try:
             # 等待“密码登录”选项卡可点击
             password_tab = self.wait.until(

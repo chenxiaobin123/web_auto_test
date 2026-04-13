@@ -25,7 +25,7 @@ from ..utils.logger_utils import logger
 from ..utils.config_utils import get_config
 # 导入时间模块：用于设置短暂等待（适配页面渲染、弹窗加载等场景）
 import time
-
+import os
 # ===================== 第二步：定义页面对象类 =====================
 class ShipAuthorizationPage(BasePage):
     """
@@ -451,7 +451,7 @@ class ShipAuthorizationPage(BasePage):
     def upload_file(self, file_path):
         """选择并上传文件"""
         try:
-            import os
+
             if not os.path.isabs(file_path):
                 file_path = self._get_test_file_path(file_path)
             

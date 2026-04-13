@@ -618,7 +618,7 @@ class AddPlanPage(BasePage):
         self.logger.info("🔍 开始输入品类...")  # 记录开始日志
         try:
             # 直接定位品类输入框并输入，不需要选择操作
-            category_input = self.driver.find_element(By.ID, "form_item_list_0_categoryName")  # 查找品类输入框
+            category_input = self.driver.find_element(*self.CATEGORY_INPUT)  # 查找品类输入框
             category_input.clear()  # 清空输入框
             category_input.send_keys(category_name)  # 输入品类名称
             self.logger.info(f"✅ 成功输入品类名称: {category_name}")  # 记录成功日志
@@ -635,14 +635,14 @@ class AddPlanPage(BasePage):
         try:
             # 尝试多种定位方式
             elem = None  # 初始化元素变量
-            
+
             # 方式1：使用新的定位符（基于用户提供的HTML结构）
             try:
                 elem = self.wait.until(EC.visibility_of_element_located(self.SALES_QUANTITY_INPUT))  # 等待输入框可见
                 self.logger.info("✅ 方式1找到销售吨数输入框")  # 记录成功日志
             except:  # 如果捕获到异常
                 self.logger.warning("方式1查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式2：直接使用用户提供的ID
             if not elem:  # 如果元素未找到
                 try:
@@ -650,7 +650,7 @@ class AddPlanPage(BasePage):
                     self.logger.info("✅ 方式2找到销售吨数输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式2查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式3：通过ant-input-number-input类名查找
             if not elem:  # 如果元素未找到
                 try:
@@ -658,7 +658,7 @@ class AddPlanPage(BasePage):
                     self.logger.info("✅ 方式3找到销售吨数输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式3查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式4：通过ant-input-number组件结构查找
             if not elem:  # 如果元素未找到
                 try:
@@ -669,18 +669,18 @@ class AddPlanPage(BasePage):
                     self.logger.info("✅ 方式4找到销售吨数输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式4查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式5：通过标签查找
             if not elem:  # 如果元素未找到
                 try:
                     # 先找到销售吨数标签
-                    label = self.driver.find_element(By.XPATH, "//label[contains(text(), '吨')]")  # 查找标签
+                    label = self.driver.find_element(*self.SALES_QUANTITY_LABEL)  # 查找标签
                     # 查找父元素下的所有输入框
                     elem = label.find_element(By.XPATH, "../../../..//input[@class='ant-input-number-input']")  # 查找输入框
                     self.logger.info("✅ 方式5找到销售吨数输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式5查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式6：查找所有input元素，调试用
             if not elem:  # 如果元素未找到
                 try:
@@ -694,11 +694,11 @@ class AddPlanPage(BasePage):
                         self.logger.info(f"   输入框{i}: id='{id_val}', placeholder='{placeholder}', name='{name}', class='{class_val}'")  # 记录日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式6调试失败")  # 记录警告日志
-            
+
             if not elem:  # 如果元素未找到
                 self.logger.error("❌ 所有方式都未能找到销售吨数输入框")  # 记录错误日志
                 raise Exception("未找到销售吨数输入框")  # 抛出异常
-            
+
             # 清空并输入值
             elem.clear()  # 清空输入框
             elem.send_keys(quantity)  # 输入值
@@ -708,21 +708,21 @@ class AddPlanPage(BasePage):
         except Exception as e:  # 如果捕获到异常
             self.logger.error(f"❌ 设置销售吨数失败: {str(e)}")  # 记录错误日志
             raise  # 抛出异常
-    
+
     def get_sales_quantity_value(self) -> str:
         """获取销售吨数的值"""
         self.logger.info("🔍 开始获取销售吨数的值...")  # 记录开始日志
         try:
             # 尝试多种定位方式
             elem = None  # 初始化元素变量
-            
+
             # 方式1：使用预定义的定位符
             try:
                 elem = self.wait.until(EC.visibility_of_element_located(self.SALES_QUANTITY_INPUT))  # 等待输入框可见
                 self.logger.info("✅ 方式1找到销售吨数输入框")  # 记录成功日志
             except:  # 如果捕获到异常
                 self.logger.warning("方式1查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式2：直接使用ID
             if not elem:  # 如果元素未找到
                 try:
@@ -730,7 +730,7 @@ class AddPlanPage(BasePage):
                     self.logger.info("✅ 方式2找到销售吨数输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式2查找销售吨数输入框失败")  # 记录警告日志
-            
+
             # 方式3：通过类名查找
             if not elem:  # 如果元素未找到
                 try:
@@ -738,11 +738,11 @@ class AddPlanPage(BasePage):
                     self.logger.info("✅ 方式3找到销售吨数输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式3查找销售吨数输入框失败")  # 记录警告日志
-            
+
             if not elem:  # 如果元素未找到
                 self.logger.error("❌ 所有方式都未能找到销售吨数输入框")  # 记录错误日志
                 return ""  # 返回空字符串
-            
+
             # 获取值
             value = elem.get_attribute('value')  # 获取value属性
             self.logger.info(f"✅ 获取销售吨数的值: {value}")  # 记录成功日志
@@ -750,21 +750,21 @@ class AddPlanPage(BasePage):
         except Exception as e:  # 如果捕获到异常
             self.logger.error(f"❌ 获取销售吨数的值失败: {str(e)}")  # 记录错误日志
             return ""  # 返回空字符串
-    
+
     def set_unit_price(self, price: str):
         """设置单价"""
         self.logger.info("🔍 开始设置单价...")  # 记录开始日志
         try:
             # 尝试多种定位方式
             elem = None  # 初始化元素变量
-            
+
             # 方式1：使用预定义的定位符
             try:
                 elem = self.wait.until(EC.visibility_of_element_located(self.UNIT_PRICE_INPUT))  # 等待输入框可见
                 self.logger.info("✅ 方式1找到单价输入框")  # 记录成功日志
             except:  # 如果捕获到异常
                 self.logger.warning("方式1查找单价输入框失败")  # 记录警告日志
-            
+
             # 方式2：直接使用ID
             if not elem:  # 如果元素未找到
                 try:
@@ -772,7 +772,7 @@ class AddPlanPage(BasePage):
                     self.logger.info("✅ 方式2找到单价输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式2查找单价输入框失败")  # 记录警告日志
-            
+
             # 方式3：通过类名查找（排除吨数输入框）
             if not elem:  # 如果元素未找到
                 try:
@@ -784,18 +784,18 @@ class AddPlanPage(BasePage):
                             break  # 跳出循环
                 except:  # 如果捕获到异常
                     self.logger.warning("方式3查找单价输入框失败")  # 记录警告日志
-            
+
             # 方式4：通过标签查找
             if not elem:  # 如果元素未找到
                 try:
                     # 先找到单价标签
-                    label = self.driver.find_element(By.XPATH, "//label[contains(text(), '单价')]")  # 查找标签
+                    label = self.driver.find_element(*self.UNIT_PRICE_LABEL)  # 查找标签
                     # 查找父元素下的所有输入框
                     elem = label.find_element(By.XPATH, "../../..//input[@class='ant-input-number-input']")  # 查找输入框
                     self.logger.info("✅ 方式4找到单价输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式4查找单价输入框失败")  # 记录警告日志
-            
+
             # 方式5：通过索引查找（假设单价在吨数之后）
             if not elem:  # 如果元素未找到
                 try:
@@ -805,7 +805,7 @@ class AddPlanPage(BasePage):
                         self.logger.info("✅ 方式5找到单价输入框")  # 记录成功日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式5查找单价输入框失败")  # 记录警告日志
-            
+
             # 方式6：查找所有input元素，调试用
             if not elem:  # 如果元素未找到
                 try:
@@ -819,11 +819,11 @@ class AddPlanPage(BasePage):
                         self.logger.info(f"   输入框{i}: id='{id_val}', placeholder='{placeholder}', name='{name}', class='{class_val}'")  # 记录日志
                 except:  # 如果捕获到异常
                     self.logger.warning("方式6调试失败")  # 记录警告日志
-            
+
             if not elem:  # 如果元素未找到
                 self.logger.error("❌ 所有方式都未能找到单价输入框")  # 记录错误日志
                 raise Exception("未找到单价输入框")  # 抛出异常
-            
+
             # 清空并输入值
             try:
                 elem.clear()  # 清空输入框
@@ -853,8 +853,6 @@ class AddPlanPage(BasePage):
             return value or ""  # 返回值或空字符串
         except:  # 如果捕获到异常
             return ""  # 返回空字符串
-
-
 
     def get_deposit_value(self) -> str:
         """获取定金金额的值"""

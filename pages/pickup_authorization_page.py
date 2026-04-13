@@ -27,7 +27,7 @@ class PickupAuthorizationPage(BasePage):
     # 搜索确认按钮（输入订单号后点击搜索）
     SEARCH_CONFIRM_BTN = (By.XPATH, "//button[.//span/text()='查 询']")
     # 搜索结果标识（用于确认搜索完成）
-    SEARCH_RESULT_ORDER_NO = (By.XPATH, "//td[contains(., '{order_no}')]")  # 占位符，使用时替换order_no
+    SEARCH_RESULT_ORDER_NO_TPL = "//td[contains(., '{order_no}')]"  # 改为模板字符串
     # 无搜索结果提示
     NO_SEARCH_RESULT_TIP = (By.XPATH, "//div[@class='empty-table-custom_text' and text()='暂无数据']")
 
@@ -155,11 +155,14 @@ class PickupAuthorizationPage(BasePage):
         self.config = get_config()
         self.base_url = self.config.get('test_env', {}).get('base_url', '')
 
-    def click_pickup_manage(self):
+    def click_pickup_manage(self, pickup_manage_menu_locator=None, pickup_manage_page_title_locator=None):
         """点击左侧导航栏的"提货管理"按钮，进入提货管理页面"""
+        locator_menu = pickup_manage_menu_locator or self.PICKUP_MANAGE_MENU
+        locator_title = pickup_manage_page_title_locator or self.PICKUP_MANAGE_PAGE_TITLE
+
         try:
-            self.click_element(self.PICKUP_MANAGE_MENU, timeout=5)
-            self.wait.until(EC.visibility_of_element_located(self.PICKUP_MANAGE_PAGE_TITLE))
+            self.click_element(locator_menu, timeout=5)
+            self.wait.until(EC.visibility_of_element_located(locator_title))
             self.logger.info("✅ 成功进入提货管理页面")
         except TimeoutException:
             self.logger.error("❌ 点击提货管理按钮失败/页面未加载")
@@ -167,25 +170,30 @@ class PickupAuthorizationPage(BasePage):
             raise
 
     # ===================== 订单号搜索方法 =====================
-    def search_order_by_order_no(self, order_no):
+    def search_order_by_order_no(self, order_no, order_no_search_input_locator=None, search_confirm_btn_locator=None, search_result_order_no_tpl=None, no_search_result_tip_locator=None):
         """在提货管理页面，通过订单号搜索目标订单"""
+        locator_input = order_no_search_input_locator or self.ORDER_NO_SEARCH_INPUT
+        locator_btn = search_confirm_btn_locator or self.SEARCH_CONFIRM_BTN
+        tpl_result = search_result_order_no_tpl or self.SEARCH_RESULT_ORDER_NO_TPL
+        locator_no_result = no_search_result_tip_locator or self.NO_SEARCH_RESULT_TIP
+
         try:
             if not self.is_element_visible(self.PICKUP_MANAGE_PAGE_TITLE,):
                 self.click_pickup_manage()
 
-            self.clear_and_input(self.ORDER_NO_SEARCH_INPUT, order_no)
+            self.clear_and_input(locator_input, order_no)
             self.logger.info(f"📝 在提货管理页面输入订单号搜索：{order_no}")
 
-            self.click_element(self.SEARCH_CONFIRM_BTN,timeout=5)
+            self.click_element(locator_btn,timeout=5)
             self.logger.info("🔍 点击搜索按钮")
 
             try:
-                target_order = (By.XPATH, self.SEARCH_RESULT_ORDER_NO[1].format(order_no=order_no))
+                target_order = (By.XPATH, tpl_result.format(order_no=order_no))
                 self.wait.until(EC.visibility_of_element_located(target_order))
                 self.logger.info(f"✅ 搜索成功，找到订单：{order_no}")
                 return True
             except TimeoutException:
-                if self.is_element_visible(self.NO_SEARCH_RESULT_TIP):
+                if self.is_element_visible(locator_no_result):
                     self.logger.warning(f"⚠️  搜索失败，未找到订单：{order_no}")
                     return False
                 else:
@@ -197,10 +205,12 @@ class PickupAuthorizationPage(BasePage):
             raise
 
     # ===================== 提取真实提货单ID =====================
-    def get_pickup_id_by_order_no(self, order_no):
+    def get_pickup_id_by_order_no(self, order_no, order_div_tpl=None):
         """提取真实pickup_id（适配<div>包裹的订单号，基于data-row-key属性）"""
+        tpl_div = order_div_tpl or f"//tr[contains(@class, 'ant-table-row')]//div[contains(@class, 'text-#1061FF') and contains(text(), '{order_no}')]"
+
         try:
-            order_div = (By.XPATH, f"//tr[contains(@class, 'ant-table-row')]//div[contains(@class, 'text-#1061FF') and contains(text(), '{order_no}')]")
+            order_div = (By.XPATH, tpl_div)
             div_elem = self.wait.until(
                 EC.visibility_of_element_located(order_div),
                 message=f"未找到订单号{order_no}对应的div元素"
@@ -226,15 +236,17 @@ class PickupAuthorizationPage(BasePage):
             raise
 
     # ===================== 进入提货单详情页 =====================
-    def navigate_to_pickup_detail(self, pickup_id):
+    def navigate_to_pickup_detail(self, pickup_id, pickup_detail_title_locator=None, pickup_detail_entry_tpl=None):
         """进入提货单详情页"""
+        locator_title = pickup_detail_title_locator or self.PICKUP_DETAIL_TITLE
+        tpl_entry = pickup_detail_entry_tpl or f"//tr[contains(@data-row-key, '{pickup_id}')]//button[.//span/text()='详情']"
+
         try:
-            pickup_detail_entry = (By.XPATH,
-                                     f"//tr[contains(@data-row-key, '{pickup_id}')]//button[.//span/text()='详情']")
+            pickup_detail_entry = (By.XPATH, tpl_entry)
             self.click_element(pickup_detail_entry, timeout=5)
 
             self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_DETAIL_TITLE),
+                EC.visibility_of_element_located(locator_title),
                 message=f"进入提货单详情页超时（pickup_id: {pickup_id}）"
             )
             self.logger.info(f"✅ 成功进入提货单详情页（pickup_id: {pickup_id}）")
@@ -242,12 +254,17 @@ class PickupAuthorizationPage(BasePage):
             self.logger.error(f"❌ 未找到pickup_id={pickup_id}对应的详情按钮或详情页加载超时")
             self.take_screenshot(f"navigate_detail_failed_{pickup_id}")
             raise
-    def delete_shipment_in_current_page(self):
+    def delete_shipment_in_current_page(self, delete_confirm_popup_locator=None, delete_confirm_btn_locator=None, delete_success_tip_locator=None, generate_pickup_btn_locator=None):
         """
         在详情页删除提货记录（签章后还原订单状态）
         :return: True=删除成功，False=删除失败
         新手提示：删除后会验证"生成提货委托书"按钮重新出现，确保状态还原
         """
+        global delete_btn_locator
+        locator_delete_popup = delete_confirm_popup_locator or self.DELETE_CONFIRM_POPUP
+        locator_delete_btn = delete_confirm_btn_locator or self.DELETE_CONFIRM_BTN
+        locator_generate_btn = generate_pickup_btn_locator or self.GENERATE_PICKUP_BTN
+
         try:
             self.logger.info("🗑️  开始删除当前页面的提货记录")
 
@@ -259,11 +276,11 @@ class PickupAuthorizationPage(BasePage):
             delete_btn = None
             try:
                 self.logger.info("🔍 开始查找删除本次提货按钮")
-                
+
                 # 尝试获取页面上所有按钮
                 all_buttons = self.driver.find_elements(By.TAG_NAME, "button")
                 self.logger.info(f"📋 找到{len(all_buttons)}个按钮")
-                
+
                 # 遍历所有按钮，查找删除本次提货按钮
                 for i, btn in enumerate(all_buttons):
                     try:
@@ -274,7 +291,7 @@ class PickupAuthorizationPage(BasePage):
                             break
                     except Exception:
                         pass
-                
+
                 # 如果找到了删除按钮
                 if delete_btn:
                     # 检查按钮是否可见
@@ -282,7 +299,7 @@ class PickupAuthorizationPage(BasePage):
                         # 滚动到按钮位置
                         self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", delete_btn)
                         time.sleep(0.5)
-                    
+
                     # 再次检查按钮是否可见
                     if delete_btn.is_displayed():
                         self.logger.info("✅ 删除本次提货按钮可见")
@@ -291,7 +308,7 @@ class PickupAuthorizationPage(BasePage):
                         delete_btn = None
             except Exception as e:
                 self.logger.warning(f"⚠️  查找删除按钮时发生异常：{str(e)}")
-            
+
             if not delete_btn:
                 # 尝试使用XPATH定位器
                 try:
@@ -303,11 +320,11 @@ class PickupAuthorizationPage(BasePage):
                 except Exception:
                     self.logger.warning("⚠️  未找到删除本次提货按钮")
                     return False
-            
+
             # JS滚动：把按钮滚动到页面中间（避免被遮挡）
             self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", delete_btn)
             time.sleep(1)  # 等待滚动完成
-            
+
             # 尝试使用JavaScript点击按钮，这样可以绕过一些点击限制
             try:
                 self.logger.info("📌 尝试使用JavaScript点击删除按钮")
@@ -326,9 +343,9 @@ class PickupAuthorizationPage(BasePage):
 
             # 步骤2：确认删除
             # 等待删除确认弹窗可见
-            self.wait.until(EC.visibility_of_element_located(self.DELETE_CONFIRM_POPUP))
+            self.wait.until(EC.visibility_of_element_located(locator_delete_popup))
             # 点击确认删除按钮
-            self.click_element(self.DELETE_CONFIRM_BTN)
+            self.click_element(locator_delete_btn)
             self.logger.info("📌 确认删除提货记录")
 
             # 步骤3：等待操作完成（给页面3秒时间处理）
@@ -340,7 +357,7 @@ class PickupAuthorizationPage(BasePage):
             try:
                 # 等待生成按钮可点击（最长15秒）
                 generate_btn = WebDriverWait(self.driver, 15).until(
-                    EC.element_to_be_clickable(generate_btn_locator),
+                    EC.element_to_be_clickable(locator_generate_btn),
                     message="删除提货后，生成提货委托书按钮未重新出现"
                 )
 
@@ -389,22 +406,23 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("delete_shipment_failed_current")
             raise
 
-
-
     # ===================== 点击生成提货委托书按钮 =====================
-    def click_generate_pickup_btn(self, expect_popup=True):
+    def click_generate_pickup_btn(self, expect_popup=True, generate_pickup_btn_locator=None, pickup_popup_container_locator=None):
         """点击"生成提货委托书"按钮
 
         Args:
             expect_popup: 是否期望显示弹窗（有权限用户为True，无权限用户为False）
         """
+        locator_btn = generate_pickup_btn_locator or self.GENERATE_PICKUP_BTN
+        locator_popup = pickup_popup_container_locator or self.PICKUP_POPUP_CONTAINER
+
         try:
-            self.click_element(self.GENERATE_PICKUP_BTN, timeout=5)
+            self.click_element(locator_btn, timeout=5)
             self.logger.info("📌 点击生成提货委托书按钮")
 
             if expect_popup:
                 # 有权限用户：等待弹窗出现
-                self.wait.until(EC.visibility_of_element_located(self.PICKUP_POPUP_CONTAINER))
+                self.wait.until(EC.visibility_of_element_located(locator_popup))
                 self.logger.info("✅ 提货委托书信息确认弹窗已弹出")
             else:
                 # 无权限用户：不需要等待弹窗，可能直接显示错误提示
@@ -419,12 +437,14 @@ class PickupAuthorizationPage(BasePage):
         return self
 
     # ===================== 无权限错误提示获取 =====================
-    def get_no_auth_error(self):
+    def get_no_auth_error(self, no_auth_error_locator=None):
         """获取"无电子签署权限"的错误提示文本"""
+        locator_error = no_auth_error_locator or self.NO_AUTH_ERROR
+
         try:
             # 等待错误提示出现
             error_elements = WebDriverWait(self.driver, 10).until(
-                EC.presence_of_all_elements_located(self.NO_AUTH_ERROR),
+                EC.presence_of_all_elements_located(locator_error),
                 message="未找到无电子签署权限的错误提示"
             )
 
@@ -463,23 +483,29 @@ class PickupAuthorizationPage(BasePage):
             raise
 
     # ===================== 判断弹窗是否显示 =====================
-    def is_pickup_popup_show(self):
+    def is_pickup_popup_show(self, pickup_popup_container_locator=None):
         """判断"提货委托书信息确认"弹窗是否显示"""
+        locator_popup = pickup_popup_container_locator or self.PICKUP_POPUP_CONTAINER
+
         try:
-            self.wait.until(EC.visibility_of_element_located(self.PICKUP_POPUP_CONTAINER))
+            self.wait.until(EC.visibility_of_element_located(locator_popup))
             return True
         except TimeoutException:
             return False
 
     # ===================== 商品选择相关核心方法 =====================
-    def _get_pickup_goods_input(self):
+    def _get_pickup_goods_input(self, pickup_goods_input_1_locator=None, pickup_goods_input_2_locator=None, pickup_goods_dropdown_locator=None):
         """内部辅助方法：获取提货商品输入框"""
+        locator_input1 = pickup_goods_input_1_locator or self.PICKUP_GOODS_INPUT_1
+        locator_input2 = pickup_goods_input_2_locator or self.PICKUP_GOODS_INPUT_2
+        locator_dropdown = pickup_goods_dropdown_locator or self.PICKUP_GOODS_DROPDOWN
+
         input_elem = None
         # 尝试备选定位器1
         try:
             self.logger.info("🔍 尝试定位商品输入框（备选定位器1：直接匹配input）")
             input_elem = self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_GOODS_INPUT_1),
+                EC.visibility_of_element_located(locator_input1),
                 message="备选定位器1未找到商品输入框"
             )
             self.logger.info("✅ 通过备选定位器1找到商品输入框")
@@ -491,7 +517,7 @@ class PickupAuthorizationPage(BasePage):
         try:
             self.logger.info("🔍 尝试定位商品输入框（备选定位器2：优化后的下拉框容器内input）")
             dropdown_elem = self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_GOODS_DROPDOWN),
+                EC.visibility_of_element_located(locator_dropdown),
                 message="未找到商品下拉框容器（ant-select-selector）"
             )
             input_elem = dropdown_elem.find_element(By.XPATH, ".//input")
@@ -501,14 +527,19 @@ class PickupAuthorizationPage(BasePage):
             self.logger.warning(f"⚠️  备选定位器2定位失败：{str(e)}")
             return None
 
-    def get_pickup_goods_info(self):
+    def get_pickup_goods_info(self, **locators):
         """获取提货商品下拉框的所有信息（有效选项、置灰选项、默认选中）"""
+        locator_popup = locators.get('pickup_popup_container', self.PICKUP_POPUP_CONTAINER)
+        locator_label = locators.get('pickup_goods_label', self.PICKUP_GOODS_LABEL)
+        locator_selected = locators.get('pickup_goods_selected_item', self.PICKUP_GOODS_SELECTED_ITEM)
+        locator_dropdown = locators.get('pickup_goods_dropdown', self.PICKUP_GOODS_DROPDOWN)
+
         try:
             self.logger.info("📋 开始获取提货商品信息")
 
             # 1. 确认弹窗已打开，并等待内部表单加载
             popup_elem = self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_POPUP_CONTAINER),
+                EC.visibility_of_element_located(locator_popup),
                 message="提货委托书弹窗未显示"
             )
             self.logger.info("✅ 弹窗已确认显示")
@@ -516,19 +547,23 @@ class PickupAuthorizationPage(BasePage):
             # 2. 等待标签元素加载
             time.sleep(1)
             self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_GOODS_LABEL),
+                EC.visibility_of_element_located(locator_label),
                 message="未找到提货商品相关标签"
             )
             self.logger.info("✅ 提货商品标签已找到")
 
             # 3. 获取商品输入框和默认选中商品
-            input_elem = self._get_pickup_goods_input()
+            input_elem = self._get_pickup_goods_input(
+                pickup_goods_input_1_locator=locators.get('pickup_goods_input_1'),
+                pickup_goods_input_2_locator=locators.get('pickup_goods_input_2'),
+                pickup_goods_dropdown_locator=locator_dropdown
+            )
             selected_good = ""
 
             # 优先从选中项文本获取默认商品
             try:
                 selected_elem = self.wait.until(
-                    EC.visibility_of_element_located(self.PICKUP_GOODS_SELECTED_ITEM),
+                    EC.visibility_of_element_located(locator_selected),
                     message="未找到默认选中的商品文本"
                 )
                 selected_good = selected_elem.text.strip()
@@ -543,7 +578,7 @@ class PickupAuthorizationPage(BasePage):
             # 4. 展开下拉框
             self.logger.info("📌 尝试展开商品下拉框")
             dropdown_elem = self.wait.until(
-                EC.element_to_be_clickable(self.PICKUP_GOODS_DROPDOWN),
+                EC.element_to_be_clickable(locator_dropdown),
                 message="商品下拉框容器不可点击"
             )
 
@@ -618,8 +653,11 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("get_pickup_goods_info_exception")
             raise
 
-    def select_pickup_good(self, goods_name):
+    def select_pickup_good(self, goods_name, **locators):
         """选择指定的提货商品"""
+        locator_dropdown = locators.get('pickup_goods_dropdown', self.PICKUP_GOODS_DROPDOWN)
+        locator_selected = locators.get('pickup_goods_selected_item', self.PICKUP_GOODS_SELECTED_ITEM)
+
         max_retry = 2
         retry_count = 0
 
@@ -629,7 +667,7 @@ class PickupAuthorizationPage(BasePage):
 
                 # 强制展开下拉框
                 dropdown_container = self.wait.until(
-                    EC.element_to_be_clickable(self.PICKUP_GOODS_DROPDOWN),
+                    EC.element_to_be_clickable(locator_dropdown),
                     message="商品下拉框容器不可点击"
                 )
                 self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", dropdown_container)
@@ -667,7 +705,7 @@ class PickupAuthorizationPage(BasePage):
 
                 # 验证选择结果
                 selected_elem = WebDriverWait(self.driver, 2).until(
-                    EC.visibility_of_element_located(self.PICKUP_GOODS_SELECTED_ITEM),
+                    EC.visibility_of_element_located(locator_selected),
                     message="未找到选中文本显示元素"
                 )
                 selected_text = selected_elem.text.strip()
@@ -701,14 +739,20 @@ class PickupAuthorizationPage(BasePage):
         return False
 
     # ===================== 地址相关方法 =====================
-    def quick_select_address(self):
+    def quick_select_address(self, **locators):
         """快速选择第一个提货地址（仅校验地址非空）"""
+        locator_quick_btn = locators.get('quick_select_address_btn', self.QUICK_SELECT_ADDRESS_BTN)
+        locator_addr_popup = locators.get('address_select_popup', self.ADDRESS_SELECT_POPUP)
+        locator_first_addr = locators.get('first_address_checkbox', "//tbody[@class='ant-table-tbody']//tr[contains(@class, 'ant-table-row')][1]/td[1]//div[contains(@class, 'custom-checkbox')]")
+        locator_addr_confirm = locators.get('address_popup_confirm_btn', self.ADDRESS_POPUP_CONFIRM_BTN)
+        locator_addr_display = locators.get('pickup_address_display', self.PICKUP_ADDRESS_DISPLAY)
+
         try:
             self.logger.info("📌 开始执行地址快速选择操作（选择第一个地址）")
 
             # 步骤1：点击"快速选择"按钮
             quick_btn = self.wait.until(
-                EC.element_to_be_clickable(self.QUICK_SELECT_ADDRESS_BTN),
+                EC.element_to_be_clickable(locator_quick_btn),
                 message="提货委托书弹窗内未找到「快速选择」按钮"
             )
             quick_btn.click()
@@ -716,15 +760,13 @@ class PickupAuthorizationPage(BasePage):
 
             # 步骤2：等待地址选择弹窗出现
             self.wait.until(
-                EC.visibility_of_element_located(self.ADDRESS_SELECT_POPUP),
+                EC.visibility_of_element_located(locator_addr_popup),
                 message="地址选择弹窗未弹出"
             )
             self.logger.info("✅ 地址选择弹窗已显示")
 
             # 步骤3：定位并点击第一个地址的选择框
-            first_address_locator = (By.XPATH,
-                                     "//tbody[@class='ant-table-tbody']//tr[contains(@class, 'ant-table-row')][1]/td[1]//div[contains(@class, 'custom-checkbox')]"
-                                     )
+            first_address_locator = (By.XPATH, locator_first_addr)
             first_address_checkbox = self.wait.until(
                 EC.element_to_be_clickable(first_address_locator),
                 message="地址弹窗内未找到第一个地址的选择框"
@@ -734,7 +776,7 @@ class PickupAuthorizationPage(BasePage):
 
             # 步骤4：点击地址弹窗的"确 认"按钮
             confirm_btn = self.wait.until(
-                EC.element_to_be_clickable(self.ADDRESS_POPUP_CONFIRM_BTN),
+                EC.element_to_be_clickable(locator_addr_confirm),
                 message="地址弹窗内未找到「确 认」按钮"
             )
             confirm_btn.click()
@@ -745,7 +787,7 @@ class PickupAuthorizationPage(BasePage):
 
             # 步骤5：仅校验提货地址非空
             pickup_addr_span = self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_ADDRESS_DISPLAY),
+                EC.visibility_of_element_located(locator_addr_display),
                 message="提货地址显示元素未找到"
             )
             filled_addr = pickup_addr_span.text.strip() or pickup_addr_span.get_attribute("title").strip()
@@ -779,21 +821,22 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("jump_to_sign_page_failed")
             raise
 
-
-
     # ===================== 提交相关核心方法 =====================
-    def submit_pickup_order(self, wait_for_sign=False):
+    def submit_pickup_order(self, wait_for_sign=False, pickup_popup_container_locator=None, submit_btn_locator=None):
         """点击生成并预览按钮（提交提货委托书表单）
-        
+
         Args:
             wait_for_sign: 是否等待签章弹窗出现（有权限用户为True，无权限用户为False）
         """
+        locator_popup = pickup_popup_container_locator or self.PICKUP_POPUP_CONTAINER
+        locator_submit = submit_btn_locator or self.SUBMIT_BTN
+
         try:
             self.logger.info("📌 点击生成并预览按钮")
 
             # 滚动到弹窗底部，确保按钮可见
             popup_elem = self.wait.until(
-                EC.visibility_of_element_located(self.PICKUP_POPUP_CONTAINER),
+                EC.visibility_of_element_located(locator_popup),
                 message="提货委托书弹窗未显示"
             )
             self.driver.execute_script("arguments[0].scrollTop = arguments[0].scrollHeight;", popup_elem)
@@ -801,11 +844,11 @@ class PickupAuthorizationPage(BasePage):
 
             # 点击提交按钮
             submit_btn = self.wait.until(
-                EC.element_to_be_clickable(self.SUBMIT_BTN),
+                EC.element_to_be_clickable(locator_submit),
                 message="生成并预览按钮未找到/不可点击"
             )
             submit_btn.click()
-            
+
             if wait_for_sign:
                 self.logger.info("✅ 已点击生成并预览按钮，等待签章弹窗出现")
                 # 等待签章弹窗出现
@@ -822,19 +865,21 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("submit_pickup_order_failure")
             raise
 
-    def get_required_tips(self):
+    def get_required_tips(self, required_tips_locator=None):
         """获取所有必填项错误提示"""
+        locator_tips = required_tips_locator or self.REQUIRED_TIPS
+
         try:
             self.logger.info("🔍 开始获取必填项错误提示")
 
             # 等待错误提示出现
             self.wait.until(
-                EC.visibility_of_element_located(self.REQUIRED_TIPS),
+                EC.visibility_of_element_located(locator_tips),
                 message="未找到必填项错误提示"
             )
 
             # 获取所有错误提示元素
-            tip_elements = self.driver.find_elements(*self.REQUIRED_TIPS)
+            tip_elements = self.driver.find_elements(*locator_tips)
             tips = []
             for elem in tip_elements:
                 tip_text = elem.text.strip()
@@ -853,14 +898,16 @@ class PickupAuthorizationPage(BasePage):
             raise
 
     # ===================== iframe签章相关方法 =====================
-    def switch_to_sign_iframe(self):
+    def switch_to_sign_iframe(self, sign_iframe_locator=None):
         """切换到签章弹窗的iframe"""
+        locator_iframe = sign_iframe_locator or self.SIGN_IFRAME
+
         try:
             self.logger.info("🔄 开始切换到签章弹窗iframe")
 
             # 等待iframe出现
             iframe = self.wait.until(
-                EC.presence_of_element_located(self.SIGN_IFRAME),
+                EC.presence_of_element_located(locator_iframe),
                 message="未找到签章弹窗iframe"
             )
 
@@ -889,8 +936,10 @@ class PickupAuthorizationPage(BasePage):
             self.logger.error(f"❌ 切换回主文档失败：{str(e)}")
             raise
 
-    def click_confirm_sign_in_iframe(self):
+    def click_confirm_sign_in_iframe(self, iframe_confirm_sign_btn_locator=None):
         """在iframe中点击确认签署按钮"""
+        locator_confirm = iframe_confirm_sign_btn_locator or self.IFRAME_CONFIRM_SIGN_BTN
+
         try:
             self.logger.info("📌 在iframe中点击确认签署按钮")
 
@@ -899,7 +948,7 @@ class PickupAuthorizationPage(BasePage):
 
             # 查找确认签署按钮
             confirm_btn = WebDriverWait(self.driver, 10).until(
-                EC.element_to_be_clickable(self.IFRAME_CONFIRM_SIGN_BTN),
+                EC.element_to_be_clickable(locator_confirm),
                 message="iframe中未找到确认签署按钮"
             )
 
@@ -921,14 +970,16 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("iframe_click_confirm_sign_failure")
             raise
 
-    def click_get_verify_code_in_iframe(self):
+    def click_get_verify_code_in_iframe(self, iframe_get_verify_code_btn_locator=None):
         """在iframe中点击获取验证码按钮"""
+        locator_get_code = iframe_get_verify_code_btn_locator or self.IFRAME_GET_VERIFY_CODE_BTN
+
         try:
             self.logger.info("📱 点击获取验证码按钮")
 
             # 查找获取验证码按钮
             get_code_btn = WebDriverWait(self.driver, 10).until(
-                EC.element_to_be_clickable(self.IFRAME_GET_VERIFY_CODE_BTN),
+                EC.element_to_be_clickable(locator_get_code),
                 message="iframe中未找到获取验证码按钮"
             )
 
@@ -955,14 +1006,16 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("iframe_click_get_verify_code_failure")
             raise
 
-    def input_verify_code_in_iframe(self, code):
+    def input_verify_code_in_iframe(self, code, iframe_verify_code_input_locator=None):
         """在iframe中输入验证码"""
+        locator_input = iframe_verify_code_input_locator or self.IFRAME_VERIFY_CODE_INPUT
+
         try:
             self.logger.info(f"📝 在iframe中输入验证码: {code}")
 
             # 查找验证码输入框
             code_input = WebDriverWait(self.driver, 10).until(
-                EC.visibility_of_element_located(self.IFRAME_VERIFY_CODE_INPUT),
+                EC.visibility_of_element_located(locator_input),
                 message="iframe中未找到验证码输入框"
             )
 
@@ -978,14 +1031,16 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("iframe_input_verify_code_failure")
             raise
 
-    def click_verify_code_confirm_in_iframe(self):
+    def click_verify_code_confirm_in_iframe(self, iframe_verify_code_confirm_btn_locator=None):
         """点击验证码确认按钮"""
+        locator_confirm = iframe_verify_code_confirm_btn_locator or self.IFRAME_VERIFY_CODE_CONFIRM_BTN
+
         try:
             self.logger.info("📌 点击验证码确认按钮")
 
             # 查找验证码确认按钮
             confirm_btn = WebDriverWait(self.driver, 10).until(
-                EC.element_to_be_clickable(self.IFRAME_VERIFY_CODE_CONFIRM_BTN),
+                EC.element_to_be_clickable(locator_confirm),
                 message="iframe中未找到验证码确认按钮"
             )
 
@@ -1046,7 +1101,7 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("close_sign_popup_failure")
             raise
 
-    def complete_sign_process(self, verify_code="999999"):
+    def complete_sign_process(self, verify_code="999999", **locators):
         """完整的签章流程处理
         预发环境：正常填写验证码
         正式环境：跳过验证码操作，直接认为通过
@@ -1059,10 +1114,10 @@ class PickupAuthorizationPage(BasePage):
             self.logger.info(f"当前测试环境: {current_env}")
 
             # 1. 切换到签章iframe
-            self.switch_to_sign_iframe()
+            self.switch_to_sign_iframe(locators.get('sign_iframe'))
 
             # 2. 点击确认签署按钮
-            self.click_confirm_sign_in_iframe()
+            self.click_confirm_sign_in_iframe(locators.get('iframe_confirm_sign_btn'))
 
             # 根据环境决定是否执行验证码操作
             if current_env == "production":
@@ -1074,13 +1129,13 @@ class PickupAuthorizationPage(BasePage):
                 # 预发环境：正常执行验证码操作
                 self.logger.info("ℹ️  预发环境，执行验证码操作")
                 # 3. 点击获取验证码按钮
-                self.click_get_verify_code_in_iframe()
+                self.click_get_verify_code_in_iframe(locators.get('iframe_get_verify_code_btn'))
 
                 # 4. 输入验证码
-                self.input_verify_code_in_iframe(verify_code)
+                self.input_verify_code_in_iframe(verify_code, locators.get('iframe_verify_code_input'))
 
                 # 5. 点击验证码确认按钮
-                self.click_verify_code_confirm_in_iframe()
+                self.click_verify_code_confirm_in_iframe(locators.get('iframe_verify_code_confirm_btn'))
 
             # 6. 等待签章完成
             time.sleep(5)
@@ -1106,7 +1161,7 @@ class PickupAuthorizationPage(BasePage):
                     # 基于SVG路径的定位
                     (By.XPATH, "//*[name()='svg']/*[name()='path' and contains(@d, 'M799.86 166.31')]"),
                 ]
-                
+
                 for locator in close_buttons:
                     try:
                         close_btn = self.wait.until(EC.element_to_be_clickable(locator), timeout=3)
@@ -1116,7 +1171,7 @@ class PickupAuthorizationPage(BasePage):
                         break
                     except Exception:
                         continue
-                
+
                 # 等待弹窗关闭
                 time.sleep(3)
             except Exception as e:
@@ -1131,29 +1186,31 @@ class PickupAuthorizationPage(BasePage):
             return False
 
     # ===================== 上传提货委托书相关方法 =====================
-    def hover_upload_pickup_auth_btn(self):
+    def hover_upload_pickup_auth_btn(self, upload_pickup_auth_btn_locator=None):
         """鼠标移入上传提货委托书按钮"""
+        locator_upload_btn = upload_pickup_auth_btn_locator or self.UPLOAD_PICKUP_AUTH_BTN
+
         try:
             upload_btn = self.wait.until(
-                EC.element_to_be_clickable(self.UPLOAD_PICKUP_AUTH_BTN),
+                EC.element_to_be_clickable(locator_upload_btn),
                 message="未找到上传提货委托书按钮"
             )
-            
+
             # 打印按钮信息，确保找到正确的按钮
             self.logger.info(f"找到上传提货委托书按钮：文本='{upload_btn.text}', class='{upload_btn.get_attribute('class')}'")
-            
+
             # 确保按钮在可视区域内
             self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", upload_btn)
             time.sleep(1)
-            
+
             # 鼠标移入操作，使用更精确的鼠标操作
             from selenium.webdriver.common.action_chains import ActionChains
             action = ActionChains(self.driver)
             action.move_to_element(upload_btn).pause(1).perform()
-            
+
             # 增加等待时间，确保浮窗完全显示
             time.sleep(3)
-            
+
             # 直接检查目标浮窗元素是否出现
             try:
                 target_popover = self.wait.until(
@@ -1166,7 +1223,7 @@ class PickupAuthorizationPage(BasePage):
                     self.logger.warning("⚠️  上传选项浮窗存在但不可见")
             except Exception as e:
                 self.logger.warning(f"检查上传选项浮窗失败：{str(e)}")
-            
+
             self.logger.info("✅ 鼠标移入上传提货委托书按钮，等待浮窗显示")
             return True
         except Exception as e:
@@ -1174,21 +1231,23 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("hover_upload_pickup_auth_btn_failure")
             return False
 
-    def click_normal_doc_upload_option(self):
+    def click_normal_doc_upload_option(self, normal_doc_upload_option_locator=None):
         """点击浮窗中的单据正常上传方式"""
+        locator_option = normal_doc_upload_option_locator or self.NORMAL_DOC_UPLOAD_OPTION
+
         try:
             # 等待浮窗出现
             time.sleep(2)  # 等待浮窗弹出
-            
+
             # 使用用户提供的HTML结构定位
             locator = (By.XPATH, "//div[@class='ant-popover-inner-content']//div[@class='p-[0px_18px] text-align-center']//div[contains(@class, 'hover:text-#ff8500') and contains(text(), '单据正常')]")
-            
+
             # 等待元素可点击
             normal_option = self.wait.until(
                 EC.element_to_be_clickable(locator),
                 message="未找到单据正常上传选项"
             )
-            
+
             # 点击元素
             normal_option.click()
             self.logger.info("✅ 点击浮窗中的单据正常上传方式")
@@ -1208,35 +1267,37 @@ class PickupAuthorizationPage(BasePage):
         base_dir = os.path.dirname(os.path.abspath(__file__))
         # 测试文件存放目录：当前脚本目录→上一级→test_files文件夹
         test_files_dir = os.path.join(base_dir, "..", "test_files")
-        
+
         # 拼接文件完整路径
         file_path = os.path.join(test_files_dir, file_name)
-        
+
         # 检查文件是否存在
         if not os.path.exists(file_path):
             raise FileNotFoundError(f"测试文件不存在：{file_path}")
-        
+
         # 返回文件绝对路径
         return os.path.abspath(file_path)
 
-    def upload_file(self, file_path):
+    def upload_file(self, file_path, file_upload_input_locator=None):
         """选择并上传文件"""
+        locator_input = file_upload_input_locator or self.FILE_UPLOAD_INPUT
+
         try:
             # 确保使用绝对路径
             if not os.path.isabs(file_path):
                 file_path = self._get_test_file_path(file_path)
-            
+
             # 等待文件上传输入框出现
             file_input = self.wait.until(
-                EC.presence_of_element_located(self.FILE_UPLOAD_INPUT),
+                EC.presence_of_element_located(locator_input),
                 message="未找到文件上传输入框"
             )
             self.logger.info("✅ 上传输入框已找到")
-            
+
             # 发送文件路径
             file_input.send_keys(file_path)
             self.logger.info(f"✅ 文件上传成功：{file_path}")
-            
+
             # 等待并点击确定按钮
             time.sleep(1)
             confirm_btn_locators = [
@@ -1244,7 +1305,7 @@ class PickupAuthorizationPage(BasePage):
                 (By.XPATH, "//button[.//span[text()='确 定']]"),
                 (By.XPATH, "//button[contains(text(), '确 定')]")
             ]
-            
+
             confirm_btn = None
             for i, locator in enumerate(confirm_btn_locators):
                 try:
@@ -1260,7 +1321,7 @@ class PickupAuthorizationPage(BasePage):
                 except Exception as e:
                     self.logger.warning(f"定位确定按钮失败（方法{i+1}）：{str(e)}")
                     continue
-            
+
             if confirm_btn:
                 # 确保按钮在可视区域内
                 self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", confirm_btn)
@@ -1270,23 +1331,25 @@ class PickupAuthorizationPage(BasePage):
                 self.logger.info("✅ 点击确定按钮")
             else:
                 self.logger.warning("⚠️  未找到确定按钮，继续执行后续操作")
-            
+
             return True
         except Exception as e:
             self.logger.error(f"❌ 上传文件失败：{str(e)}")
             self.take_screenshot("upload_file_failed")
             return False
 
-    def click_check_page_submit(self):
+    def click_check_page_submit(self, check_page_submit_btn_locator=None):
         """在信息核对页点击提交"""
+        locator_submit = check_page_submit_btn_locator or self.CHECK_PAGE_SUBMIT_BTN
+
         try:
             # 等待文件上传完成
             time.sleep(2)
-            
+
             # 尝试多种定位方式
             submit_btn_locators = [
                 # 精确匹配用户提供的HTML结构
-                (By.XPATH, "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary') and .//span[text()='提 交']]"),
+                locator_submit,
                 # 包含class的定位器
                 (By.XPATH, "//button[contains(@class, 'css-1s5lla0') and .//span[text()='提 交']]"),
                 # 只根据文本定位
@@ -1294,7 +1357,7 @@ class PickupAuthorizationPage(BasePage):
                 # 更通用的定位器
                 (By.XPATH, "//button[contains(text(), '提 交')]")
             ]
-            
+
             submit_btn = None
             for i, locator in enumerate(submit_btn_locators):
                 try:
@@ -1310,7 +1373,7 @@ class PickupAuthorizationPage(BasePage):
                 except Exception as e:
                     self.logger.warning(f"定位提交按钮失败（方法{i+1}）：{str(e)}")
                     continue
-            
+
             if not submit_btn:
                 # 尝试查找页面上所有按钮，打印信息以便调试
                 try:
@@ -1326,11 +1389,11 @@ class PickupAuthorizationPage(BasePage):
                 except Exception as e:
                     self.logger.warning(f"查找页面按钮失败：{str(e)}")
                 raise Exception("所有定位方法都失败，未找到提交按钮")
-            
+
             # 确保按钮在可视区域内
             self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", submit_btn)
             time.sleep(1)
-            
+
             # 点击提交按钮
             submit_btn.click()
             self.logger.info("✅ 点击提交按钮")
@@ -1340,19 +1403,19 @@ class PickupAuthorizationPage(BasePage):
             self.take_screenshot("click_check_page_submit_failure")
             return False
 
-    def upload_pickup_authorization(self, file_path, committed_tons=None):
+    def upload_pickup_authorization(self, file_path, committed_tons=None, **locators):
         """上传提货委托书"""
         try:
             self.logger.info("📤 开始上传提货委托书")
 
             # 1. 鼠标移入上传按钮
-            self.hover_upload_pickup_auth_btn()
+            self.hover_upload_pickup_auth_btn(locators.get('upload_pickup_auth_btn'))
 
             # 2. 选择单据正常上传方式
-            self.click_normal_doc_upload_option()
+            self.click_normal_doc_upload_option(locators.get('normal_doc_upload_option'))
 
             # 3. 上传文件
-            self.upload_file(file_path)
+            self.upload_file(file_path, locators.get('file_upload_input'))
 
             # 4. 如果需要设置委托吨数
             if committed_tons:
@@ -1360,14 +1423,14 @@ class PickupAuthorizationPage(BasePage):
                 # 等待信息核对页加载（增加等待时间）
                 import time
                 time.sleep(3)  # 增加等待时间
-                
+
                 # 尝试设置委托吨数和提货时间，但不阻塞整个上传流程
                 try:
                     # 只使用成功的定位方式
                     tons_input_locators = [
                         (By.XPATH, "//input[@class='ant-input-number-input']"),  # 根据用户提供的HTML结构
                     ]
-                    
+
                     tons_input = None
                     for locator in tons_input_locators:
                         try:
@@ -1381,7 +1444,7 @@ class PickupAuthorizationPage(BasePage):
                         except Exception as e:
                             self.logger.warning(f"定位吨数输入框失败（方法）：{str(e)}")
                             continue
-                    
+
                     if tons_input:
                         # 设置委托吨数
                         # 先清除输入框内容（使用多种方式确保清除干净）
@@ -1398,7 +1461,7 @@ class PickupAuthorizationPage(BasePage):
                         self.logger.info(f"✅ 已设置委托吨数为：{committed_tons}吨")
                     else:
                         self.logger.warning("⚠️  未找到吨数输入框，跳过设置委托吨数")
-                    
+
                     # 设置提货时间为今天
                     self.logger.info("📝 设置提货时间为今天")
                     try:
@@ -1409,7 +1472,7 @@ class PickupAuthorizationPage(BasePage):
                         )
                         date_picker.click()
                         self.logger.info("✅ 点击日期输入框成功")
-                        
+
                         # 点击今天按钮
                         today_btn = self.wait.until(
                             EC.element_to_be_clickable((By.XPATH, "//a[@class='ant-picker-today-btn']")),
@@ -1424,7 +1487,7 @@ class PickupAuthorizationPage(BasePage):
                     # 继续执行，不阻塞上传流程
 
             # 5. 点击提交按钮
-            self.click_check_page_submit()
+            self.click_check_page_submit(locators.get('check_page_submit_btn'))
 
             # 6. 尝试验证上传成功，但不阻塞整个流程
             try:
@@ -1445,19 +1508,22 @@ class PickupAuthorizationPage(BasePage):
             return False
 
     # ===================== 批次汇总列表相关方法 =====================
-    def get_batch_summary_records(self):
+    def get_batch_summary_records(self, batch_summary_list_locator=None, batch_record_row_locator=None):
         """获取批次汇总列表记录"""
+        locator_list = batch_summary_list_locator or self.BATCH_SUMMARY_LIST
+        locator_row = batch_record_row_locator or self.BATCH_RECORD_ROW
+
         try:
             self.logger.info("📋 获取批次汇总列表记录")
 
             # 等待批次汇总列表加载
             self.wait.until(
-                EC.visibility_of_element_located(self.BATCH_SUMMARY_LIST),
+                EC.visibility_of_element_located(locator_list),
                 message="批次汇总列表未加载"
             )
 
             # 获取所有批次记录
-            records = self.driver.find_elements(*self.BATCH_RECORD_ROW)
+            records = self.driver.find_elements(*locator_row)
             self.logger.info(f"✅ 找到{len(records)}条批次记录")
 
             return records
@@ -1495,7 +1561,7 @@ class PickupAuthorizationPage(BasePage):
                 EC.visibility_of_element_located((By.XPATH, "//tbody[@class='ant-table-tbody']")),
                 message="货物明细表格未加载"
             )
-            
+
             # 尝试从货物明细表格中获取已提吨数（第4列，根据用户提供的HTML结构）
             try:
                 # 已提吨数位于第4列（colstart="3"）
@@ -1508,7 +1574,7 @@ class PickupAuthorizationPage(BasePage):
                 return actual_tons
             except Exception as e:
                 self.logger.warning(f"尝试通过精确位置查找已提吨数失败：{str(e)}")
-            
+
             # 如果没有找到，尝试查找包含特定结构的td元素（根据用户提供的HTML）
             try:
                 # 查找包含"-"的td元素（已提吨数的结构）
@@ -1520,18 +1586,20 @@ class PickupAuthorizationPage(BasePage):
                     return actual_tons
             except Exception as e:
                 self.logger.warning(f"尝试通过特定结构查找已提吨数失败：{str(e)}")
-            
+
             # 如果没有找到，返回空字符串
             return ""
         except Exception as e:
             self.logger.error(f"❌ 获取实提吨数失败：{str(e)}")
             return ""
 
-    def get_goods_name(self):
+    def get_goods_name(self, goods_name_column_locator=None):
         """获取商品名称"""
+        locator_name = goods_name_column_locator or self.GOODS_NAME_COLUMN
+
         try:
             goods_elem = self.wait.until(
-                EC.visibility_of_element_located(self.GOODS_NAME_COLUMN),
+                EC.visibility_of_element_located(locator_name),
                 message="未找到商品名称列"
             )
             return goods_elem.text.strip()
@@ -1539,11 +1607,13 @@ class PickupAuthorizationPage(BasePage):
             self.logger.error(f"❌ 获取商品名称失败：{str(e)}")
             return ""
 
-    def get_logistics_status(self):
+    def get_logistics_status(self, logistics_status_column_locator=None):
         """获取物流状态"""
+        locator_status = logistics_status_column_locator or self.LOGISTICS_STATUS_COLUMN
+
         try:
             status_elem = self.wait.until(
-                EC.visibility_of_element_located(self.LOGISTICS_STATUS_COLUMN),
+                EC.visibility_of_element_located(locator_status),
                 message="未找到物流状态列"
             )
             return status_elem.text.strip()
@@ -1551,11 +1621,13 @@ class PickupAuthorizationPage(BasePage):
             self.logger.error(f"❌ 获取物流状态失败：{str(e)}")
             return ""
 
-    def check_upload_auth_button_display(self):
+    def check_upload_auth_button_display(self, upload_pickup_auth_btn_locator=None):
         """检查上传提货委托书按钮是否显示"""
+        locator_btn = upload_pickup_auth_btn_locator or self.UPLOAD_PICKUP_AUTH_BTN
+
         try:
             upload_btn = self.wait.until(
-                EC.visibility_of_element_located(self.UPLOAD_PICKUP_AUTH_BTN),
+                EC.visibility_of_element_located(locator_btn),
                 message="未找到上传提货委托书按钮"
             )
             return upload_btn.is_displayed()
@@ -1579,7 +1651,7 @@ class PickupAuthorizationPage(BasePage):
         """获取委托吨数"""
         try:
             self.logger.info("📋 获取委托吨数")
-            
+
             # 从批次汇总列表中获取委托吨数（批次记录已经验证包含正确的吨数）
             records = self.get_batch_summary_records()
             if records:
@@ -1587,7 +1659,7 @@ class PickupAuthorizationPage(BasePage):
                 latest_record = records[-1]
                 batch_info = latest_record.text
                 self.logger.info(f"📋 批次记录文本：{batch_info}")
-                
+
                 # 从批次记录文本中提取吨数信息
                 import re
                 ton_match = re.search(r'(\d+\.?\d*)吨', batch_info)
@@ -1595,16 +1667,16 @@ class PickupAuthorizationPage(BasePage):
                     committed_tons = ton_match.group(1)
                     self.logger.info(f"✅ 从批次记录中获取到委托吨数：{committed_tons}")
                     return committed_tons
-            
+
             # 如果从批次记录获取失败，尝试从货物明细表格获取
             self.logger.warning("⚠️ 从批次记录获取吨数失败，尝试从货物明细表格获取")
-            
+
             # 等待货物明细表格加载
             self.wait.until(
                 EC.visibility_of_element_located((By.XPATH, "//tbody[@class='ant-table-tbody']")),
                 message="货物明细表格未加载"
             )
-            
+
             # 尝试查找包含"吨"的td元素
             try:
                 tons_elements = self.driver.find_elements(By.XPATH, "//td[@class='ant-table-cell' and contains(., '吨')]")
@@ -1622,14 +1694,14 @@ class PickupAuthorizationPage(BasePage):
                             return committed_tons
             except Exception as e:
                 self.logger.warning(f"尝试通过包含'吨'查找委托吨数失败：{str(e)}")
-            
+
             # 如果没有找到，返回空字符串
             return ""
         except Exception as e:
             self.logger.error(f"❌ 获取委托吨数失败：{str(e)}")
             return ""
 
-    def upload_pickup_voucher(self, file_path, actual_tons=None, set_today=False):
+    def upload_pickup_voucher(self, file_path, actual_tons=None, set_today=False, time=None, **locators):
         """上传提货凭证"""
         try:
             self.logger.info("📤 开始上传提货凭证")
@@ -1662,21 +1734,21 @@ class PickupAuthorizationPage(BasePage):
                 self.logger.warning(f"⚠️  未找到单据正常上传选项：{str(e)}，继续执行")
 
             # 3. 上传文件
-            self.upload_file(file_path)
+            self.upload_file(file_path, locators.get('file_upload_input'))
 
             # 4. 如果需要设置实际吨数和提货时间
             if actual_tons or set_today:
                 self.logger.info("📝 设置实际提货信息")
                 import time
                 time.sleep(3)
-                
+
                 try:
                     # 设置实际吨数
                     if actual_tons:
                         tons_input_locators = [
                             (By.XPATH, "//input[@class='ant-input-number-input']"),
                         ]
-                        
+
                         tons_input = None
                         for locator in tons_input_locators:
                             try:
@@ -1687,7 +1759,7 @@ class PickupAuthorizationPage(BasePage):
                                 break
                             except Exception as e:
                                 continue
-                        
+
                         if tons_input:
                             from selenium.webdriver.common.keys import Keys
                             tons_input.clear()
@@ -1697,7 +1769,7 @@ class PickupAuthorizationPage(BasePage):
                             tons_input.send_keys(actual_tons)
                             time.sleep(0.5)
                             self.logger.info(f"✅ 已设置实际吨数为：{actual_tons}吨")
-                    
+
                     # 设置提货时间为今天
                     if set_today:
                         try:
@@ -1718,7 +1790,7 @@ class PickupAuthorizationPage(BasePage):
                     self.logger.warning(f"⚠️  设置实际提货信息失败：{str(e)}")
 
             # 5. 点击提交按钮
-            self.click_check_page_submit()
+            self.click_check_page_submit(locators.get('check_page_submit_btn'))
 
             # 6. 尝试验证上传成功
             try:

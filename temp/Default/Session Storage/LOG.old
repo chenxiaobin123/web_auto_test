@@ -1,2 +1,3 @@
-2026/03/30-18:11:00.623 3cb4 Creating DB C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Session Storage since it was missing.
-2026/03/30-18:11:01.380 3cb4 Reusing MANIFEST C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Session Storage/MANIFEST-000001
+2026/03/31-22:06:21.390 c42c Reusing MANIFEST C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Session Storage/MANIFEST-000001
+2026/03/31-22:06:21.391 c42c Recovering log #4
+2026/03/31-22:06:21.393 c42c Reusing old log C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Session Storage/000004.log 

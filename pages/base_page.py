@@ -5,7 +5,7 @@
 # 导入必要的Selenium模块和工具类
 from selenium.webdriver.support.ui import WebDriverWait  # 导入显式等待类
 from selenium.webdriver.support import expected_conditions as EC  # 导入预期条件模块
-from selenium.common.exceptions import TimeoutException, NoSuchElementException, StaleElementReferenceException  # 导入Selenium异常类
+from selenium.common.exceptions import TimeoutException  # 导入Selenium异常类
 from selenium.webdriver.common.keys import Keys  # 导入键盘按键模块
 from selenium.webdriver.common.action_chains import ActionChains  # 导入鼠标动作链模块
 from ..utils.logger_utils import logger  # 导入日志工具

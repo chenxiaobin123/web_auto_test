@@ -36,8 +36,6 @@ class BasePage:
             lambda d: d.execute_script('return document.readyState') == 'complete'
         )
 
-
-
     def find_element(self, locator, timeout=10):
         """查找元素"""
         return WebDriverWait(self.driver, timeout).until(EC.presence_of_element_located(locator))
@@ -62,62 +60,142 @@ class AIIntelligentRecordPage(BasePage):
         self.config = get_config()
         self.base_url = self.config.get('test_env', {}).get('base_url', '')
 
-    # 页面元素定位器
+    # ====================== 页面元素定位器（类属性） ======================
+    # 主输入框
     ORDER_INFO_INPUT = (By.XPATH, "//textarea[contains(@placeholder, '请输入订单信息')]")
-    FILE_UPLOAD_ICON = (By.XPATH, "//div[contains(@class, 'file-upload-icon')]")
+    ORDER_INFO_TEXTAREA = (By.XPATH, "//textarea")
+
+    # 文件上传
+    FILE_UPLOAD_ICON = (By.XPATH, "//span[@role='img' and @aria-label='paper-clip']")
     FILE_INPUT = (By.XPATH, "//input[@type='file']")
     UPLOADED_FILE = (By.XPATH, "//div[contains(@class, 'uploaded-file')]")
     REMOVE_FILE_BUTTON = (By.XPATH, "//button[contains(@class, 'remove-file')]")
-    START_RECOGNITION_BUTTON = (By.XPATH, "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary')]//span[contains(text(), '开始识别')]")
+    UPLOAD_MODAL_TITLE = (By.XPATH, "//div[@class='ant-modal-title' and text()='上传文件']")
+    UPLOAD_CONFIRM_BUTTON = (By.XPATH, "//button[@class='css-1s5lla0 ant-btn ant-btn-primary']//span[text()='确 定']")
+    FILE_IMAGE = (By.XPATH,
+                  "//img[contains(@src, 'szyContract') and contains(@class, 'w-10 h-10 rounded object-cover flex-shrink-0')]")
+    REMOVE_BUTTON_CONTAINER = (By.XPATH, "//*[@id='tabs-view-content']/div[1]/div[1]/div[2]/div/div/div[1]/div/div[2]")
+
+    # 识别按钮
+    START_RECOGNITION_BUTTON = (By.XPATH,
+                                "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary')]//span[contains(text(), '开始识别')]")
+    START_RECOGNITION_ALT1 = (By.XPATH, "//button[contains(@class, 'ant-btn-primary')]//span[text()='开始识别']")
+    START_RECOGNITION_ALT2 = (By.XPATH,
+                              "//button[contains(@class, 'ant-btn-primary') and contains(text(), '开始识别')]")
+    START_RECOGNITION_ALT3 = (By.XPATH, "//span[contains(text(), '开始识别')]/parent::button")
+
+    # 加载状态
     LOADING_STATE = (By.XPATH, "//div[contains(@class, 'loading-state')]")
     LOADING_TEXT = (By.XPATH, "//div[contains(@class, 'loading-text')]")
+
+    # Toast / 通知
     TOAST_MESSAGE = (By.XPATH, "//div[contains(@class, 'ant-notification-notice-description')]")
+    NOTIFICATION_DESCRIPTION = (By.XPATH, "//div[contains(@class, 'ant-notification-notice-description')]")
+    NOTIFICATION_WITH_ICON = (By.XPATH, "//div[contains(@class, 'ant-notification-notice-with-icon')]")
+    NOTIFICATION_CONTENT = (By.XPATH, "//div[contains(@class, 'ant-notification-notice-content')]")
+    MESSAGE_CUSTOM_CONTENT = (By.XPATH, "//div[contains(@class, 'ant-message-custom-content')]")
+    MESSAGE_NOTICE_CONTENT = (By.XPATH, "//div[contains(@class, 'ant-message-notice-content')]")
+
+    # 预览页
     PREVIEW_PAGE = (By.XPATH, "//div[contains(@class, 'preview-page')]")
     TABLE_RECORDS = (By.XPATH, "//table//tbody//tr")
+    TABLE_XPATH = "//table"
+    TABLE_ROW_TEMPLATE = "//table//tbody//tr[{}]"
     PAGINATION_CONTROL = (By.XPATH, "//div[contains(@class, 'ant-pagination')]")
-    TOTAL_PRICE_DISPLAY = (By.XPATH, "//table//tbody//tr[{}]//td[contains(@class, 'total-price')]")
-    EDIT_BUTTON = (By.XPATH, "//table//tbody//tr[{}]//button[contains(text(), '编辑')]")
+    TOTAL_PRICE_DISPLAY = (By.XPATH, "//*[contains(text(), '¥')]")
+    EDIT_BUTTON_TEMPLATE = (By.XPATH,
+                            "//button[contains(@class, 'ant-btn-default') and .//span[contains(text(), '编 辑')]]")
+    EDIT_BUTTON_FALLBACK_TEMPLATE = (By.XPATH, "//button[.//span[contains(text(), '编辑')]]")
+    CONFIRM_CREATE_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-primary')]//span[text()='确认创建']")
+    CONFIRM_CREATE_ALT1 = (By.XPATH, "//button[.//span[contains(text(), '确认创建')]]")
+    CONFIRM_CREATE_ALT2 = (By.XPATH, "//span[contains(text(), '确认创建')]/ancestor::button")
+
+    # 编辑页
+    CATEGORY_INPUT_ID = "form_item_formData_0_categoryName"
+    VARIETY_INPUT_ID = "form_item_formData_0_varietyName"
+    PRODUCER_INPUT_ID = "form_item_formData_0_producerName"
+    CANCEL_EDIT_BUTTON = (By.XPATH,
+                          "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-default')]//span[contains(text(), '取消编辑')]")
+    SAVE_ONLY_BUTTON = (By.XPATH,
+                        "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary')]//span[contains(text(), '仅保存')]")
     EDIT_PAGE = (By.XPATH, "//div[contains(@class, 'edit-page')]")
     EDIT_FIELDS = (By.XPATH, "//input[contains(@class, 'ant-input') or contains(@class, 'ant-select')]")
-    SUBMIT_CREATE_BUTTON = (By.XPATH, "//button[contains(text(), '提交创建')]")
-    CONFIRM_DIALOG = (By.XPATH, "//div[contains(@class, 'ant-modal-confirm')]")
-    ERROR_DIALOG = (By.XPATH, "//div[contains(@class, 'ant-modal-error')]")
-    CATEGORY_FIELD = (By.XPATH, "//input[contains(@placeholder, '品类牌号厂家')]")
-    QUANTITY_FIELD = (By.ID, "form_item_formData_0_num")  # 使用用户提供的HTML中的ID
-    PRICE_FIELD = (By.XPATH, "//input[contains(@placeholder, '单价')]")
-    PHONE_FIELD = (By.XPATH, "//input[contains(@placeholder, '联系电话')]")
-    SUBMIT_BUTTON = (By.XPATH, "//button[contains(text(), '提交')]")
+    SUBMIT_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span[contains(text(), '提交')]]")
+    SUBMIT_BUTTON_GENERIC = (By.XPATH, "//button[contains(@class, 'ant-btn-primary')]")
     VALIDATION_ERROR = (By.XPATH, "//div[contains(@class, 'ant-form-explain')]")
-    OPEN_TIME_FIELD = (By.XPATH, "//input[contains(@placeholder, '约定开单时间')]")
-    CANCEL_EDIT_BUTTON = (By.XPATH, "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-default')]//span[contains(text(), '取消编辑')]")
-    SAVE_ONLY_BUTTON = (By.XPATH, "//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary')]//span[contains(text(), '仅保存')]")
-    ADD_NEW_RECORD_BUTTON = (By.XPATH, "//button[contains(text(), '新增记录')]")
-    REMOVE_BUTTON = (By.XPATH, "//button[contains(text(), '移除')]")
+    FORM_ITEM_ERROR = (By.XPATH, "//div[contains(@class, 'ant-form-item-explain-error')]")
+
+    # 吨数、单价、电话
+    QUANTITY_FIELD = (By.ID, "form_item_formData_0_num")
+    QUANTITY_FIELD_PLACEHOLDER = (By.XPATH, "//input[contains(@placeholder, '吨数')]")
+    QUANTITY_FIELD_AMOUNT = (By.XPATH, "//input[contains(@placeholder, '数量')]")
+    QUANTITY_FIELD_NUMBER_INPUT = (By.XPATH, "//input[contains(@class, 'ant-input-number-input')]")
+
+    PRICE_FIELD = (By.ID, "form_item_formData_0_unitPrice")
+    PRICE_FIELD_PLACEHOLDER = (By.XPATH, "//input[contains(@placeholder, '单价')]")
+
+    PHONE_FIELD = (By.ID, "form_item_formData_0_phone")
+    PHONE_FIELD_PLACEHOLDER = (By.XPATH, "//input[contains(@placeholder, '联系电话')]")
+    PHONE_FIELD_PLACEHOLDER_ALT = (By.XPATH, "//input[contains(@placeholder, '电话')]")
+
+    # 客户/供应商下拉框
+    CUSTOMER_SUPPLIER_SELECT = (By.XPATH,
+                                "//div[contains(@class, 'ant-select-selector') and .//input[@id='form_item_formData_0_custId']]")
+    CUSTOMER_SUPPLIER_INPUT_ID = "form_item_formData_0_custId"
+    CUSTOMER_SUPPLIER_INPUT_DIRECT = (By.XPATH, "//input[@id='form_item_formData_0_custId']")
+    CUSTOMER_SUPPLIER_DROPDOWN_SELECTOR = (By.XPATH, "//div[contains(@class, 'ant-select-dropdown')]")
+
+    # 新增客户/供应商
+    ADD_NEW_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-link') and .//span[text()='新增']]")
+    ADD_NEW_BUTTON_IN_DROPDOWN = (By.XPATH,
+                                  "//div[contains(@class, 'ant-select-dropdown')]//button[.//span[contains(text(), '新增')]]")
+    ADD_NEW_BUTTON_PLUS_ICON = (By.XPATH,
+                                "//button[contains(@class, 'ant-btn-link')]//span[contains(@class, 'anticon-plus')]/ancestor::button")
+    ADD_NEW_BUTTON_SPAN = (By.XPATH, "//span[text()='新增']/ancestor::button")
+
+    ADD_CUSTOMER_MODAL = (By.XPATH, "//div[contains(@class, 'modal-title-with-bg')]")
+    ADD_CUSTOMER_MODAL_TITLE = (By.XPATH,
+                                "//div[contains(@class, 'modal-title-with-bg')]//span[contains(text(), '新增客户')]")
+    COMPANY_NAME_INPUT = (By.ID, "form_item_name")
+    CONTACT_PERSON_INPUT = (By.ID, "form_item_contactName")
+    CONTACT_PHONE_INPUT = (By.ID, "form_item_contact")
+    COMPANY_TYPE_SELECT = (By.XPATH, "//input[@id='form_item_typeList']/ancestor::div[contains(@class, 'ant-select-selector')]")
+    CONFIRM_ADD_BUTTON = (By.XPATH,
+                          "//button[contains(@class, 'ant-btn-primary') and .//span[contains(text(), '确认')]]")
+    ADD_SUCCESS_TOAST = (By.XPATH, "//div[contains(@class, 'ant-message-success')]")
+
+    # 移除记录
+    REMOVE_BUTTON_TEMPLATE = (By.XPATH, "//button[.//span[contains(text(), '移除')]]")
     REMOVE_CONFIRM_DIALOG = (By.XPATH, "//div[contains(@class, 'ant-modal-confirm')]")
+    REMOVE_CONFIRM_BUTTON = (By.XPATH, "//button[.//span[text()='确认移除']]")
     MODAL_CLOSE_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-modal-close')]")
-    # 在定位器部分添加以下内容
-    PHONE_INPUT = (By.XPATH, "//input[contains(@placeholder, '联系电话')]")
+
+    # 其他
+    OPEN_TIME_FIELD = (By.XPATH, "//input[contains(@placeholder, '约定开单时间')]")
+    ADD_NEW_RECORD_BUTTON = (By.XPATH, "//button[contains(text(), '新增记录')]")
+    AI_TAB = (By.XPATH, "//div[@class='tab-text active ant-dropdown-trigger' and text()='AI智能录单']")
+    SALES_ORDER_MENU = (By.XPATH, "//span[@class='menu-title' and text()='销售订单管理']")
+    AI_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span='AI智能录单']")
+
     def is_ai_intelligent_record_page(self):
         """验证是否为AI智能录单页面"""
         try:
             # 方法1：使用AI智能录单标签进行验证
-            ai_tab = (By.XPATH, "//div[@class='tab-text active ant-dropdown-trigger' and text()='AI智能录单']")
             try:
-                self.find_element(ai_tab, 3)
+                self.find_element(self.AI_TAB, 3)
                 print("✅ 使用AI智能录单标签验证通过")
                 return True
             except:
                 print("⚠️ AI智能录单标签未找到，尝试其他方法")
-            
+
             # 方法2：使用订单信息输入框进行验证
-            order_input = (By.XPATH, "//textarea[contains(@placeholder, '请输入订单信息')]")
             try:
-                self.find_element(order_input, 3)
+                self.find_element(self.ORDER_INFO_INPUT, 3)
                 print("✅ 使用订单信息输入框验证通过")
                 return True
             except:
                 print("⚠️ 订单信息输入框未找到，尝试其他方法")
-            
+
             # 方法3：检查URL是否包含智能录单
             current_url = self.driver.current_url
             if "intelligent-record" in current_url:
@@ -125,7 +203,7 @@ class AIIntelligentRecordPage(BasePage):
                 return True
             else:
                 print(f"⚠️ URL验证失败，当前URL: {current_url}")
-            
+
             # 方法4：检查页面标题
             page_title = self.driver.title
             if "智能录单" in page_title:
@@ -133,7 +211,7 @@ class AIIntelligentRecordPage(BasePage):
                 return True
             else:
                 print(f"⚠️ 页面标题验证失败，当前标题: {page_title}")
-            
+
             return False
         except Exception as e:
             print(f"验证AI智能录单页面失败: {e}")
@@ -143,12 +221,11 @@ class AIIntelligentRecordPage(BasePage):
         """输入订单信息"""
         try:
             # 直接使用最有效的定位器
-            locator = (By.XPATH, "//textarea")  # 直接查找textarea
             try:
-                input_element = self.find_element(locator, 5)
-                print(f"✅ 找到订单信息输入框，使用定位器: {locator}")
+                input_element = self.find_element(self.ORDER_INFO_TEXTAREA, 5)
+                print(f"✅ 找到订单信息输入框，使用定位器: {self.ORDER_INFO_TEXTAREA}")
             except:
-                print(f"⚠️ 未找到订单信息输入框: {locator}")
+                print(f"⚠️ 未找到订单信息输入框: {self.ORDER_INFO_TEXTAREA}")
                 raise Exception("无法找到订单信息输入框")
 
             # 方法1：使用 JavaScript 设置值（直接处理换行符）
@@ -157,7 +234,7 @@ class AIIntelligentRecordPage(BasePage):
             # 处理文本中的换行符，确保它们被正确处理
             # 将 \n 转换为 \r\n，因为 textarea 通常需要 \r\n
             formatted_text = text.replace('\n', '\r\n')
-            
+
             # 检查字数限制（5000字）
             max_length = 5000
             if len(formatted_text) > max_length:
@@ -214,19 +291,12 @@ class AIIntelligentRecordPage(BasePage):
                 pass
             raise
 
-
-
-
-
-
-
     def click_file_upload_icon(self):
         """点击上传文件图标"""
         try:
             # 使用成功的定位器
-            locator = (By.XPATH, "//span[@role='img' and @aria-label='paper-clip']")
-            self.click_element(locator, 5)
-            print(f"✅ 点击文件上传图标成功，使用定位器: {locator}")
+            self.click_element(self.FILE_UPLOAD_ICON, 5)
+            print(f"✅ 点击文件上传图标成功，使用定位器: {self.FILE_UPLOAD_ICON}")
             return
         except Exception as e:
             print(f"❌ 点击文件上传图标失败: {e}")
@@ -258,8 +328,7 @@ class AIIntelligentRecordPage(BasePage):
         """验证上传文件弹窗是否显示"""
         try:
             # 使用用户提供的弹窗标题元素
-            modal_title = (By.XPATH, "//div[@class='ant-modal-title' and text()='上传文件']")
-            self.find_element(modal_title, 5)
+            self.find_element(self.UPLOAD_MODAL_TITLE, 5)
             print("✅ 上传文件弹窗显示成功")
             return True
         except:
@@ -320,17 +389,15 @@ class AIIntelligentRecordPage(BasePage):
             print("🔍 点击确定按钮完成上传...")
             try:
                 # 使用成功的定位器
-                locator = (By.XPATH, "//button[@class='css-1s5lla0 ant-btn ant-btn-primary']//span[text()='确 定']")
-                
                 # 先查找元素
-                elements = self.driver.find_elements(*locator)
+                elements = self.driver.find_elements(*self.UPLOAD_CONFIRM_BUTTON)
                 print(f"找到 {len(elements)} 个元素")
-                
+
                 button_clicked = False
                 for element in elements:
                     if element.is_displayed() and element.is_enabled():
                         print(f"找到可点击的按钮，位置: ({element.location['x']}, {element.location['y']})")
-                        
+
                         # 方法1：直接点击
                         try:
                             element.click()
@@ -339,7 +406,7 @@ class AIIntelligentRecordPage(BasePage):
                             break
                         except Exception as click_error:
                             print(f"⚠️ 直接点击失败: {click_error}")
-                            
+
                             # 方法2：使用JavaScript点击
                             try:
                                 self.driver.execute_script("arguments[0].click();", element)
@@ -348,17 +415,16 @@ class AIIntelligentRecordPage(BasePage):
                                 break
                             except Exception as js_error:
                                 print(f"⚠️ JavaScript点击失败: {js_error}")
-                                
+
                                 # 方法3：使用ActionChains点击
                                 try:
-                                    from selenium.webdriver.common.action_chains import ActionChains
                                     ActionChains(self.driver).move_to_element(element).click().perform()
                                     print(f"✅ ActionChains点击确定按钮成功")
                                     button_clicked = True
                                     break
                                 except Exception as ac_error:
                                     print(f"⚠️ ActionChains点击失败: {ac_error}")
-                
+
                 # 等待上传完成
                 time.sleep(3)
                 print("✅ 等待上传完成")
@@ -371,7 +437,7 @@ class AIIntelligentRecordPage(BasePage):
                 except:
                     pass
                 # 不抛出异常，继续执行
-            
+
             return True
 
         except Exception as e:
@@ -389,15 +455,15 @@ class AIIntelligentRecordPage(BasePage):
         try:
             # 尝试查找弹窗中的确定按钮
             confirm_button_xpaths = [
-                "//button[.//span[contains(text(), '确 定')]]",
-                "//button[contains(text(), '确 定')]",
-                "//button[contains(@class, 'ant-btn-primary') and .//span='确定']",
-                "//button[contains(@class, 'ant-btn-primary')]",
+                self.UPLOAD_CONFIRM_BUTTON,
+                (By.XPATH, "//button[contains(text(), '确 定')]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span='确定']"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-primary')]"),
             ]
 
             for xpath in confirm_button_xpaths:
                 try:
-                    button = self.find_element((By.XPATH, xpath), 3)
+                    button = self.find_element(xpath, 3)
                     if button.is_displayed() and button.is_enabled():
                         button.click()
                         print(f"✅ 点击确定按钮成功，使用定位器: {xpath}")
@@ -414,12 +480,10 @@ class AIIntelligentRecordPage(BasePage):
         """验证文件是否显示"""
         try:
             # 使用成功的定位器
-            locator = (By.XPATH, "//img[contains(@src, 'szyContract') and contains(@class, 'w-10 h-10 rounded object-cover flex-shrink-0')]")
-            
-            element = self.find_element(locator, 3)
+            element = self.find_element(self.FILE_IMAGE, 3)
             # 检查元素是否可见
             if element.is_displayed():
-                print(f"✅ 文件显示成功，使用定位器: {locator}")
+                print(f"✅ 文件显示成功，使用定位器: {self.FILE_IMAGE}")
                 # 尝试获取元素文本或属性，用于调试
                 try:
                     text = element.text
@@ -437,7 +501,7 @@ class AIIntelligentRecordPage(BasePage):
                 except:
                     pass
                 return True
-            
+
             return False
         except Exception as e:
             print(f"❌ 验证文件显示失败: {e}")
@@ -447,11 +511,9 @@ class AIIntelligentRecordPage(BasePage):
         """鼠标悬停在文件上"""
         try:
             # 使用成功的定位器
-            locator = (By.XPATH, "//img[contains(@src, 'szyContract') and contains(@class, 'w-10 h-10 rounded object-cover flex-shrink-0')]")
-            
-            file_element = self.find_element(locator, 5)
+            file_element = self.find_element(self.FILE_IMAGE, 5)
             ActionChains(self.driver).move_to_element(file_element).perform()
-            print(f"✅ 鼠标悬停在文件上成功，使用定位器: {locator}")
+            print(f"✅ 鼠标悬停在文件上成功，使用定位器: {self.FILE_IMAGE}")
             return
         except Exception as e:
             print(f"❌ 鼠标悬停在文件上失败: {e}")
@@ -461,9 +523,8 @@ class AIIntelligentRecordPage(BasePage):
         """验证移除按钮是否可见"""
         try:
             # 使用用户提供的新XPath定位器
-            locator = (By.XPATH, "//*[@id='tabs-view-content']/div[1]/div[1]/div[2]/div/div/div[1]/div/div[2]")
-            self.find_element(locator, 5)
-            print(f"✅ 移除按钮可见，使用定位器: {locator}")
+            self.find_element(self.REMOVE_BUTTON_CONTAINER, 5)
+            print(f"✅ 移除按钮可见，使用定位器: {self.REMOVE_BUTTON_CONTAINER}")
             return True
         except Exception as e:
             print(f"❌ 验证移除按钮可见性失败: {e}")
@@ -473,12 +534,10 @@ class AIIntelligentRecordPage(BasePage):
         """点击移除文件按钮"""
         try:
             # 使用成功的定位器
-            locator = (By.XPATH, "//*[@id='tabs-view-content']/div[1]/div[1]/div[2]/div/div/div[1]/div/div[2]")
-            
-            print(f"尝试使用定位器点击移除按钮: {locator}")
-            self.click_element(locator, 3)
-            print(f"✅ 点击移除文件按钮成功，使用定位器: {locator}")
-            
+            print(f"尝试使用定位器点击移除按钮: {self.REMOVE_BUTTON_CONTAINER}")
+            self.click_element(self.REMOVE_BUTTON_CONTAINER, 3)
+            print(f"✅ 点击移除文件按钮成功，使用定位器: {self.REMOVE_BUTTON_CONTAINER}")
+
             # 增加等待时间，确保移除操作完成
             time.sleep(3)
             print("✅ 移除操作完成，等待页面更新")
@@ -487,71 +546,69 @@ class AIIntelligentRecordPage(BasePage):
             print(f"❌ 点击移除文件按钮失败: {e}")
             raise
 
-
-
     def get_full_file_name_on_hover(self):
         """获取鼠标悬停时的完整文件名"""
         try:
             # 尝试使用多种定位器策略
             locators = [
                 # 1. 使用用户提供的缩略图形式定位器
-                (By.XPATH, "//img[contains(@src, 'szyContract') and contains(@class, 'w-10 h-10 rounded object-cover flex-shrink-0')]"),  # 基于图片src和class定位
+                self.FILE_IMAGE,  # 基于图片src和class定位
                 (By.XPATH, "//img[contains(@src, 'szyContract')]"),  # 基于图片src定位
-                
+
                 # 2. 基于容器的定位器
                 (By.XPATH, "//div[contains(@class, 'grid-cols-4')]"),  # 基于grid布局定位
                 (By.XPATH, "//div[contains(@class, 'negativeFilm')]"),  # 基于negativeFilm类定位
-                
+
                 # 3. 基于文件名alt属性定位
                 (By.XPATH, "//img[contains(@alt, '.png') or contains(@alt, '.pdf')]"),  # 基于alt属性定位
-                
+
                 # 4. 基于传统的上传文件元素
                 self.UPLOADED_FILE,
                 (By.XPATH, "//div[contains(@class, 'uploaded-file')]"),  # 基于class定位
-                
+
                 # 5. 基于文件显示的通用容器
                 (By.XPATH, "//div[contains(@class, 'flex-shrink-0')]"),  # 基于flex布局定位
                 (By.XPATH, "//div[contains(@class, 'rounded')]"),  # 基于圆角样式定位
             ]
-            
+
             for locator in locators:
                 try:
                     file_element = self.find_element(locator, 5)
-                    
+
                     # 尝试多种方式获取完整文件名
                     # 1. 尝试获取title属性（通常tooltip会使用这个属性）
                     title = file_element.get_attribute('title')
                     if title:
                         print(f"✅ 通过title属性获取完整文件名: {title}")
                         return title
-                    
+
                     # 2. 尝试获取alt属性（图片的替代文本）
                     alt = file_element.get_attribute('alt')
                     if alt:
                         print(f"✅ 通过alt属性获取完整文件名: {alt}")
                         return alt
-                    
+
                     # 3. 尝试获取text内容
                     text = file_element.text
                     if text:
                         print(f"✅ 通过text获取完整文件名: {text}")
                         return text
-                    
+
                     # 4. 尝试获取data-title属性
                     data_title = file_element.get_attribute('data-title')
                     if data_title:
                         print(f"✅ 通过data-title属性获取完整文件名: {data_title}")
                         return data_title
-                    
+
                     # 5. 尝试获取aria-label属性
                     aria_label = file_element.get_attribute('aria-label')
                     if aria_label:
                         print(f"✅ 通过aria-label属性获取完整文件名: {aria_label}")
                         return aria_label
-                    
+
                 except:
                     print(f"⚠️ 获取完整文件名失败，尝试下一个定位器: {locator}")
-            
+
             # 6. 尝试查找专门的tooltip元素
             try:
                 tooltip_locators = [
@@ -560,7 +617,7 @@ class AIIntelligentRecordPage(BasePage):
                     (By.XPATH, "//div[contains(@class, 'tooltip-inner')]"),
                     (By.XPATH, "//div[contains(text(), '.png') or contains(text(), '.pdf')]"),
                 ]
-                
+
                 for tooltip_locator in tooltip_locators:
                     try:
                         tooltip_element = self.find_element(tooltip_locator, 3)
@@ -572,7 +629,7 @@ class AIIntelligentRecordPage(BasePage):
                         print(f"⚠️ 未找到tooltip元素，尝试下一个定位器: {tooltip_locator}")
             except:
                 print("⚠️ 无法通过tooltip元素获取完整文件名")
-            
+
             return ""
         except Exception as e:
             print(f"❌ 获取完整文件名失败: {e}")
@@ -581,7 +638,7 @@ class AIIntelligentRecordPage(BasePage):
     def click_start_recognition_button(self):
         """点击开始识别按钮"""
         print("🔍 点击开始识别按钮...")
-        
+
         # 先尝试使用默认定位器
         try:
             print(f"尝试使用默认定位器: {self.START_RECOGNITION_BUTTON}")
@@ -590,14 +647,14 @@ class AIIntelligentRecordPage(BasePage):
             return
         except Exception as e:
             print(f"⚠️ 使用默认定位器点击失败: {e}")
-        
+
         # 如果默认定位器失败，尝试使用其他定位器
         alternative_locators = [
-            (By.XPATH, "//button[contains(@class, 'ant-btn-primary')]//span[text()='开始识别']"),
-            (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and contains(text(), '开始识别')]"),
-            (By.XPATH, "//span[contains(text(), '开始识别')]/parent::button"),
+            self.START_RECOGNITION_ALT1,
+            self.START_RECOGNITION_ALT2,
+            self.START_RECOGNITION_ALT3,
         ]
-        
+
         for locator in alternative_locators:
             try:
                 print(f"尝试使用备选定位器: {locator}")
@@ -606,7 +663,7 @@ class AIIntelligentRecordPage(BasePage):
                 return
             except Exception as e:
                 print(f"⚠️ 使用备选定位器点击失败: {e}")
-        
+
         # 如果所有定位器都失败，尝试查找所有按钮并打印信息
         print("🔍 尝试查找所有按钮并打印信息...")
         try:
@@ -622,7 +679,7 @@ class AIIntelligentRecordPage(BasePage):
                     pass
         except Exception as e:
             print(f"⚠️ 查找按钮失败: {e}")
-        
+
         # 最后尝试使用JavaScript查找并点击
         print("🔍 尝试使用JavaScript查找并点击开始识别按钮...")
         try:
@@ -632,7 +689,7 @@ class AIIntelligentRecordPage(BasePage):
                     button.textContent.includes('开始识别')
                 );
             """)
-            
+
             if button:
                 self.driver.execute_script("arguments[0].click();", button)
                 print("✅ 使用JavaScript点击开始识别按钮成功")
@@ -641,47 +698,11 @@ class AIIntelligentRecordPage(BasePage):
                 print("⚠️ 使用JavaScript未找到开始识别按钮")
         except Exception as e:
             print(f"⚠️ 使用JavaScript点击失败: {e}")
-        
+
         # 如果所有方法都失败，抛出异常
         print("❌ 无法找到并点击开始识别按钮")
         self.take_screenshot("click_start_recognition_button_failure")
         raise Exception("无法找到并点击开始识别按钮")
-
-    def is_recognition_in_progress(self):
-        """验证识别是否进行中"""
-        try:
-            # 尝试检测加载状态（优先检测，超时时间缩短为3秒）
-            try:
-                self.find_element(self.LOADING_STATE, 3)
-                print("✅ 检测到识别中加载状态")
-                return True
-            except:
-                print("⚠️ 未检测到加载状态，尝试检测识别结果提示")
-            
-            # 尝试检测识别结果提示元素（超时时间缩短为3秒）
-            recognition_result_locator = (By.XPATH, "//div[contains(text(), '已为您识别到如下')]")
-            try:
-                self.find_element(recognition_result_locator, 3)
-                print("✅ 检测到识别结果提示")
-                return True
-            except:
-                print("⚠️ 未检测到识别结果提示")
-            
-            # 尝试检测编辑和确认创建按钮（超时时间缩短为2秒）
-            edit_button_locator = (By.XPATH, "//button[contains(text(), '编 辑')]")
-            confirm_button_locator = (By.XPATH, "//button[contains(text(), '确认创建')]")
-            try:
-                self.find_element(edit_button_locator, 2)
-                self.find_element(confirm_button_locator, 2)
-                print("✅ 检测到编辑和确认创建按钮")
-                return True
-            except:
-                print("⚠️ 未检测到编辑和确认创建按钮")
-            
-            return False
-        except Exception as e:
-            print(f"❌ 验证识别状态失败: {e}")
-            return False
 
     def is_loading_state_displayed(self):
         """验证加载状态是否显示"""
@@ -706,8 +727,6 @@ class AIIntelligentRecordPage(BasePage):
                 "//span[contains(text(), '文件大小不能超过50MB')]",
                 "//span[contains(text(), '文件大小超过')]",
                 "//span[contains(text(), '50MB')]",
-                "//div[contains(@class, 'ant-message-custom-content ant-message-error')]",
-                "//div[contains(@class, 'ant-message-notice-content')]",
             ]
 
             for xpath in xpaths:
@@ -735,10 +754,6 @@ class AIIntelligentRecordPage(BasePage):
             print(f"❌ 检测文件大小错误提示失败: {e}")
             return False
 
-
-
-
-
     def is_cancel_recognition_button_available(self):
         """验证取消识别按钮是否可用"""
         try:
@@ -754,16 +769,16 @@ class AIIntelligentRecordPage(BasePage):
             # 使用多种定位器策略，包括用户提供的通知类型错误提示
             locators = [
                 self.TOAST_MESSAGE,
-                (By.XPATH, "//div[contains(@class, 'ant-message-custom-content')]"),
-                (By.XPATH, "//div[contains(@class, 'ant-message-notice-content')]"),
+                self.MESSAGE_CUSTOM_CONTENT,
+                self.MESSAGE_NOTICE_CONTENT,
                 (By.XPATH, "//span[contains(text(), '识别成功')]"),
                 (By.XPATH, "//div[contains(text(), '识别成功')]"),
                 # 添加用户提供的通知类型错误提示定位器
-                (By.XPATH, "//div[contains(@class, 'ant-notification-notice-description')]"),
-                (By.XPATH, "//div[contains(@class, 'ant-notification-notice-with-icon')]"),
-                (By.XPATH, "//div[contains(@class, 'ant-notification-notice-content')]"),
+                self.NOTIFICATION_DESCRIPTION,
+                self.NOTIFICATION_WITH_ICON,
+                self.NOTIFICATION_CONTENT,
             ]
-            
+
             for locator in locators:
                 try:
                     elements = self.driver.find_elements(*locator)
@@ -781,14 +796,12 @@ class AIIntelligentRecordPage(BasePage):
                                     return True
                 except:
                     continue
-            
+
             print(f"❌ 未检测到toast消息，期望文本: '{expected_text}'")
             return False
         except Exception as e:
             print(f"❌ 验证toast失败: {e}")
             return False
-
-
 
     def get_total_table_records(self):
         """获取表格总记录数"""
@@ -813,7 +826,7 @@ class AIIntelligentRecordPage(BasePage):
     def scroll_table_down(self):
         """滚动表格到底部"""
         try:
-            table = self.find_element((By.XPATH, "//table"))
+            table = self.find_element((By.XPATH, self.TABLE_XPATH))
             self.driver.execute_script("arguments[0].scrollTop = arguments[0].scrollHeight", table)
         except:
             pass
@@ -827,152 +840,78 @@ class AIIntelligentRecordPage(BasePage):
         """获取指定行的总价显示"""
         try:
             # 直接使用最有效的定位器
-            locator = (By.XPATH, "//*[contains(text(), '¥')]")  # 页面中任何包含货币符号的元素
             try:
-                element = self.find_element(locator, 3)  # 缩短超时时间
+                element = self.find_element(self.TOTAL_PRICE_DISPLAY, 3)  # 缩短超时时间
                 text = element.text
                 if text:
-                    print(f"✅ 找到总价显示元素: {locator}, 文本: '{text}'")
+                    print(f"✅ 找到总价显示元素: {self.TOTAL_PRICE_DISPLAY}, 文本: '{text}'")
                     return text
             except:
-                print(f"⚠️ 未找到总价显示元素: {locator}")
-            
+                print(f"⚠️ 未找到总价显示元素: {self.TOTAL_PRICE_DISPLAY}")
+
             return ""
         except Exception as e:
             print(f"❌ 获取总价显示失败: {e}")
             return ""
 
     def click_edit_button(self, row_index=0):
-        """点击编辑按钮"""
+        """点击编辑按钮，并等待编辑页面完全加载"""
         try:
-            # 增加等待时间，确保页面稳定
-            time.sleep(2)
-
-            # 查找所有编辑按钮
-            edit_buttons = self.find_elements(
-                (By.XPATH, "//button[contains(@class, 'ant-btn-default') and .//span[contains(text(), '编 辑')]]"),
-                10
+            # 等待页面稳定（使用显式等待代替 sleep）
+            WebDriverWait(self.driver, 5).until(
+                EC.presence_of_element_located((By.XPATH, self.TABLE_XPATH))
             )
 
-            if len(edit_buttons) == 0:
-                # 尝试其他定位器
+            # 查找所有编辑按钮
+            edit_buttons = WebDriverWait(self.driver, 10).until(
+                EC.presence_of_all_elements_located(self.EDIT_BUTTON_TEMPLATE)
+            )
+            if not edit_buttons:
                 edit_buttons = self.find_elements(
-                    (By.XPATH, "//button[.//span[contains(text(), '编辑')]]"),
-                    5
+                    self.EDIT_BUTTON_FALLBACK_TEMPLATE, 5
                 )
 
-            if len(edit_buttons) == 0:
+            if not edit_buttons:
                 raise Exception("未找到任何编辑按钮")
 
-            # 点击指定行或第一个编辑按钮
             button_index = min(row_index, len(edit_buttons) - 1)
             edit_button = edit_buttons[button_index]
 
-            # 确保按钮可见且可点击
+            # 滚动到可视区域
             self.driver.execute_script("arguments[0].scrollIntoView({behavior: 'smooth', block: 'center'});",
                                        edit_button)
-            time.sleep(0.5)
 
-            # 等待按钮可点击
-            from selenium.webdriver.support.ui import WebDriverWait
-            from selenium.webdriver.support import expected_conditions as EC
+            # 等待按钮可点击并点击
+            WebDriverWait(self.driver, 10).until(EC.element_to_be_clickable(edit_button))
+            self.driver.execute_script("arguments[0].click();", edit_button)
 
-            button = WebDriverWait(self.driver, 10).until(
-                EC.element_to_be_clickable(edit_button)
+            # 关键：等待编辑页的品类输入框出现（这是最可靠的标志）
+            WebDriverWait(self.driver, 10).until(
+                EC.presence_of_element_located((By.ID, self.CATEGORY_INPUT_ID))
             )
-
-            # 点击按钮
-            self.driver.execute_script("arguments[0].click();", button)
-            print(f"✅ 点击编辑按钮成功（第{button_index + 1}个）")
-
-            # 等待编辑页面加载
-            time.sleep(3)
-
-            # 验证进入编辑页面
-            if not self.is_edit_page():
-                print("⚠️ 未进入编辑页面，等待更长时间...")
-                time.sleep(5)
-
-                if not self.is_edit_page():
-                    raise Exception("点击编辑按钮后未进入编辑页面")
+            print(f"✅ 点击编辑按钮成功（第{button_index + 1}个），已进入编辑页面")
 
         except Exception as e:
             print(f"❌ 点击编辑按钮失败: {e}")
             self.take_screenshot("click_edit_button_failure")
             raise
-    def wait_for_edit_page_loaded(self, timeout=10):
-        """等待编辑页面加载完成（以品类输入框出现为准）"""
-        try:
-            WebDriverWait(self.driver, timeout).until(
-                EC.presence_of_element_located((By.ID, "form_item_formData_0_categoryName"))
-            )
-            print("✅ 编辑页面加载完成")
-            return True
-        except Exception as e:
-            print(f"❌ 等待编辑页面加载超时: {e}")
-            return False
 
     def is_edit_page(self):
-        """验证是否为编辑页"""
+        """快速判断是否为编辑页（只检查品类输入框是否存在）"""
         try:
-            # 增加更多编辑页面特征
-            edit_indicators = [
-                "//input[@id='form_item_formData_0_categoryName']",  # 品类字段
-                "//input[@id='form_item_formData_0_varietyName']",  # 牌号字段
-                "//input[@id='form_item_formData_0_producerName']",  # 厂家字段
-                "//button[.//span[contains(text(), '取消编辑')]]",  # 取消编辑按钮
-                "//button[.//span[contains(text(), '保存编辑')]]",  # 保存编辑按钮
-                "//button[.//span[contains(text(), '仅保存')]]",  # 仅保存按钮
-                "//h2[contains(text(), '编辑')]",  # 编辑标题
-                "//div[contains(text(), '编辑订单信息')]",  # 编辑订单信息
-            ]
-
-            found_indicators = []
-            for indicator in edit_indicators:
-                try:
-                    elements = self.driver.find_elements(By.XPATH, indicator)
-                    visible_elements = [e for e in elements if e.is_displayed()]
-                    if len(visible_elements) > 0:
-                        found_indicators.append(indicator)
-                        print(f"✅ 找到编辑页面元素: {indicator}")
-                except:
-                    continue
-
-            if len(found_indicators) >= 2:  # 至少找到2个编辑页面特征
-                print(f"✅ 确定进入编辑页面，找到 {len(found_indicators)} 个编辑特征")
-                return True
-            else:
-                print(f"⚠️ 未找到足够编辑页面特征，只找到 {len(found_indicators)} 个")
-                return False
-
-        except Exception as e:
-            print(f"❌ 验证编辑页面失败: {e}")
+            # 只检查最核心的品类输入框
+            self.find_element((By.ID, self.CATEGORY_INPUT_ID), timeout=2)
+            return True
+        except:
             return False
 
     def are_edit_fields_editable(self):
-        """验证编辑字段是否可编辑"""
+        """快速验证是否有可编辑字段"""
         try:
-            # 使用多种定位器策略
-            locators = [
-                self.EDIT_FIELDS,  # 原始定位器
-                (By.XPATH, "//input"),  # 所有输入框
-                (By.XPATH, "//textarea"),  # 所有文本域
-                (By.XPATH, "//select"),  # 所有下拉框
-            ]
-            
-            for locator in locators:
-                try:
-                    fields = self.find_elements(locator)
-                    if len(fields) > 0:
-                        print(f"✅ 找到可编辑字段，使用定位器: {locator}")
-                        return True
-                except:
-                    print(f"⚠️ 未找到可编辑字段，尝试下一个定位器: {locator}")
-                    continue
-            
-            return False
-        except Exception as e:
-            print(f"❌ 验证编辑字段可编辑性失败: {e}")
+            # 检查任意输入框是否 enabled
+            inputs = self.driver.find_elements(By.XPATH, "//input")
+            return any(i.is_enabled() for i in inputs[:5])  # 只检查前5个
+        except:
             return False
 
     def click_submit_create_button(self):
@@ -982,7 +921,7 @@ class AIIntelligentRecordPage(BasePage):
             locators = [
                 (By.XPATH, "//button[contains(@class, 'primary')]"),  # 主要按钮
             ]
-            
+
             for locator in locators:
                 try:
                     button = self.find_element(locator, 3)
@@ -992,7 +931,7 @@ class AIIntelligentRecordPage(BasePage):
                 except:
                     print(f"⚠️ 未找到提交创建按钮，尝试下一个定位器: {locator}")
                     continue
-            
+
             # 如果所有定位器都失败，抛出异常
             raise Exception("无法找到提交创建按钮")
         except Exception as e:
@@ -1006,17 +945,14 @@ class AIIntelligentRecordPage(BasePage):
 
             # 使用简单的定位器策略
             locators = [
-                (By.XPATH, "//button[.//span[contains(text(), '确认创建')]]"),
-                (By.XPATH, "//button[contains(@class, 'ant-btn') and .//span[contains(text(), '确认创建')]]"),
-                (By.XPATH, "//span[contains(text(), '确认创建')]/ancestor::button"),
+                self.CONFIRM_CREATE_BUTTON,
+                self.CONFIRM_CREATE_ALT1,
+                self.CONFIRM_CREATE_ALT2,
             ]
 
             for locator in locators:
                 try:
                     # 使用显式等待
-                    from selenium.webdriver.support.ui import WebDriverWait
-                    from selenium.webdriver.support import expected_conditions as EC
-                    from selenium.webdriver.common.action_chains import ActionChains
                     import time
 
                     button = WebDriverWait(self.driver, 10).until(
@@ -1090,12 +1026,12 @@ class AIIntelligentRecordPage(BasePage):
         try:
             # 专门检查提交过程中的加载状态
             # 注意：要避免将确认对话框的状态误判为提交中
-            
+
             # 1. 首先检查是否存在确认对话框
             if self.is_confirm_dialog_displayed():
                 print("⚠️ 检测到确认对话框，提交尚未开始")
                 return False
-            
+
             # 2. 检查提交特定的加载元素（需要非常明确的提交中状态）
             submit_loading_locators = [
                 (By.XPATH, "//div[contains(text(), '提交中')]"),
@@ -1105,7 +1041,7 @@ class AIIntelligentRecordPage(BasePage):
                 (By.XPATH, "//div[contains(@class, 'ant-spin') and contains(@class, 'submitting')]"),
                 (By.XPATH, "//div[contains(@class, 'loading') and contains(text(), '提交')]"),
             ]
-            
+
             found_submit_loading = False
             for locator in submit_loading_locators:
                 try:
@@ -1123,43 +1059,338 @@ class AIIntelligentRecordPage(BasePage):
                 except Exception as e:
                     print(f"⚠️ 检查提交加载状态失败: {locator}, 错误: {e}")
                     continue
-            
+
             if found_submit_loading:
                 return True
-            
+
             # 3. 检查URL是否有明确的提交相关变化
             current_url = self.driver.current_url
             if "submit" in current_url and "processing" in current_url:
                 print(f"✅ 通过URL检测到明确的提交状态: {current_url}")
                 return True
-            
+
             # 4. 最后检查是否有跳转或成功提示
             if self.is_toast_displayed("提交成功"):
                 print("✅ 检测到提交成功提示")
                 return False  # 提交已完成，不再进行中
-            
+
             print("❌ 未检测到明确的提交加载状态")
             return False
         except Exception as e:
             print(f"❌ 验证提交状态失败: {e}")
             return False
 
+    def click_customer_supplier_select(self, input_locators=None, arrow_down_key=Keys.ARROW_DOWN):
+        if input_locators is None:
+            input_locators = [
+                self.CUSTOMER_SUPPLIER_SELECT,
+                (By.XPATH,
+                 f"//input[@id='{self.CUSTOMER_SUPPLIER_INPUT_ID}']/ancestor::div[contains(@class, 'ant-select-selector')]"),
+                (By.XPATH,
+                 f"//div[contains(@class, 'ant-select') and .//input[@id='{self.CUSTOMER_SUPPLIER_INPUT_ID}']]"),
+                self.CUSTOMER_SUPPLIER_INPUT_DIRECT,
+            ]
+        input_element = None
+        for locator in input_locators:
+            try:
+                element = self.find_element(locator, 5)
+                if element.tag_name == 'input':
+                    input_element = element
+                else:
+                    input_element = element.find_element(By.TAG_NAME, 'input')
+                self.logger.info(f"✅ 找到客户/供应商输入框，使用定位器: {locator}")
+                break
+            except Exception as e:
+                self.logger.warning(f"⚠️ 使用定位器 {locator} 失败: {e}")
+        if not input_element:
+            raise Exception("无法找到客户/供应商输入框")
+        self.driver.execute_script("arguments[0].click();", input_element)
+        time.sleep(0.3)
+        input_element.send_keys(arrow_down_key)
+        self.logger.info("✅ 已发送向下箭头键，下拉菜单应已展开")
+        time.sleep(0.5)
+        return input_element
 
+    def click_add_new_button(self, dropdown_locator=None, add_button_locators=None, timeout=10):
+        if dropdown_locator is None:
+            dropdown_locator = self.CUSTOMER_SUPPLIER_DROPDOWN_SELECTOR
+        if add_button_locators is None:
+            add_button_locators = [
+                self.ADD_NEW_BUTTON,
+                self.ADD_NEW_BUTTON_IN_DROPDOWN,
+                self.ADD_NEW_BUTTON_PLUS_ICON,
+                self.ADD_NEW_BUTTON_SPAN,
+            ]
+        WebDriverWait(self.driver, timeout).until(EC.visibility_of_element_located(dropdown_locator))
+        self.logger.info("✅ 下拉菜单已展开")
+        for locator in add_button_locators:
+            try:
+                add_button = WebDriverWait(self.driver, 5).until(EC.element_to_be_clickable(locator))
+                self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", add_button)
+                time.sleep(0.2)
+                self.driver.execute_script("arguments[0].click();", add_button)
+                self.logger.info(f"✅ 点击新增按钮成功，使用定位器: {locator}")
+                return
+            except Exception as e:
+                self.logger.warning(f"⚠️ 使用定位器 {locator} 点击失败: {e}")
+        raise Exception("所有定位器都无法点击新增按钮")
 
+    def is_add_customer_modal_displayed(self, timeout=10):
+        """验证新增客户/供应商弹窗是否显示（增强版）"""
+        modal_locators = [
+            self.ADD_CUSTOMER_MODAL,
+            self.ADD_CUSTOMER_MODAL_TITLE,
+            (By.XPATH, "//div[contains(@class, 'modal-title-with-bg')]"),
+            (By.XPATH, "//span[contains(text(), '新增客户')]"),
+            (By.XPATH, "//div[contains(@class, 'ant-modal')]//span[contains(text(), '新增客户')]"),
+        ]
+        for locator in modal_locators:
+            try:
+                WebDriverWait(self.driver, timeout).until(EC.visibility_of_element_located(locator))
+                print(f"✅ 新增客户/供应商弹窗显示成功，使用定位器: {locator}")
+                return True
+            except:
+                continue
+        print("❌ 新增客户/供应商弹窗未显示")
+        self.take_screenshot("add_customer_modal_not_displayed")
+        return False
 
+    def input_company_name(self, company_name):
+        """输入企业名称"""
+        try:
+            input_element = self.find_element(self.COMPANY_NAME_INPUT)
+            input_element.clear()
+            input_element.send_keys(company_name)
+            print(f"✅ 输入企业名称: {company_name}")
+        except Exception as e:
+            print(f"❌ 输入企业名称失败: {e}")
+            raise
 
+    def input_contact_person(self, contact_person):
+        """输入联系人"""
+        try:
+            input_element = self.find_element(self.CONTACT_PERSON_INPUT)
+            input_element.clear()
+            input_element.send_keys(contact_person)
+            print(f"✅ 输入联系人: {contact_person}")
+        except Exception as e:
+            print(f"❌ 输入联系人失败: {e}")
+            raise
 
+    def input_contact_phone(self, contact_phone):
+        """输入联系方式"""
+        try:
+            input_element = self.find_element(self.CONTACT_PHONE_INPUT)
+            input_element.clear()
+            input_element.send_keys(contact_phone)
+            print(f"✅ 输入联系方式: {contact_phone}")
+        except Exception as e:
+            print(f"❌ 输入联系方式失败: {e}")
+            raise
+
+    def select_company_type(self, select_text="贸易", max_retries=2):
+        """
+        选择企业类型（增强版：支持重试、更稳健的定位）
+        :param select_text: 要选择的选项文本（如 "贸易"、"工厂"）
+        :param max_retries: 最大重试次数
+        """
+        retry_count = 0
+        while retry_count < max_retries:
+            try:
+                print("=" * 50)
+                print(f"开始：点击企业类型选择框，目标选项：{select_text} (尝试 {retry_count + 1}/{max_retries})")
+                print("=" * 50)
+
+                from selenium.webdriver.support import expected_conditions as EC
+                from selenium.webdriver.support.ui import WebDriverWait
+                from selenium.webdriver.common.keys import Keys
+
+                # 第一步：关闭所有可能遮挡的下拉框
+                print("1. 点击空白处，关闭所有遮挡的下拉框...")
+                self.driver.find_element(By.TAG_NAME, "body").click()
+                time.sleep(0.5)
+
+                # 第二步：定位并点击企业类型选择框
+                print("2. 定位企业类型选择框...")
+                select_selector_locator = (By.XPATH,
+                                           '//input[@id="form_item_typeList"]/ancestor::div[contains(@class,"ant-select-selector")]')
+                select_box = WebDriverWait(self.driver, 10).until(
+                    EC.element_to_be_clickable(select_selector_locator),
+                    message="❌ 未找到企业类型选择框"
+                )
+                print("✅ 企业类型选择框定位成功")
+
+                # 滚动到可视区域
+                self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", select_box)
+                time.sleep(0.3)
+
+                # 强制点击（避免被遮挡）
+                self.driver.execute_script("arguments[0].click();", select_box)
+                print("✅ 企业类型选择框已点击")
+                time.sleep(0.5)
+
+                # 第三步：发送向下箭头键展开下拉菜单
+                print("3. 发送向下箭头键以展开下拉菜单...")
+                input_element = self.driver.find_element(By.ID, "form_item_typeList")
+                input_element.send_keys(Keys.ARROW_DOWN)
+                print("✅ 已发送向下箭头键")
+                time.sleep(0.8)  # 等待动画
+
+                # 第四步：等待下拉选项出现
+                print("4. 等待下拉选项加载...")
+                WebDriverWait(self.driver, 5).until(
+                    EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'ant-select-item-option')]"))
+                )
+                print("✅ 下拉选项已出现")
+
+                # 第五步：定位目标选项（优先使用 name 属性，其次文本）
+                print(f"5. 定位并点击选项【{select_text}】...")
+                # 方式1：使用 name 属性（最可靠）
+                option_locator = (By.XPATH, f"//div[@name='{select_text}']")
+                try:
+                    target_option = WebDriverWait(self.driver, 3).until(
+                        EC.element_to_be_clickable(option_locator)
+                    )
+                    print("✅ 使用 name 属性定位成功")
+                except:
+                    # 方式2：使用文本定位（兼容）
+                    option_locator = (By.XPATH,
+                                      f"//div[contains(@class, 'ant-select-item-option') and normalize-space()='{select_text}']")
+                    target_option = WebDriverWait(self.driver, 5).until(
+                        EC.element_to_be_clickable(option_locator)
+                    )
+                    print("✅ 使用文本定位成功")
+
+                # 滚动到选项
+                self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", target_option)
+                time.sleep(0.3)
+
+                # 点击选项
+                self.driver.execute_script("arguments[0].click();", target_option)
+                print(f"✅ 选项【{select_text}】点击成功")
+                time.sleep(0.5)
+
+                # 关闭下拉菜单（可选）
+                self.driver.find_element(By.TAG_NAME, "body").click()
+                time.sleep(0.3)
+
+                print("=" * 50)
+                print("🎉 企业类型选择全部完成")
+                print("=" * 50)
+                return  # 成功则退出
+
+            except Exception as e:
+                print(f"❌ 第 {retry_count + 1} 次尝试失败: {e}")
+                retry_count += 1
+                if retry_count < max_retries:
+                    print("等待 2 秒后重试...")
+                    time.sleep(2)
+                    # 关闭可能残留的弹窗
+                    try:
+                        self.driver.find_element(By.TAG_NAME, "body").click()
+                    except:
+                        pass
+                else:
+                    self.take_screenshot("select_company_type_failure")
+                    raise Exception(f"选择企业类型失败，已重试 {max_retries} 次: {e}")
+
+    def click_confirm_add_button(self):
+        """点击确认新增按钮"""
+        try:
+            # 使用多种定位策略
+            confirm_button_locators = [
+                (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span[contains(text(), '确认新增')]]"),
+                (By.XPATH, "//span[text()='确认新增']/ancestor::button"),
+                self.CONFIRM_ADD_BUTTON,
+                (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and contains(text(), '确认')]"),
+            ]
+            
+            for locator in confirm_button_locators:
+                try:
+                    # 等待按钮出现
+                    from selenium.webdriver.support import expected_conditions as EC
+                    from selenium.webdriver.support.ui import WebDriverWait
+                    confirm_button = WebDriverWait(self.driver, 10).until(
+                        EC.presence_of_element_located(locator)
+                    )
+                    
+                    # 检查按钮是否禁用
+                    opacity = confirm_button.value_of_css_property('opacity')
+                    disabled = confirm_button.get_attribute('disabled')
+                    print(f"按钮状态 - opacity: {opacity}, disabled: {disabled}")
+                    
+                    # 如果按钮禁用，等待一段时间再检查
+                    if opacity == '0.5' or disabled == 'true':
+                        print("⚠️ 按钮当前是禁用状态，等待2秒后重试...")
+                        time.sleep(2)
+                        # 再次检查
+                        opacity = confirm_button.value_of_css_property('opacity')
+                        disabled = confirm_button.get_attribute('disabled')
+                        print(f"按钮状态 - opacity: {opacity}, disabled: {disabled}")
+                    
+                    # 即使按钮看起来禁用，也尝试点击
+                    print(f"尝试点击确认新增按钮，使用定位器: {locator}")
+                    # 使用JavaScript点击避免元素被遮挡
+                    self.driver.execute_script("arguments[0].click();", confirm_button)
+                    print(f"✅ 点击确认新增按钮成功，使用定位器: {locator}")
+                    return
+                except Exception as e:
+                    print(f"⚠️ 使用定位器 {locator} 点击失败: {e}")
+                    continue
+            
+            raise Exception("所有定位器都无法点击确认新增按钮")
+        except Exception as e:
+            print(f"❌ 点击确认新增按钮失败: {e}")
+            self.take_screenshot("click_confirm_add_button_failure")
+            raise
+
+    def is_add_success_toast_displayed(self):
+        """验证添加成功toast是否显示"""
+        try:
+            # 使用多种定位策略
+            toast_locators = [
+                self.ADD_SUCCESS_TOAST,
+                (By.XPATH, "//div[contains(@class, 'ant-message') and contains(text(), '成功')]"),
+                (By.XPATH, "//div[contains(@class, 'ant-message-success')]"),
+                (By.XPATH, "//div[contains(@class, 'ant-message-custom-content')]"),
+                (By.XPATH, "//div[contains(text(), '添加成功')]"),
+                (By.XPATH, "//div[contains(text(), '新增成功')]"),
+            ]
+            
+            # 等待toast出现
+            from selenium.webdriver.support import expected_conditions as EC
+            from selenium.webdriver.support.ui import WebDriverWait
+            
+            for locator in toast_locators:
+                try:
+                    WebDriverWait(self.driver, 10).until(
+                        EC.presence_of_element_located(locator)
+                    )
+                    print(f"✅ 添加成功toast显示成功，使用定位器: {locator}")
+                    return True
+                except Exception as e:
+                    print(f"⚠️ 使用定位器 {locator} 查找失败: {e}")
+                    continue
+            
+            print("❌ 添加成功toast未显示")
+            self.take_screenshot("add_success_toast_not_displayed")
+            return False
+        except Exception as e:
+            print(f"❌ 验证添加成功toast失败: {e}")
+            self.take_screenshot("add_success_toast_verification_failure")
+            return False
 
     def clear_category_field(self):
         """清空品类、牌号和厂家字段"""
+
         try:
             print("🔍 开始清空品类、牌号和厂家字段")
 
             # 字段映射
             fields_to_clear = {
-                "品类": "form_item_formData_0_categoryName",
-                "牌号": "form_item_formData_0_varietyName",
-                "厂家": "form_item_formData_0_producerName"
+                "品类": self.CATEGORY_INPUT_ID,
+                "牌号": self.VARIETY_INPUT_ID,
+                "厂家": self.PRODUCER_INPUT_ID
             }
 
             cleared_count = 0
@@ -1202,7 +1433,7 @@ class AIIntelligentRecordPage(BasePage):
 
     def click_submit_button(self, skip_edit_page_check=False):
         """点击提交按钮（仅在编辑页面内有效）
-        
+
         Args:
             skip_edit_page_check: 是否跳过编辑页面检查，默认False
         """
@@ -1215,17 +1446,11 @@ class AIIntelligentRecordPage(BasePage):
                     raise Exception("当前不在编辑页面")
 
             # 查找提交按钮
-            submit_buttons = self.driver.find_elements(
-                By.XPATH,
-                "//button[contains(@class, 'ant-btn-primary') and .//span[contains(text(), '提交')]]"
-            )
+            submit_buttons = self.driver.find_elements(*self.SUBMIT_BUTTON)
 
             if len(submit_buttons) == 0:
                 # 尝试其他定位器
-                submit_buttons = self.driver.find_elements(
-                    By.XPATH,
-                    "//button[contains(@class, 'ant-btn-primary')]"
-                )
+                submit_buttons = self.driver.find_elements(*self.SUBMIT_BUTTON_GENERIC)
 
             for button in submit_buttons:
                 try:
@@ -1239,7 +1464,7 @@ class AIIntelligentRecordPage(BasePage):
                         print("✅ 点击提交按钮成功")
 
                         # 等待提交响应
-                        time.sleep(2)
+                        time.sleep(1)
                         return
                 except:
                     continue
@@ -1303,20 +1528,20 @@ class AIIntelligentRecordPage(BasePage):
 
             # 查找所有错误元素 - 使用去重的选择器列表
             error_selectors = [
-                "//div[contains(@class, 'ant-form-item-explain-error')]",
-                "//div[contains(@class, 'ant-form-explain')]",
-                "//span[contains(@class, 'error')]",
-                "//div[contains(@class, 'ant-notification-notice-description')]",
-                "//div[contains(@class, 'ant-message-error')]",
-                "//div[contains(@class, 'ant-form-item-with-help')]",
+                self.FORM_ITEM_ERROR,
+                self.VALIDATION_ERROR,
+                (By.XPATH, "//span[contains(@class, 'error')]"),
+                self.NOTIFICATION_DESCRIPTION,
+                (By.XPATH, "//div[contains(@class, 'ant-message-error')]"),
+                (By.XPATH, "//div[contains(@class, 'ant-form-item-with-help')]"),
             ]
 
             found_errors = []
             checked_elements = set()  # 用于去重
-            
+
             for selector in error_selectors:
                 try:
-                    elements = self.driver.find_elements(By.XPATH, selector)
+                    elements = self.driver.find_elements(*selector)
                     if not elements:
                         continue
 
@@ -1328,7 +1553,7 @@ class AIIntelligentRecordPage(BasePage):
                                 if element_id in checked_elements:
                                     continue
                                 checked_elements.add(element_id)
-                                
+
                                 text = element.text.strip()
                                 if text and text not in found_errors:
                                     found_errors.append(text)
@@ -1375,23 +1600,19 @@ class AIIntelligentRecordPage(BasePage):
             print(f"❌ 验证错误显示失败: {e}")
             return False
 
-
-
-
-
     def get_quantity_value(self, row_index=None):
         """获取吨数值"""
         try:
             if row_index is not None:
                 # 从预览页获取
                 print(f"🔍 开始获取预览页第{row_index + 1}行的数量值")
-                
+
                 # 等待一下，确保页面完全加载
                 time.sleep(3)
-                
+
                 # 首先检查整个表格是否存在
                 try:
-                    table = self.driver.find_element(By.XPATH, "//table")
+                    table = self.driver.find_element(By.XPATH, self.TABLE_XPATH)
                     if not table.is_displayed():
                         print("❌ 表格不可见")
                         return ""
@@ -1399,10 +1620,10 @@ class AIIntelligentRecordPage(BasePage):
                 except Exception as e:
                     print(f"❌ 表格不存在: {e}")
                     return ""
-                
+
                 # 检查指定行是否存在
                 try:
-                    row = self.driver.find_element(By.XPATH, f"//table//tbody//tr[{row_index + 1}]")
+                    row = self.driver.find_element(By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1))
                     if not row.is_displayed():
                         print(f"❌ 第{row_index + 1}行不可见")
                         return ""
@@ -1410,29 +1631,30 @@ class AIIntelligentRecordPage(BasePage):
                 except Exception as e:
                     print(f"❌ 第{row_index + 1}行不存在: {e}")
                     return ""
-                
+
                 # 使用多种定位器策略
                 locators = [
                     # 1. 用户提供的具体定位器
-                    (By.XPATH, "//*[@id='tabs-view-content']/div[1]/div[1]/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[5]/span"),
+                    (By.XPATH,
+                     "//*[@id='tabs-view-content']/div[1]/div[1]/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[5]/span"),
                     # 2. 基于完整表格行的所有单元格
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td"),
                     # 3. 基于具体列位置（尝试所有可能的列）
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td[1]"),
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td[2]"),
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td[3]"),
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td[4]"),
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td[5]"),
-                    (By.XPATH, f"//table//tbody//tr[{row_index + 1}]//td[6]"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td[1]"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td[2]"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td[3]"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td[4]"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td[5]"),
+                    (By.XPATH, self.TABLE_ROW_TEMPLATE.format(row_index + 1) + "//td[6]"),
                 ]
-                
+
                 # 遍历所有定位器
                 for locator in locators:
                     try:
                         print(f"🔍 尝试定位器: {locator}")
                         elements = self.driver.find_elements(*locator)
                         print(f"✅ 找到 {len(elements)} 个元素")
-                        
+
                         for i, element in enumerate(elements):
                             try:
                                 # 方法1: 尝试获取text属性
@@ -1446,7 +1668,7 @@ class AIIntelligentRecordPage(BasePage):
                                         number = match.group()
                                         print(f"✅ 提取到数字: {number}")
                                         return number
-                                
+
                                 # 方法2: 使用JavaScript获取textContent
                                 text_content = self.driver.execute_script("return arguments[0].textContent;", element)
                                 text_content = text_content.strip()
@@ -1459,7 +1681,7 @@ class AIIntelligentRecordPage(BasePage):
                                         number = match.group()
                                         print(f"✅ 提取到数字: {number}")
                                         return number
-                                
+
                                 # 方法3: 使用JavaScript获取innerText
                                 inner_text = self.driver.execute_script("return arguments[0].innerText;", element)
                                 inner_text = inner_text.strip()
@@ -1492,9 +1714,9 @@ class AIIntelligentRecordPage(BasePage):
                 except Exception as e:
                     # 尝试其他定位器
                     alternative_locators = [
-                        (By.XPATH, "//input[contains(@placeholder, '吨数')]"),
-                        (By.XPATH, "//input[contains(@placeholder, '数量')]"),
-                        (By.XPATH, "//input[contains(@class, 'ant-input-number-input')]"),
+                        self.QUANTITY_FIELD_PLACEHOLDER,
+                        self.QUANTITY_FIELD_AMOUNT,
+                        self.QUANTITY_FIELD_NUMBER_INPUT,
                     ]
                     for locator in alternative_locators:
                         try:
@@ -1514,8 +1736,7 @@ class AIIntelligentRecordPage(BasePage):
             print("🔍 开始清空单价字段（Ant Design Number Input）...")
 
             # 使用ID定位单价输入框
-            locator = (By.ID, "form_item_formData_0_unitPrice")
-            price_field = self.find_element(locator, 5)
+            price_field = self.find_element(self.PRICE_FIELD, 5)
 
             # 方法1：使用JavaScript直接设置值为空
             self.driver.execute_script("arguments[0].value = '';", price_field)
@@ -1559,8 +1780,7 @@ class AIIntelligentRecordPage(BasePage):
             print(f"🔍 输入单价: {price}")
 
             # 使用ID定位单价输入框
-            locator = (By.ID, "form_item_formData_0_unitPrice")
-            price_field = self.find_element(locator, 5)
+            price_field = self.find_element(self.PRICE_FIELD, 5)
 
             # 先清空输入框
             self.clear_price_field()
@@ -1610,8 +1830,7 @@ class AIIntelligentRecordPage(BasePage):
         """获取单价值 - 针对Ant Design Number Input的特殊处理"""
         try:
             # 使用ID定位单价输入框
-            locator = (By.ID, "form_item_formData_0_unitPrice")
-            price_field = self.find_element(locator, 3)
+            price_field = self.find_element(self.PRICE_FIELD, 3)
 
             # 获取值
             value = price_field.get_attribute('value')
@@ -1634,9 +1853,9 @@ class AIIntelligentRecordPage(BasePage):
 
             # 使用多种定位器策略查找联系电话字段，但减少超时时间
             phone_locators = [
-                (By.ID, "form_item_formData_0_phone"),  # 优先使用ID定位，因为之前成功过
-                (By.XPATH, "//input[contains(@placeholder, '联系电话')]"),
-                (By.XPATH, "//input[contains(@placeholder, '电话')]"),
+                self.PHONE_FIELD,  # 优先使用ID定位，因为之前成功过
+                self.PHONE_FIELD_PLACEHOLDER,
+                self.PHONE_FIELD_PLACEHOLDER_ALT,
                 (By.XPATH, "//input[contains(@name, 'phone')]"),
                 (By.XPATH, "//input[contains(@id, 'phone')]"),
             ]
@@ -1719,9 +1938,9 @@ class AIIntelligentRecordPage(BasePage):
         try:
             # 使用多种定位器策略
             phone_locators = [
-                (By.XPATH, "//input[contains(@placeholder, '联系电话')]"),
-                (By.XPATH, "//input[contains(@placeholder, '电话')]"),
-                (By.ID, "form_item_formData_0_phone"),
+                self.PHONE_FIELD_PLACEHOLDER,
+                self.PHONE_FIELD_PLACEHOLDER_ALT,
+                self.PHONE_FIELD,
                 (By.XPATH, "//input[contains(@name, 'phone')]"),
                 (By.XPATH, "//input[contains(@id, 'phone')]"),
             ]
@@ -1741,10 +1960,6 @@ class AIIntelligentRecordPage(BasePage):
             print(f"❌ 获取联系电话值失败: {e}")
             return ""
 
-
-
-
-
     def click_cancel_edit_button(self):
         """点击取消编辑按钮"""
         self.click_element(self.CANCEL_EDIT_BUTTON)
@@ -1752,8 +1967,6 @@ class AIIntelligentRecordPage(BasePage):
     def click_save_only_button(self):
         """点击仅保存按钮"""
         self.click_element(self.SAVE_ONLY_BUTTON)
-
-
 
     def get_total_records_in_edit_page(self):
         """获取编辑页总记录数（通过字段ID索引）"""
@@ -1831,9 +2044,8 @@ class AIIntelligentRecordPage(BasePage):
         """
         try:
             # 定位所有移除按钮（基于用户提供的HTML结构）
-            locator = (By.XPATH, "//button[.//span[contains(text(), '移除')]]")
             remove_buttons = WebDriverWait(self.driver, 10).until(
-                EC.presence_of_all_elements_located(locator)
+                EC.presence_of_all_elements_located(self.REMOVE_BUTTON_TEMPLATE)
             )
             if record_index < len(remove_buttons):
                 button = remove_buttons[record_index]
@@ -1861,13 +2073,13 @@ class AIIntelligentRecordPage(BasePage):
             # 尝试多种定位策略
             locators = [
                 # 策略1: 查找包含"确认移除"的按钮
-                (By.XPATH, "//button[.//span[contains(text(), '确认移除')]]"),
+                self.REMOVE_CONFIRM_BUTTON,
                 # 策略2: 查找包含"移除"的模态框
-                (By.XPATH, "//div[contains(@class, 'ant-modal-content')]//*[contains(text(), '移除')]"),
+                self.REMOVE_CONFIRM_DIALOG,
                 # 策略3: 查找通用的确认按钮
                 (By.XPATH, "//div[contains(@class, 'ant-modal-content')]//button[contains(@class, 'ant-btn-primary')]")
             ]
-            
+
             for locator in locators:
                 try:
                     dialog = WebDriverWait(self.driver, timeout).until(
@@ -1877,7 +2089,7 @@ class AIIntelligentRecordPage(BasePage):
                     return True
                 except:
                     continue
-            
+
             print("❌ 移除确认弹窗未显示")
             return False
         except Exception as e:
@@ -1890,9 +2102,7 @@ class AIIntelligentRecordPage(BasePage):
         """
         try:
             confirm_btn = WebDriverWait(self.driver, timeout).until(
-                EC.element_to_be_clickable(
-                    (By.XPATH, "//button[.//span[text()='确认移除']]")
-                )
+                EC.element_to_be_clickable(self.REMOVE_CONFIRM_BUTTON)
             )
             self.driver.execute_script("arguments[0].click();", confirm_btn)
             print("✅ 点击确认移除按钮成功")
@@ -1900,12 +2110,6 @@ class AIIntelligentRecordPage(BasePage):
         except Exception as e:
             print(f"❌ 点击确认移除按钮失败: {e}")
             return False
-
-
-
-
-
-
 
     def close_modal_if_exists(self):
         """关闭模态框（如果存在）"""
@@ -1915,15 +2119,13 @@ class AIIntelligentRecordPage(BasePage):
         except:
             pass
 
-
-
     def input_order_info_simple(self, text):
         """最简单可靠的输入方法：直接设置值并触发所有事件"""
         try:
             print("🔍 使用简单可靠的输入方法...")
 
             # 找到 textarea
-            textarea = self.find_element((By.XPATH, "//textarea"), 5)
+            textarea = self.find_element(self.ORDER_INFO_TEXTAREA, 5)
 
             # 方法1：使用JavaScript直接设置值，并触发一系列事件
             print(f"要输入的文本: {repr(text)}")
@@ -2011,16 +2213,14 @@ class AIIntelligentRecordPage(BasePage):
             print(f"❌ 简单输入方法失败: {e}")
             raise
 
-
-
     def get_category_fields_values(self):
         """获取品类、牌号、厂家字段的值"""
         try:
             values = {}
             field_ids = {
-                "category": "form_item_formData_0_categoryName",
-                "variety": "form_item_formData_0_varietyName",
-                "producer": "form_item_formData_0_producerName"
+                "category": self.CATEGORY_INPUT_ID,
+                "variety": self.VARIETY_INPUT_ID,
+                "producer": self.PRODUCER_INPUT_ID
             }
 
             for field_name, field_id in field_ids.items():
@@ -2042,7 +2242,7 @@ class AIIntelligentRecordPage(BasePage):
 
         # 1. 清空输入框
         try:
-            input_element = self.find_element((By.XPATH, "//textarea"), 5)
+            input_element = self.find_element(self.ORDER_INFO_TEXTAREA, 5)
             input_element.clear()
             print("✅ 已清空输入框")
         except Exception as e:
@@ -2092,16 +2292,15 @@ class AIIntelligentRecordPage(BasePage):
         """获取订单信息输入框的内容"""
         try:
             # 使用与input_order_info相同的定位器策略
-            locator = (By.XPATH, "//textarea")  # 直接查找textarea
             try:
-                input_element = self.find_element(locator, 5)
-                print(f"✅ 找到订单信息输入框，使用定位器: {locator}")
+                input_element = self.find_element(self.ORDER_INFO_TEXTAREA, 5)
+                print(f"✅ 找到订单信息输入框，使用定位器: {self.ORDER_INFO_TEXTAREA}")
             except:
-                print(f"⚠️ 未找到订单信息输入框: {locator}")
+                print(f"⚠️ 未找到订单信息输入框: {self.ORDER_INFO_TEXTAREA}")
                 # 尝试使用原始的定位器
                 input_element = self.find_element(self.ORDER_INFO_INPUT, 5)
                 print(f"✅ 找到订单信息输入框，使用原始定位器: {self.ORDER_INFO_INPUT}")
-            
+
             return input_element.get_attribute('value')
         except Exception as e:
             print(f"❌ 获取订单信息输入框内容失败: {e}")
@@ -2135,7 +2334,7 @@ class AIIntelligentRecordPage(BasePage):
         try:
             # 1. 等待表格行出现（5秒内）
             rows = WebDriverWait(self.driver, 5).until(
-                EC.presence_of_all_elements_located((By.XPATH, "//table/tbody/tr"))
+                EC.presence_of_all_elements_located(self.TABLE_RECORDS)
             )
             # 过滤掉 ant-table-measure-row（隐藏行）以及不可见的行
             visible_rows = [
@@ -2150,10 +2349,7 @@ class AIIntelligentRecordPage(BasePage):
 
         # 2. 备选：检测“编辑”按钮
         try:
-            edit_btn = self.driver.find_element(
-                By.XPATH,
-                "//button[contains(@class, 'ant-btn-default') and .//span[contains(text(), '编 辑')]]"
-            )
+            edit_btn = self.driver.find_element(*self.EDIT_BUTTON_TEMPLATE)
             if edit_btn.is_displayed():
                 print("✅ 检测到“编辑”按钮，确认是预览页")
                 return True
@@ -2175,33 +2371,15 @@ class AIIntelligentRecordPage(BasePage):
         print("❌ 未检测到任何预览页特征")
         return False
 
-    def is_toast_displayed(self, text):
-        """检查toast是否显示指定文本"""
-        try:
-            toast_element = self.find_element((By.XPATH,
-                                               f"//div[contains(@class, 'ant-notification-notice-description') and contains(text(), '{text}')]"),
-                                              timeout=5)
-            return toast_element.is_displayed()
-        except:
-            try:
-                toast_element = self.find_element(
-                    (By.XPATH, f"//div[contains(@class, 'ant-toast-message') and contains(text(), '{text}')]"),
-                    timeout=5)
-                return toast_element.is_displayed()
-            except:
-                return False
-
     def open_ai_intelligent_record_page(self):
         """打开AI智能录单页面"""
         try:
             # 点击销售订单管理菜单
-            sales_order_menu = (By.XPATH, "//span[@class='menu-title' and text()='销售订单管理']")
-            self.click_element(sales_order_menu)
+            self.click_element(self.SALES_ORDER_MENU)
             time.sleep(3)
-            
+
             # 点击AI智能录单按钮
-            ai_button = (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span='AI智能录单']")
-            self.click_element(ai_button)
+            self.click_element(self.AI_BUTTON)
             time.sleep(3)
         except Exception as e:
             print(f"打开AI智能录单页面失败: {e}")
@@ -2228,7 +2406,7 @@ class AIIntelligentRecordPage(BasePage):
                 (By.XPATH, "//div[contains(@class, 'ant-modal') and contains(@style, 'display: block')]"),
                 (By.XPATH, "//div[contains(@class, 'ant-modal-content')]"),
             ]
-            
+
             for locator in locators:
                 try:
                     element = self.find_element(locator, timeout=5)
@@ -2246,8 +2424,7 @@ class AIIntelligentRecordPage(BasePage):
             print("🔍 开始清空吨数字段（Ant Design Number Input）...")
 
             # 使用ID定位吨数输入框
-            locator = (By.ID, "form_item_formData_0_num")
-            quantity_field = self.find_element(locator, 5)
+            quantity_field = self.find_element(self.QUANTITY_FIELD, 5)
 
             # 方法1：使用JavaScript直接设置值为空
             self.driver.execute_script("arguments[0].value = '';", quantity_field)
@@ -2291,8 +2468,7 @@ class AIIntelligentRecordPage(BasePage):
             print(f"🔍 输入吨数: {quantity}")
 
             # 使用ID定位吨数输入框
-            locator = (By.ID, "form_item_formData_0_num")
-            quantity_field = self.find_element(locator, 5)
+            quantity_field = self.find_element(self.QUANTITY_FIELD, 5)
 
             # 先清空输入框
             self.clear_quantity_field()
@@ -2341,6 +2517,5 @@ class AIIntelligentRecordPage(BasePage):
     def get_file_display_info(self):
         pass
 
-
-
-
+    def _force_set_textarea_value(self, textarea, text):
+        pass

@@ -85,11 +85,63 @@ class SalesOrderEditPage(BasePage):
     # 取消编辑按钮定位器
     CANCEL_BTN = (By.XPATH, "//button[contains(@class, 'ant-btn-default') and .//span/text()='取消编辑']")
 
-    # ===================== 支付/开票状态相关定位器（订单列表页） =====================
+    # ====================== 支付/开票状态相关定位器（订单列表页） ======================
     # 支付状态标签定位器
     PAYMENT_STATUS_LABEL = (By.XPATH, "//span[text()='支付状态：']/following-sibling::span[1]//span")
     # 开票状态标签定位器
     INVOICE_STATUS_LABEL = (By.XPATH, "//span[text()='开票状态：']/following-sibling::span[1]//span")
+    
+    # ====================== 快速选择相关定位器 ======================
+    # 快速选择模块定位器
+    QUICK_SELECT_MODULE = (By.XPATH, "//ul[contains(@class, 'pl-none list-none mt-3 flex items-center')] | //li[contains(text(), '快速选择：')]/parent::ul | //*[contains(text(), '快速选择：')]")
+    # 快速选择商品项定位器
+    QUICK_SELECT_ITEMS = (By.XPATH, "//ul[contains(@class, 'pl-none list-none mt-3 flex items-center')]//li[contains(@class, 'text-[#1063FF] cursor-pointer underline underline-offset-3')]")
+    # 商品信息区域定位器
+    PRODUCT_INFO_SECTION = (By.XPATH, "//div[contains(text(), '商品信息')] | //span[contains(text(), '商品信息')]")
+    
+    # ====================== 新增订单相关定位器 ======================
+    # 新增订单按钮
+    NEW_ORDER_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span[text()='新增订单']]")
+
+    # ====================== 客户/供应商选择相关定位器 ======================
+    # 客户选择下拉框定位器
+    CUSTOMER_SELECT = (By.XPATH,
+                       "//div[contains(@class, 'ant-select') and .//span[contains(text(), '请选择客户')]] | //input[@placeholder='请选择客户']")
+    # 供应商选择框定位器
+    SUPPLIER_SELECT = (By.XPATH,
+                       "//input[@id='form_item_custName' and @placeholder='请选择供应商'] | //input[@placeholder='请选择供应商']")
+    # 选择供应商弹窗
+    SUPPLIER_MODAL = (By.XPATH,
+                      "//div[@id='vcDialogTitle0' and text()='选择供应商']/ancestor::div[contains(@class, 'ant-modal')]")
+    # 供应商单选按钮
+    SUPPLIER_RADIO = (By.XPATH, "//label[contains(@class, 'ant-radio-wrapper')]")
+    # 确认按钮
+    CONFIRM_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 认']")
+    # 详情按钮
+    DETAIL_BUTTON = (By.XPATH, "//button[contains(@class, 'ant-btn-link') and .//span[text()='详情']]")
+    # 关联明细按钮
+    RELATION_DETAIL_BUTTON = (By.XPATH, "//div[contains(@class, 'text-#1063ff') and contains(@class, 'cursor-pointer') and contains(text(), '关联明细')]")
+
+    # 补充：客户选择弹窗定位器
+    CUSTOMER_MODAL = (By.XPATH, "//div[contains(@class, 'ant-modal') and .//div[contains(text(), '选择客户')]]")
+    # 补充：客户单选按钮模板（基于实际HTML，div精确文本匹配）
+    CUSTOMER_RADIO_BY_NAME_TPL = (By.XPATH, "//div[text()='{customer_name}']/ancestor::tr//input[@type='radio']")
+    CUSTOMER_RADIO_BY_CONTAINS_TPL = (By.XPATH,
+                                      "//td[contains(., '{customer_name}')]/ancestor::tr//input[@type='radio']")
+    # 补充：客户选择弹窗中的确认按钮（可能与通用CONFIRM_BUTTON不同，但复用即可）
+    # ====================== 联系人下拉选项相关定位器 ======================
+    CONTACT_DROPDOWN_OPTION_BY_TITLE = (By.XPATH,
+                                        "//div[contains(@class, 'ant-select-item') and @title='{contact_name}']")
+    CONTACT_DROPDOWN_OPTION_BY_NAME = (By.XPATH,
+                                       "//div[contains(@class, 'ant-select-item') and @name='{contact_name}']")
+    CONTACT_DROPDOWN_OPTION_BY_TEXT = (By.XPATH,
+                                       "//div[contains(@class, 'ant-select-item-option-content') and text()='{contact_name}']")
+    
+    # ====================== 关联状态和关联明细相关定位器 ======================
+    # 关联状态元素
+    RELATION_STATUS = (By.XPATH, "//*[contains(text(), '关联状态')]")
+    # 关联明细入口元素
+    RELATION_DETAIL_ENTRY = (By.XPATH, "//*[contains(text(), '关联明细')] | //button[contains(text(), '关联明细')]")
 
     def navigate_to_sales_order_page(self):
         """导航到销售订单管理页面"""
@@ -1032,12 +1084,41 @@ class SalesOrderEditPage(BasePage):
         try:
             # 记录日志：开始点击取消按钮
             self.logger.info("📌 点击取消按钮")
-            # 点击取消按钮
-            self.click_element(self.CANCEL_BTN)
-            # 等待2秒
-            time.sleep(2)
-            # 记录日志：成功点击
-            self.logger.info("✅ 取消按钮点击成功")
+            
+            # 尝试多种定位方式
+            cancel_button_locators = [
+                (By.XPATH, "//div[contains(@class, 'ant-space-item')]//button[contains(@class, 'ant-btn-default') and .//span[text()='取消编辑']]"),
+                (By.XPATH, "//span[contains(@class, 'w-button-group-item')]//button[contains(@class, 'ant-btn-default') and .//span[text()='取消编辑']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-default') and .//span[text()='取消新增']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn') and .//span[text()='取消新增']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-default') and .//span[text()='取消']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn') and .//span[text()='取消']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-default') and .//span[text()='取消编辑']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn') and .//span[text()='取消编辑']]")
+            ]
+            
+            clicked = False
+            for locator in cancel_button_locators:
+                try:
+                    self.click_element(locator)
+                    # 等待2秒
+                    time.sleep(2)
+                    # 记录日志：成功点击
+                    self.logger.info(f"✅ 取消按钮点击成功（使用定位器：{locator}")
+                    clicked = True
+                    break
+                except Exception as e:
+                    self.logger.debug(f"尝试定位器 {locator} 失败：{str(e)}")
+                    continue
+            
+            if not clicked:
+                # 记录错误日志
+                self.logger.error("❌ 无法找到取消按钮")
+                # 截图保存失败场景
+                self.take_screenshot("click_cancel_failure")
+                # 返回False表示失败
+                return False
+            
             # 返回True表示成功
             return True
         except Exception as e:
@@ -1047,3 +1128,315 @@ class SalesOrderEditPage(BasePage):
             self.take_screenshot("click_cancel_failure")
             # 返回False表示失败
             return False
+
+    def is_quick_select_module_displayed(self):
+        """验证快速选择模块是否显示"""
+        try:
+            # 尝试查找快速选择模块
+            elements = self.driver.find_elements(*self.QUICK_SELECT_MODULE)
+            # 检查是否有可见的元素
+            for elem in elements:
+                if elem.is_displayed():
+                    self.logger.info("✅ 快速选择模块显示")
+                    return True
+            
+            # 尝试查找快速选择商品项
+            item_elements = self.driver.find_elements(*self.QUICK_SELECT_ITEMS)
+            if item_elements and any(item.is_displayed() for item in item_elements):
+                self.logger.info("✅ 快速选择模块（通过商品项）显示")
+                return True
+                
+            self.logger.info("❌ 快速选择模块未显示")
+            return False
+        except Exception as e:
+            self.logger.error(f"❌ 检查快速选择模块显示失败：{str(e)}")
+            return False
+
+    def is_element_displayed(self, locator, timeout=3):
+        """检查元素是否显示（不抛出异常）"""
+        try:
+            element = self.find_element(locator, timeout)
+            return element.is_displayed()
+        except:
+            return False
+
+    def select_customer(self, customer_name,
+                        customer_select_locator=None,
+                        customer_modal_locator=None,
+                        radio_locators=None,
+                        confirm_btn_locator=None):
+        """
+        选择客户（通过弹窗列表）
+        :param customer_name: 客户名称
+        :param customer_select_locator: 客户选择框定位器，默认 self.CUSTOMER_SELECT
+        :param customer_modal_locator: 客户选择弹窗定位器，默认 self.CUSTOMER_MODAL
+        :param radio_locators: 单选按钮定位器列表（支持模板），默认使用 self.CUSTOMER_RADIO_BY_NAME_TPL 和 self.CUSTOMER_RADIO_BY_CONTAINS_TPL
+        :param confirm_btn_locator: 确认按钮定位器，默认 self.CONFIRM_BUTTON
+        """
+        # 默认定位器
+        if customer_select_locator is None:
+            customer_select_locator = self.CUSTOMER_SELECT
+        if customer_modal_locator is None:
+            customer_modal_locator = self.CUSTOMER_MODAL
+        if confirm_btn_locator is None:
+            confirm_btn_locator = self.CONFIRM_BUTTON
+
+        if radio_locators is None:
+            # 动态生成带客户名称的定位器
+            radio_locators = [
+                (self.CUSTOMER_RADIO_BY_NAME_TPL[0],
+                 self.CUSTOMER_RADIO_BY_NAME_TPL[1].format(customer_name=customer_name)),
+                (self.CUSTOMER_RADIO_BY_CONTAINS_TPL[0],
+                 self.CUSTOMER_RADIO_BY_CONTAINS_TPL[1].format(customer_name=customer_name))
+            ]
+
+        try:
+            self.logger.info(f"📌 选择客户：{customer_name}")
+            # 1. 点击客户选择框
+            self.click_element(customer_select_locator)
+            time.sleep(3)
+
+            # 2. 验证弹窗是否打开
+            if not self.is_element_displayed(customer_modal_locator, timeout=5):
+                self.logger.error("❌ 客户选择弹窗未打开")
+                self.take_screenshot("customer_modal_not_opened")
+                return False
+
+            # 3. 点击单选按钮
+            radio_clicked = False
+            for locator in radio_locators:
+                try:
+                    radio = self.find_element(locator, timeout=5)
+                    self.driver.execute_script("arguments[0].click();", radio)
+                    self.logger.info(f"✅ 点击客户 {customer_name} 的单选按钮成功，使用定位器：{locator}")
+                    radio_clicked = True
+                    break
+                except Exception as e:
+                    self.logger.debug(f"定位器 {locator} 失败：{str(e)}")
+                    continue
+
+            if not radio_clicked:
+                self.logger.error(f"❌ 无法找到客户 {customer_name} 的单选按钮")
+                self.take_screenshot("customer_radio_not_found")
+                return False
+
+            time.sleep(1)
+
+            # 4. 等待确认按钮启用并点击
+            WebDriverWait(self.driver, 5).until(EC.element_to_be_clickable(confirm_btn_locator))
+            self.click_element(confirm_btn_locator)
+            time.sleep(2)
+            self.logger.info("✅ 点击确认按钮成功")
+            return True
+
+        except Exception as e:
+            self.logger.error(f"❌ 选择客户失败：{str(e)}")
+            self.take_screenshot("select_customer_failure")
+            return False
+
+    def get_contact_person_value(self):
+        """获取联系人字段值"""
+        try:
+            element = self.find_element(self.CONTACT_PERSON_INPUT)
+            value = element.get_attribute('value') or element.text
+            self.logger.info(f"✅ 获取联系人值：{value}")
+            return value
+        except Exception as e:
+            self.logger.error(f"❌ 获取联系人值失败：{str(e)}")
+            return ""
+
+    def get_contact_phone_value(self):
+        """获取联系方式字段值"""
+        try:
+            element = self.find_element(self.CONTACT_PHONE_INPUT)
+            value = element.get_attribute('value') or element.text
+            self.logger.info(f"✅ 获取联系方式值：{value}")
+            return value
+        except Exception as e:
+            self.logger.error(f"❌ 获取联系方式值失败：{str(e)}")
+            return ""
+
+    def click_contact_person_input(self):
+        """点击联系人输入框"""
+        try:
+            self.logger.info("📌 点击联系人输入框")
+            self.click_element(self.CONTACT_PERSON_INPUT)
+            time.sleep(1)
+            self.logger.info("✅ 点击联系人输入框成功")
+            return True
+        except Exception as e:
+            self.logger.error(f"❌ 点击联系人输入框失败：{str(e)}")
+            return False
+
+    def select_contact_from_dropdown(self, contact_name, contact_option_locators=None):
+        """
+        从下拉列表中选择联系人
+        :param contact_name: 联系人名称
+        :param contact_option_locators: 可选，联系人选项的定位器列表，默认使用类属性中的模板
+        """
+        if contact_option_locators is None:
+            contact_option_locators = [
+                (self.CONTACT_DROPDOWN_OPTION_BY_TITLE[0],
+                 self.CONTACT_DROPDOWN_OPTION_BY_TITLE[1].format(contact_name=contact_name)),
+                (self.CONTACT_DROPDOWN_OPTION_BY_NAME[0],
+                 self.CONTACT_DROPDOWN_OPTION_BY_NAME[1].format(contact_name=contact_name)),
+                (self.CONTACT_DROPDOWN_OPTION_BY_TEXT[0],
+                 self.CONTACT_DROPDOWN_OPTION_BY_TEXT[1].format(contact_name=contact_name))
+            ]
+        self.logger.info(f"📌 从下拉列表选择联系人：{contact_name}")
+        # 等待下拉菜单出现
+        WebDriverWait(self.driver, 5).until(
+            EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'ant-select-dropdown')]"))
+        )
+        for locator in contact_option_locators:
+            try:
+                option = WebDriverWait(self.driver, 5).until(
+                    EC.element_to_be_clickable(locator)
+                )
+                self.driver.execute_script("arguments[0].click();", option)
+                time.sleep(1)
+                self.logger.info(f"✅ 选择联系人成功：{contact_name}，使用定位器：{locator}")
+                return True
+            except Exception as e:
+                self.logger.debug(f"定位器 {locator} 失败：{str(e)}")
+                continue
+        self.logger.error(f"❌ 无法找到联系人 {contact_name} 的下拉选项")
+        self.take_screenshot("select_contact_failure")
+        return False
+
+    def click_new_order_button(self):
+        """点击新增订单按钮"""
+        try:
+            self.logger.info("📌 点击新增订单按钮")
+            self.click_element(self.NEW_ORDER_BUTTON)
+            time.sleep(3)
+            self.logger.info("✅ 点击新增订单按钮成功")
+            return True
+        except Exception as e:
+            self.logger.error(f"❌ 点击新增订单按钮失败：{str(e)}")
+            self.take_screenshot("click_new_order_failure")
+            return False
+
+    def click_supplier_select(self):
+        """点击供应商选择框"""
+        try:
+            self.logger.info("📌 点击供应商选择框")
+            self.click_element(self.SUPPLIER_SELECT)
+            time.sleep(2)
+            self.logger.info("✅ 点击供应商选择框成功")
+            return True
+        except Exception as e:
+            self.logger.error(f"❌ 点击供应商选择框失败：{str(e)}")
+            self.take_screenshot("click_supplier_select_failure")
+            return False
+
+    def is_supplier_modal_displayed(self):
+        """验证供应商选择弹窗是否显示"""
+        try:
+            elements = self.driver.find_elements(*self.SUPPLIER_MODAL)
+            for elem in elements:
+                if elem.is_displayed():
+                    self.logger.info("✅ 供应商选择弹窗显示")
+                    return True
+            self.logger.info("❌ 供应商选择弹窗未显示")
+            return False
+        except Exception as e:
+            self.logger.error(f"❌ 检查供应商选择弹窗显示失败：{str(e)}")
+            return False
+
+    def select_supplier_by_index(self, index=0):
+        """根据索引选择供应商"""
+        try:
+            self.logger.info(f"📌 选择第{index+1}个供应商")
+            radio_buttons = self.driver.find_elements(*self.SUPPLIER_RADIO)
+            if radio_buttons and index < len(radio_buttons):
+                radio_buttons[index].click()
+                time.sleep(1)
+                self.logger.info(f"✅ 选择第{index+1}个供应商成功")
+                return True
+            else:
+                self.logger.error(f"❌ 供应商选项不足，索引：{index}")
+                return False
+        except Exception as e:
+            self.logger.error(f"❌ 选择供应商失败：{str(e)}")
+            self.take_screenshot("select_supplier_failure")
+            return False
+
+    def click_confirm_button(self):
+        """点击确认按钮"""
+        try:
+            self.logger.info("📌 点击确认按钮")
+            self.click_element(self.CONFIRM_BUTTON)
+            time.sleep(2)
+            self.logger.info("✅ 点击确认按钮成功")
+            return True
+        except Exception as e:
+            self.logger.error(f"❌ 点击确认按钮失败：{str(e)}")
+            self.take_screenshot("click_confirm_failure")
+            return False
+
+    def click_detail_button(self):
+        """点击详情按钮"""
+        try:
+            self.logger.info("📌 点击详情按钮")
+            # 尝试多种定位方式
+            detail_button_locators = [
+                (By.XPATH, "//button[contains(@class, 'ant-btn-link') and .//span[text()='详情']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-link') and contains(@class, '!text-[#ff8500]') and .//span[text()='详情']]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-link') and @type='button' and .//span[text()='详情']]")
+            ]
+            
+            clicked = False
+            for locator in detail_button_locators:
+                try:
+                    self.click_element(locator)
+                    time.sleep(2)
+                    self.logger.info(f"✅ 点击详情按钮成功（使用定位器：{locator}")
+                    clicked = True
+                    break
+                except Exception as e:
+                    self.logger.debug(f"尝试定位器 {locator} 失败：{str(e)}")
+                    continue
+            
+            if not clicked:
+                self.logger.error("❌ 无法找到详情按钮")
+                self.take_screenshot("click_detail_failure")
+                return False
+            
+            return True
+        except Exception as e:
+            self.logger.error(f"❌ 点击详情按钮失败：{str(e)}")
+            self.take_screenshot("click_detail_failure")
+            return False
+
+    def click_reset(self):
+        pass
+
+    def is_relation_detail_entry_displayed(self):
+        """验证关联明细入口是否显示"""
+        try:
+            self.logger.info("📍 检查关联明细入口是否显示")
+            # 尝试查找关联明细入口
+            elements = self.driver.find_elements(*self.RELATION_DETAIL_ENTRY)
+            # 检查是否有可见的元素
+            for elem in elements:
+                if elem.is_displayed():
+                    self.logger.info("✅ 关联明细入口显示")
+                    return True
+            self.logger.info("❌ 关联明细入口未显示")
+            return False
+        except Exception as e:
+            self.logger.error(f"❌ 检查关联明细入口显示失败：{str(e)}")
+            return False
+
+    def get_relation_status(self):
+        """获取关联状态"""
+        try:
+            self.logger.info("📍 获取关联状态")
+            status_element = self.find_element(self.RELATION_STATUS)
+            status_text = status_element.text
+            self.logger.info(f"✅ 关联状态：{status_text}")
+            return status_text
+        except Exception as e:
+            self.logger.error(f"❌ 获取关联状态失败：{str(e)}")
+            return ""

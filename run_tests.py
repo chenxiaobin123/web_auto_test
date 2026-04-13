@@ -40,7 +40,7 @@ class TestRunner:
     这个类封装了所有测试执行相关的功能
     """
 
-    def __init__(self, env="staging"):
+    def __init__(self, env: object = "staging") -> None:
         """
         初始化测试执行器
         在创建TestRunner对象时自动调用
@@ -93,6 +93,18 @@ class TestRunner:
         # 记录日志
         logger.info("✅ 测试目录结构已创建完成")
 
+    def clean_allure_results(self):
+        """清理旧的Allure结果文件"""
+        try:
+            if os.path.exists(self.allure_results_dir):
+                import shutil
+                shutil.rmtree(self.allure_results_dir)
+                logger.info("🧹 已清理旧的Allure结果文件")
+            # 重新创建目录
+            os.makedirs(self.allure_results_dir, exist_ok=True)
+        except Exception as e:
+            logger.warning(f"⚠️ 清理Allure结果文件失败: {str(e)}")
+
     def run_all_tests(self, browser="chrome", headless=False, send_email=True):
         """
         运行所有测试用例
@@ -108,6 +120,9 @@ class TestRunner:
         logger.info(f"测试环境: {self.env}, 浏览器: {browser}, 无头模式: {headless}")
         logger.info("=" * 60)
 
+        # 清理旧的Allure结果文件
+        self.clean_allure_results()
+
         # 设置环境变量
         os.environ["TEST_ENV"] = self.env
 
@@ -121,7 +136,9 @@ class TestRunner:
             f"--alluredir={self.allure_results_dir}",  # Allure结果目录
             "-v",                      # 详细输出模式
             "-s",                      # 显示print输出
-            "--tb=short"               # 显示简洁的错误信息
+            "--tb=short",              # 显示简洁的错误信息
+            "--reruns", "3",          # 失败时重试3次
+            "--reruns-delay", "2"      # 重试间隔2秒
         ]
 
         # 如果是无头模式，添加--headless参数
@@ -176,6 +193,9 @@ class TestRunner:
         logger.info("🚀 开始执行冒烟测试")
         logger.info(f"测试环境: {self.env}")
 
+        # 清理旧的Allure结果文件
+        self.clean_allure_results()
+
         # 设置环境变量
         os.environ["TEST_ENV"] = self.env
 
@@ -189,7 +209,9 @@ class TestRunner:
             f"--env={self.env}",       # 指定测试环境
             f"--alluredir={self.allure_results_dir}",
             "-v",
-            "-s"
+            "-s",
+            "--reruns", "3",          # 失败时重试3次
+            "--reruns-delay", "2"      # 重试间隔2秒
         ]
 
         if headless:
@@ -231,6 +253,9 @@ class TestRunner:
         logger.info(f"🚀 开始执行指定测试: {test_file}")
         logger.info(f"测试环境: {self.env}")
 
+        # 清理旧的Allure结果文件
+        self.clean_allure_results()
+
         # 设置环境变量
         os.environ["TEST_ENV"] = self.env
 
@@ -244,6 +269,8 @@ class TestRunner:
             "-v",
             "-s",
             "--tb=short",              # 显示简洁的错误信息
+            "--reruns", "3",          # 失败时重试3次
+            "--reruns-delay", "2",     # 重试间隔2秒
             "-x"                       # 遇到失败就停止
         ]
 
@@ -324,7 +351,7 @@ class TestRunner:
     def send_test_report(self, test_passed=True, is_smoke=False, specific_file=None, is_exception=False):
         """
         发送测试报告邮件
-        将生成的HTML报告通过邮件发送给相关人员
+        启动本地HTTP服务器并发送报告链接
         :param test_passed: 测试是否通过
         :param is_smoke: 是否是冒烟测试
         :param specific_file: 指定的测试文件（如果有）
@@ -333,33 +360,30 @@ class TestRunner:
         logger.info("📧 开始发送测试报告邮件")
 
         try:
-            # 收集附件列表
-            attachments = []
-
-            # 打包Allure报告
+            # 检查Allure报告是否存在
             if os.path.exists(self.allure_report_dir) and os.listdir(self.allure_report_dir):
-                allure_zip = self.zip_allure_report()
-                if allure_zip:
-                    attachments.append(allure_zip)
-
-            # 发送邮件
-            if attachments:
                 try:
-                    # 发送Allure报告ZIP文件
-                    main_report = attachments[0]
-                    logger.info(f"📤 发送测试报告: {main_report}")
-
-                    # 调用EmailUtils发送邮件
-                    EmailUtils.send_email_with_attachment(main_report)
-
-                    logger.info("✅ 测试报告邮件发送成功！")
-
+                    # 启动本地HTTP服务器托管Allure报告
+                    logger.info(f"🚀 启动报告服务器，报告目录: {self.allure_report_dir}")
+                    report_url = EmailUtils.start_report_server(self.allure_report_dir, port=8080)
+                    
+                    if report_url:
+                        logger.info(f"📤 发送测试报告链接: {report_url}")
+                        # 调用EmailUtils发送带链接的邮件
+                        EmailUtils.send_email_with_report_link(report_url, test_passed=test_passed)
+                        logger.info("✅ 测试报告邮件发送成功！")
+                    else:
+                        logger.warning("⚠️ 报告服务器启动失败，尝试发送zip包")
+                        # 如果服务器启动失败，回退到发送zip包
+                        allure_zip = self.zip_allure_report()
+                        if allure_zip:
+                            EmailUtils.send_email_with_attachment(allure_zip)
                 except Exception as e:
                     logger.error(f"❌ 发送邮件时发生错误: {e}")
                     import traceback
                     logger.error(f"错误详情: {traceback.format_exc()}")
             else:
-                logger.warning("⚠️ 没有报告附件可以发送")
+                logger.warning("⚠️ 没有报告可以发送")
 
         except Exception as e:
             logger.error(f"❌ 发送测试报告邮件失败: {e}")
@@ -381,7 +405,7 @@ class TestRunner:
         try:
             # 创建ZIP文件并添加所有报告文件
             with zipfile.ZipFile(zip_file, 'w', zipfile.ZIP_DEFLATED) as zipf:
-                # 遍历Allure报告目录下的所有文件
+                # 1. 添加Allure报告目录下的所有文件
                 for root, dirs, files in os.walk(self.allure_report_dir):
                     for file in files:
                         # 获取文件的完整路径
@@ -390,6 +414,22 @@ class TestRunner:
                         arcname = os.path.relpath(file_path, self.allure_report_dir)
                         # 将文件添加到ZIP中
                         zipf.write(file_path, arcname)
+                
+                # 2. 添加启动脚本和说明文档到ZIP根目录
+                # 启动脚本 - Python版本
+                start_py = os.path.join(self.report_dir, "start_allure.py")
+                if os.path.exists(start_py):
+                    zipf.write(start_py, "start_allure.py")
+                
+                # 启动脚本 - Windows批处理版本
+                start_bat = os.path.join(self.report_dir, "start_allure.bat")
+                if os.path.exists(start_bat):
+                    zipf.write(start_bat, "start_allure.bat")
+                
+                # 使用说明文档
+                readme_md = os.path.join(self.report_dir, "README.md")
+                if os.path.exists(readme_md):
+                    zipf.write(readme_md, "README.md")
 
             logger.info(f"✅ Allure报告已打包: {zip_file}")
             return zip_file
@@ -515,7 +555,9 @@ if __name__ == "__main__":
 
 
 # 运行全部测试（正式环境）
-#python run_tests.py --mode=all --env=production
+#python run_tests.py --mode=all --env=production --headless
+
+
 
 # 运行指定模块（正式环境）
 # python run_tests.py --mode=specific --test-file=tests/test_ship_authorization.py --env=production

@@ -175,6 +175,18 @@ environments:
           cancelled_order_no: "SO232511290001"  # 已取消订单
           paid_order_no: "SO232602020006"  # 已支付订单
           invoiced_order_no: "SO232602020006"  # 已开票订单
+          # 快速选择模块测试数据
+          not_editable_order_no: "SO232603170003"  # 已提交/不可编辑的销售订单号
+          editable_order_no: "SO232603300001"  # 可编辑的销售订单号
+          # 联系人测试数据
+          customer_with_default_contact: "新增客户测试"  # 有默认联系人的客户
+          expected_contact_person: "测试"  # 期望的联系人
+          expected_contact_phone: "18016788522"  # 期望的联系方式
+          customer_name: "新增客户测试"  # 客户名称
+          contact_name_to_select: "测试221"  # 要选择的联系人
+          expected_contact_phone_after_fill: "18016755632"  # 选择联系人后期望的联系方式
+          # 关联状态测试数据
+          not_related_order_no: "SO232603300001"  # 未关联的订单号
 
       # 采购批量生成测试数据（test_purchase_batch_generate.py）
       purchase_batch_generate:
@@ -190,6 +202,19 @@ environments:
           "期货": {"check_field": "销售类型", "expected_value": "期货"}  # 期货：验证销售类型
           "现货": {"check_field": "销售类型", "expected_value": "现货"}  # 现货：验证销售类型
           "我的星标": {"check_field": "星标", "expected_value": "★"}  # 我的星标：验证星标
+
+      # 销售计划详情文档管理测试数据（test_sales_plan_documents.py）
+      sales_plan_detail_documents:
+        plan_no: "XJ232604090001"  # 销售计划编号
+
+        receipt_name: "测试回单"  # 回单名称
+        file_name: "test_customer2"  # 文件名
+        new_file_name: "新文件名"  # 新文件名
+        valid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_customer2.png"  # 符合要求的文件路径
+        invalid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_oversize.pdf"  # 不符合要求的文件路径
+        # 合同上传测试文件（新增）
+        contract_valid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_contract.PNG"# 建议使用真实的合同PDF文件
+        contract_invalid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_contract_oversize.pdf"
 
       # 新增计划测试数据（test_add_plan_page.py）
       add_plan:
@@ -430,6 +455,18 @@ environments:
           cancelled_order_no: "SO62602050006"  # 已取消订单
           paid_order_no: "SO62603060001"  # 已支付订单
           invoiced_order_no: "SO62603060001"  # 已开票订单
+          # 快速选择模块测试数据
+          not_editable_order_no: "SO62603110003"  # 已提交/不可编辑的销售订单号
+          editable_order_no: "SO62603110004"  # 可编辑的销售订单号
+          # 联系人测试数据
+          customer_with_default_contact: "福建金塑宝科技有限公司-贸易"  # 有默认联系人的客户
+          expected_contact_person: "张嘻嘻"  # 期望的联系人
+          expected_contact_phone: "18016788522"  # 期望的联系方式
+          customer_name: "福建金塑宝科技有限公司-贸易"  # 客户名称
+          contact_name_to_select: "张嘻嘻"  # 要选择的联系人
+          expected_contact_phone_after_fill: "18016788522"  # 选择联系人后期望的联系方式
+          # 关联状态测试数据
+          not_related_order_no: "SO62603110003"  # 未关联的订单号
 
       # 采购批量生成测试数据（请填写正式环境对应的数据）
       purchase_batch_generate:
@@ -445,6 +482,18 @@ environments:
           "期货": {"check_field": "销售类型", "expected_value": "期货"}  # 期货：验证销售类型
           "现货": {"check_field": "销售类型", "expected_value": "现货"}  # 现货：验证销售类型
           "我的星标": {"check_field": "星标", "expected_value": "★"}  # 我的星标：验证星标
+
+      # 销售计划详情文档管理测试数据（请填写正式环境对应的数据）
+      sales_plan_detail_documents:
+        plan_no: "XJ62604010001"  # 销售计划编号
+        receipt_name: "测试回单"  # 回单名称
+        file_name: "test_customer2"  # 文件名
+        new_file_name: "新文件名"  # 新文件名
+        valid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_customer2.png"  # 符合要求的文件路径
+        invalid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_oversize.pdf"  # 不符合要求的文件路径
+        # 合同上传测试文件（新增）
+        contract_valid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_contract.PNG"# 建议使用真实的合同PDF文件
+        contract_invalid_file_path: "C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_contract_oversize.pdf"
 
       # 新增计划测试数据（请填写正式环境对应的数据）
       add_plan:

@@ -1,2 +1,3 @@
-2026/03/30-18:11:00.623 11820 Creating DB C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Local Storage\leveldb since it was missing.
-2026/03/30-18:11:01.351 11820 Reusing MANIFEST C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/31-22:06:21.290 c42c Reusing MANIFEST C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/31-22:06:21.294 c42c Recovering log #3
+2026/03/31-22:06:21.295 c42c Reusing old log C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp\Default\Local Storage\leveldb/000003.log 

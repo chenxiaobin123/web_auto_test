@@ -97,6 +97,7 @@ class PurchaseSalesRelationPage(BasePage):
     # 物流状态列
     LOGISTICS_STATUS_COLUMN = (By.XPATH, ".//td[contains(@class, 'ant-table-cell') and @data-label='物流状态']")
 
+
     # 4. 字段名到单元格定位符的映射
     # 创建字段名和定位符的映射字典，方便根据字段名获取对应的定位符
     FIELD_LOCATOR_MAP = {
@@ -1021,12 +1022,15 @@ class PurchaseSalesRelationPage(BasePage):
             # 返回空字符串
             return ""
 
+
+
     def get_table_data(self, field_or_locator: Union[str, tuple] = None) -> List[str]:
         """
         提取表格中的指定单元格数据列表
         :param field_or_locator: 可选，字段名字符串（如"订单编号"）或定位符二元组，默认提取订单编号
         :return: 提取的数据列表（字符串列表）
         """
+
         try:
             # 1. 确定要提取的字段名
             target_field = None

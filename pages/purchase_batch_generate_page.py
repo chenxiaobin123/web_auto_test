@@ -11,6 +11,8 @@ from typing import List, Dict, Tuple
 
 # 导入Selenium的By模块，用于定位页面元素
 from selenium.webdriver.common.by import By
+# 导入Selenium的Keys模块，用于模拟键盘操作
+from selenium.webdriver import Keys
 # 导入WebDriver类型，用于类型提示
 from selenium.webdriver.remote.webdriver import WebDriver
 # 导入Selenium的等待条件模块，用于智能等待元素
@@ -33,6 +35,14 @@ class PurchaseBatchGeneratePage(BasePage):
     SUPPLIER_NAME_INPUT = (By.XPATH, "//input[contains(@placeholder, '供应商名称') or contains(@name, 'supplier') or contains(@id, 'supplier')]")
     # 供应商下拉选项的定位器：使用XPath查找下拉菜单中的选项
     SUPPLIER_DROPDOWN_OPTIONS = (By.XPATH, "//div[contains(@class, 'ant-select-dropdown')]//div[contains(@class, 'ant-select-item')]")
+    # 供应商名称下拉框
+    SUPPLIER_NAME_SELECT = (By.XPATH, "//input[@id='form_item_purchaseInfo_0_custId']")
+    # 下拉框新增按钮
+    SUPPLIER_ADD_NEW_BUTTON = (By.XPATH, "//div[contains(@class, 'ant-select-dropdown')]//span[text()='新增']")
+    # 新增供应商弹窗
+    ADD_SUPPLIER_MODAL = (By.XPATH, "//div[contains(@class, 'ant-modal') and contains(@class, 'ant-modal-open')]")
+    # 新增供应商弹窗标题
+    ADD_SUPPLIER_MODAL_TITLE = (By.XPATH, "//div[contains(@class, 'ant-modal-title') and contains(text(), '新增供应商')]")
     # 采购单价输入框的定位器：使用XPath查找包含"采购单价"文本的输入框
     PURCHASE_PRICE_INPUT = (By.XPATH, "//input[contains(@placeholder, '采购单价') or contains(@name, 'price') or contains(@id, 'price')]")
     # 采购吨数输入框的定位器：使用XPath查找包含"采购吨数"文本的输入框
@@ -997,6 +1007,82 @@ class PurchaseBatchGeneratePage(BasePage):
             self.take_screenshot("set_current_association_quantity_fail")
             # 返回失败
             return False
+
+    def click_supplier_name_select(self, input_locators=None, arrow_down_key=Keys.ARROW_DOWN):
+        """点击供应商名称下拉框（增强版）"""
+        if input_locators is None:
+            input_locators = [
+                (By.XPATH, "//input[@id='form_item_purchaseInfo_0_custId']"),
+                (By.XPATH, f"//input[@id='form_item_purchaseInfo_0_custId']/ancestor::div[contains(@class, 'ant-select-selector')]"),
+                (By.XPATH, f"//div[contains(@class, 'ant-select') and .//input[@id='form_item_purchaseInfo_0_custId']]"),
+                self.SUPPLIER_NAME_INPUT,
+            ]
+        input_element = None
+        for locator in input_locators:
+            try:
+                element = self.find_element(locator, 5)
+                if element.tag_name == 'input':
+                    input_element = element
+                else:
+                    input_element = element.find_element(By.TAG_NAME, 'input')
+                self.logger.info(f"✅ 找到供应商输入框，使用定位器: {locator}")
+                break
+            except Exception as e:
+                self.logger.warning(f"⚠️ 使用定位器 {locator} 失败: {e}")
+        if not input_element:
+            raise Exception("无法找到供应商输入框")
+        self.driver.execute_script("arguments[0].click();", input_element)
+        time.sleep(0.3)
+        input_element.send_keys(arrow_down_key)
+        self.logger.info("✅ 已发送向下箭头键，下拉菜单应已展开")
+        time.sleep(0.5)
+        return input_element
+
+    def click_supplier_add_new_button(self, dropdown_locator=None, add_button_locators=None, timeout=10):
+        """点击下拉框中的新增按钮（增强版）"""
+        if dropdown_locator is None:
+            dropdown_locator = (By.XPATH, "//div[contains(@class, 'ant-select-dropdown')]")
+        if add_button_locators is None:
+            add_button_locators = [
+                self.SUPPLIER_ADD_NEW_BUTTON,
+                (By.XPATH, "//div[contains(@class, 'ant-select-dropdown')]//button[.//span[contains(text(), '新增')]]"),
+                (By.XPATH, "//button[contains(@class, 'ant-btn-link') and .//span[text()='新增']]"),
+                (By.XPATH, "//span[text()='新增']/ancestor::button"),
+            ]
+        WebDriverWait(self.driver, timeout).until(EC.visibility_of_element_located(dropdown_locator))
+        self.logger.info("✅ 下拉菜单已展开")
+        for locator in add_button_locators:
+            try:
+                add_button = WebDriverWait(self.driver, 5).until(EC.element_to_be_clickable(locator))
+                self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", add_button)
+                time.sleep(0.2)
+                self.driver.execute_script("arguments[0].click();", add_button)
+                self.logger.info(f"✅ 点击新增按钮成功，使用定位器: {locator}")
+                return
+            except Exception as e:
+                self.logger.warning(f"⚠️ 使用定位器 {locator} 点击失败: {e}")
+        raise Exception("所有定位器都无法点击新增按钮")
+
+    def is_add_supplier_modal_displayed(self, timeout=10):
+        """验证新增供应商弹窗是否显示（增强版）"""
+        modal_locators = [
+            self.ADD_SUPPLIER_MODAL,
+            self.ADD_SUPPLIER_MODAL_TITLE,
+            (By.XPATH, "//div[contains(@class, 'modal-title-with-bg')]"),
+            (By.XPATH, "//span[contains(text(), '新增供应商')]"),
+            (By.XPATH, "//div[contains(@class, 'ant-modal')]//span[contains(text(), '新增供应商')]"),
+        ]
+        for locator in modal_locators:
+            try:
+                WebDriverWait(self.driver, timeout).until(EC.visibility_of_element_located(locator))
+                self.logger.info(f"✅ 新增供应商弹窗显示成功，使用定位器: {locator}")
+                return True
+            except Exception as e:
+                self.logger.warning(f"⚠️ 使用定位器 {locator} 查找失败: {e}")
+                continue
+        self.logger.error("❌ 新增供应商弹窗未显示")
+        self.take_screenshot("add_supplier_modal_not_displayed")
+        return False
 
     def get_current_association_quantity(self, row_index: int) -> float:
         """
