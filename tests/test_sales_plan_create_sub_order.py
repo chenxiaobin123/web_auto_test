@@ -42,6 +42,7 @@ if "quantity_exceed_error" not in TEST_DATA:
     TEST_DATA["quantity_exceed_error"] = "子单吨数不可超过销售计划未交货吨数"
 
 
+@pytest.mark.nondestructive  # 加上这个
 class TestSalesPlanCreateSubOrder:
     """销售计划创建子单功能测试类 - 优化版"""
 

@@ -32,6 +32,7 @@ DEFAULT_SALES_PLAN_OPERATION_DATA["canceled_status_unexpected_buttons"] = {"编�
 sales_plan_operation_data = DEFAULT_SALES_PLAN_OPERATION_DATA
 
 # ====================== 测试类定义 ======================
+@pytest.mark.nondestructive  # 加上这个
 class TestSalesPlanOperation:
     """销售计划操作列模块测试类（优化增强版）"""
 

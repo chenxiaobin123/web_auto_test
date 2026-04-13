@@ -27,6 +27,7 @@ FILE_RENAME_TEST_DATA = {
 }
 
 # ====================== 测试类定义 ======================
+@pytest.mark.nondestructive  # 加上这个
 class TestPurchaseOrderFileRename:
     """采购订单文件重命名测试"""
 

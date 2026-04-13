@@ -1,0 +1,39 @@
+2026-04-07 16:10:52,223 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 16:10:52,304 - web_auto_test - INFO - ============================================================
+2026-04-07 16:10:52,304 - web_auto_test - INFO - 测试环境：staging
+2026-04-07 16:10:52,304 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-07 16:10:52,304 - web_auto_test - INFO - ============================================================
+2026-04-07 16:10:52,539 - web_auto_test - INFO - ==================================================
+2026-04-07 16:10:52,541 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-07 16:10:52,542 - web_auto_test - INFO - ==================================================
+2026-04-07 16:10:53,259 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-07 16:10:53,259 - web_auto_test - INFO - 无头模式: False
+2026-04-07 16:10:53,261 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-07 16:10:53,262 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-07 16:10:58,573 - web_auto_test - ERROR - 浏览器会话创建失败：Message: session not created: Chrome failed to start: was killed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e0e742]
+	chromedriver!(No symbol) [0x7ff6f1e097a1]
+	chromedriver!(No symbol) [0x7ff6f1e5dc51]
+	chromedriver!(No symbol) [0x7ff6f1e5d4b6]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-07 16:10:59,348 - web_auto_test - INFO - ==================================================
+2026-04-07 16:10:59,348 - web_auto_test - INFO - 测试函数结束
+2026-04-07 16:10:59,348 - web_auto_test - INFO - ==================================================

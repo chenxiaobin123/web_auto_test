@@ -1,0 +1,229 @@
+2026-04-09 15:00:45,557 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-09 15:00:45,667 - web_auto_test - INFO - ============================================================
+2026-04-09 15:00:45,667 - web_auto_test - INFO - 测试环境：staging
+2026-04-09 15:00:45,667 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-09 15:00:45,667 - web_auto_test - INFO - ============================================================
+2026-04-09 15:00:45,837 - web_auto_test - INFO - ==================================================
+2026-04-09 15:00:45,838 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-09 15:00:45,839 - web_auto_test - INFO - ==================================================
+2026-04-09 15:00:46,552 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-09 15:00:46,552 - web_auto_test - INFO - 无头模式: False
+2026-04-09 15:00:46,555 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-09 15:00:46,556 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-09 15:00:48,019 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 1378b44d44faf50d2398c172c47601d2
+2026-04-09 15:00:48,041 - web_auto_test - INFO - 浏览器已最大化
+2026-04-09 15:00:48,043 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-09 15:00:48,043 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-09 15:00:48,044 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-09 15:00:48,071 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-09 15:00:48,071 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-09 15:00:48,071 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-09 15:00:48,071 - web_auto_test - INFO - 📱 开始登录，用户手机号：18016788526
+2026-04-09 15:00:57,100 - web_auto_test - INFO - ✅ 打开登录页面：https://erpdm.jinsubao.cn/user/login
+2026-04-09 15:01:07,622 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-09 15:01:07,872 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260409_150107.png
+2026-04-09 15:01:07,934 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-09 15:01:07,946 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-09 15:01:07,953 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-09 15:01:08,047 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-09 15:01:08,047 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-09 15:01:08,057 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-09 15:01:08,120 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-09 15:01:08,120 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-09 15:01:08,120 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-09 15:01:08,131 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-09 15:01:08,137 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-09 15:01:08,176 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-09 15:01:08,235 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-09 15:01:10,236 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-09 15:01:20,791 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-09 15:01:20,794 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-09 15:01:20,803 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-09 15:01:20,803 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-09 15:01:21,804 - web_auto_test - INFO - ✅ 登录成功
+2026-04-09 15:01:21,818 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-09 15:01:21,860 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-09 15:01:23,278 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-09 15:01:33,784 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-09 15:01:33,784 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-09 15:01:33,792 - web_auto_test - INFO - ✅ 进入销售计划列表页成功
+2026-04-09 15:01:33,792 - web_auto_test - INFO - ============================================================
+2026-04-09 15:01:33,793 - web_auto_test - INFO - 📝 开始测试：资金回执单 - 删除确认弹窗验证
+2026-04-09 15:01:33,793 - web_auto_test - INFO - ============================================================
+2026-04-09 15:01:33,793 - web_auto_test - INFO - 📋 导航到计划 XJ232604090001 的详情页
+2026-04-09 15:01:33,793 - web_auto_test - INFO - 🔍 开始搜索计划编号：XJ232604090001
+2026-04-09 15:01:33,808 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//input[@placeholder='请输入' and @label='计划编号']")
+2026-04-09 15:01:33,854 - web_auto_test - INFO - 📝 输入计划编号：XJ232604090001
+2026-04-09 15:01:33,869 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[text()='查 询']]")
+2026-04-09 15:01:34,483 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-09 15:01:34,484 - web_auto_test - INFO - 🔍 点击查询按钮
+2026-04-09 15:01:36,485 - web_auto_test - INFO - ✅ 计划编号 XJ232604090001 搜索完成
+2026-04-09 15:01:36,485 - web_auto_test - INFO - 🔍 第 1 次尝试查找计划编号：XJ232604090001
+2026-04-09 15:01:36,508 - web_auto_test - INFO - ✅ 找到计划编号为「XJ232604090001」的计划行
+2026-04-09 15:01:36,508 - web_auto_test - INFO - 🖱️ 点击计划 XJ232604090001 的详情按钮
+2026-04-09 15:01:47,089 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-09 15:01:47,089 - web_auto_test - INFO - 🔹 点击「详情」按钮成功（包含span的按钮）
+2026-04-09 15:01:47,108 - web_auto_test - INFO - ✅ 在销售计划详情页（通过计划编号 XJ232604090001）
+2026-04-09 15:01:47,109 - web_auto_test - INFO - ✅ 成功进入计划 XJ232604090001 的详情页
+2026-04-09 15:01:50,109 - web_auto_test - INFO - ⌛ 等待页面元素完全加载完成
+2026-04-09 15:01:50,109 - web_auto_test - INFO - 📤 开始上传资金回执单
+2026-04-09 15:01:50,134 - web_auto_test - INFO - ✅ 上传资金回执单按钮显示
+2026-04-09 15:01:50,142 - web_auto_test - INFO - ✅ 上传资金回执单按钮显示
+2026-04-09 15:01:50,181 - web_auto_test - INFO - ✅ 点击上传资金回执单按钮成功
+2026-04-09 15:03:33,459 - web_auto_test - INFO - ❌ 上传回执单浮窗不显示
+2026-04-09 15:03:33,460 - web_auto_test - WARNING - ⚠️ 上传回执单浮窗验证失败，但继续尝试上传：上传回执单浮窗未显示
+assert False
+ +  where False = <bound method SalesPlanDocumentsPage.is_receipt_upload_popup_displayed of <web_auto_test.pages.SalesPlanDocumentsPage.SalesPlanDocumentsPage object at 0x000001B6F7BFCB90>>()
+ +    where <bound method SalesPlanDocumentsPage.is_receipt_upload_popup_displayed of <web_auto_test.pages.SalesPlanDocumentsPage.SalesPlanDocumentsPage object at 0x000001B6F7BFCB90>> = <web_auto_test.pages.SalesPlanDocumentsPage.SalesPlanDocumentsPage object at 0x000001B6F7BFCB90>.is_receipt_upload_popup_displayed
+ +      where <web_auto_test.pages.SalesPlanDocumentsPage.SalesPlanDocumentsPage object at 0x000001B6F7BFCB90> = <web_auto_test.tests.test_sales_plan_documents.TestSalesPlanDocuments object at 0x000001B6F7BE47D0>.documents_page
+2026-04-09 15:03:33,460 - web_auto_test - INFO - 📌 点击回单正常上传按钮
+2026-04-09 15:03:33,460 - web_auto_test - INFO - 尝试点击回单正常上传按钮（策略1）：//button[.//span[contains(text(),'回单正常')]]
+2026-04-09 15:03:44,025 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//button[.//span[contains(text(),'回单正常')]]")
+2026-04-09 15:03:44,122 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//button[.//span[contains(text(),'回单正常')]]_20260409_150344.png
+2026-04-09 15:03:44,122 - web_auto_test - WARNING - ⚠️ 点击回单正常上传按钮失败（策略1）：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff645106b9e]
+	chromedriver!(No symbol) [0x7ff645106eac]
+	chromedriver!(No symbol) [0x7ff645156fe7]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-09 15:03:44,123 - web_auto_test - INFO - 尝试点击回单正常上传按钮（策略2）：//button[contains(text(),'回单正常')]
+2026-04-09 15:03:54,642 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//button[contains(text(),'回单正常')]")
+2026-04-09 15:03:54,723 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//button[contains(text(),'回单正常')]_20260409_150354.png
+2026-04-09 15:03:54,723 - web_auto_test - WARNING - ⚠️ 点击回单正常上传按钮失败（策略2）：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff645106b9e]
+	chromedriver!(No symbol) [0x7ff645106eac]
+	chromedriver!(No symbol) [0x7ff645156fe7]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-09 15:03:54,723 - web_auto_test - INFO - 尝试点击回单正常上传按钮（策略3）：//div[contains(@class,'ant-dropdown') and contains(@class,'ant-dropdown-visible')]//button[.//span[contains(text(),'回单正常')]]
+2026-04-09 15:04:05,278 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//div[contains(@class,'ant-dropdown') and contains(@class,'ant-dropdown-visible')]//button[.//span[contains(text(),'回单正常')]]")
+2026-04-09 15:04:05,370 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[contains(@class,'ant-dropdown') and contains_20260409_150405.png
+2026-04-09 15:04:05,370 - web_auto_test - WARNING - ⚠️ 点击回单正常上传按钮失败（策略3）：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff645106b9e]
+	chromedriver!(No symbol) [0x7ff645106eac]
+	chromedriver!(No symbol) [0x7ff645156fe7]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-09 15:04:05,371 - web_auto_test - INFO - 尝试点击回单正常上传按钮（策略4）：//div[@role='menu']//button[.//span[contains(text(),'回单正常')]]
+2026-04-09 15:04:15,883 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//div[@role='menu']//button[.//span[contains(text(),'回单正常')]]")
+2026-04-09 15:04:15,976 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[@role='menu']//button[.//span[contains(text(_20260409_150415.png
+2026-04-09 15:04:15,976 - web_auto_test - WARNING - ⚠️ 点击回单正常上传按钮失败（策略4）：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff645106b9e]
+	chromedriver!(No symbol) [0x7ff645106eac]
+	chromedriver!(No symbol) [0x7ff645156fe7]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-09 15:04:15,976 - web_auto_test - ERROR - ❌ 所有定位策略都失败，无法找到回单正常上传按钮
+2026-04-09 15:04:16,055 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_normal_upload_failure_20260409_150415.png
+2026-04-09 15:04:17,057 - web_auto_test - INFO - 📂 使用文件路径上传：C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_customer2.png
+2026-04-09 15:04:17,058 - web_auto_test - INFO - 📌 开始上传资金回执单文件：C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_customer2.png
+2026-04-09 15:04:27,574 - web_auto_test - ERROR - ❌ 上传资金回执单失败：Message: 未找到文件上传输入框
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff645106b9e]
+	chromedriver!(No symbol) [0x7ff645106eac]
+	chromedriver!(No symbol) [0x7ff645156fe7]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-09 15:04:27,641 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\upload_receipt_failure_20260409_150427.png
+2026-04-09 15:04:27,641 - web_auto_test - ERROR - ❌ 测试用例 测试用例1 执行失败：上传资金回执单文件失败
+assert False
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_sales_plan_documents.py", line 430, in _test_receipt_delete_confirm_modal
+    assert upload_success, "上传资金回执单文件失败"
+AssertionError: 上传资金回执单文件失败
+assert False
+2026-04-09 15:04:27,702 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\test_receipt_delete_confirm_modal_failure_20260409_150427.png
+2026-04-09 15:04:27,702 - web_auto_test - ERROR - ❌ 测试 receipt_delete_confirm_modal 执行失败: 上传资金回执单文件失败
+assert False
+2026-04-09 15:04:27,786 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\receipt_delete_confirm_modal_failure_20260409_150427.png
+2026-04-09 15:04:27,789 - web_auto_test - INFO - ℹ️ 只有一个窗口，导航回列表页
+2026-04-09 15:04:27,808 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-09 15:04:27,886 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-09 15:04:27,909 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-09 15:04:38,465 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-09 15:04:38,465 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-09 15:04:38,548 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-09 15:04:38,548 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-09 15:04:40,955 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-09 15:04:41,757 - web_auto_test - INFO - ==================================================
+2026-04-09 15:04:41,757 - web_auto_test - INFO - 测试函数结束
+2026-04-09 15:04:41,757 - web_auto_test - INFO - ==================================================

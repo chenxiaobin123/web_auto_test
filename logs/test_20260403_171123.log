@@ -1,0 +1,77 @@
+2026-04-03 17:11:23,989 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 17:11:24,081 - web_auto_test - INFO - ============================================================
+2026-04-03 17:11:24,081 - web_auto_test - INFO - 测试环境：staging
+2026-04-03 17:11:24,082 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-03 17:11:24,082 - web_auto_test - INFO - ============================================================
+2026-04-03 17:11:24,267 - web_auto_test - INFO - ==================================================
+2026-04-03 17:11:24,267 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-03 17:11:24,267 - web_auto_test - INFO - ==================================================
+2026-04-03 17:11:24,983 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-03 17:11:24,983 - web_auto_test - INFO - 无头模式: False
+2026-04-03 17:11:24,986 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-03 17:11:24,986 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-03 17:11:26,392 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 638013906c3dd688b9865b11fe75c6cc
+2026-04-03 17:11:26,411 - web_auto_test - INFO - 浏览器已最大化
+2026-04-03 17:11:26,411 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-03 17:11:26,412 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-03 17:11:26,412 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-03 17:11:26,412 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-03 17:11:26,412 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-03 17:11:26,412 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-03 17:11:38,279 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-03 17:11:48,811 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 17:11:49,097 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260403_171148.png
+2026-04-03 17:11:49,164 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-03 17:11:49,176 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-03 17:11:49,184 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-03 17:11:49,286 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-03 17:11:49,286 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-03 17:11:49,292 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-03 17:11:49,362 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-03 17:11:49,363 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-03 17:11:49,363 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-03 17:11:49,382 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-03 17:11:49,391 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-03 17:11:49,439 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-03 17:11:49,495 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-03 17:11:51,495 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-03 17:12:02,178 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-03 17:12:02,181 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 17:12:02,185 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 17:12:02,185 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-03 17:12:03,186 - web_auto_test - INFO - ✅ 登录成功
+2026-04-03 17:12:03,186 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-03 17:12:03,239 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-03 17:12:03,239 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-03 17:12:06,267 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 17:12:06,271 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-03 17:12:06,273 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-03 17:12:06,273 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-03 17:12:08,273 - web_auto_test - INFO - ============================================================
+2026-04-03 17:12:08,274 - web_auto_test - INFO - 开始测试：客户管理 - 创建并删除客户验证
+2026-04-03 17:12:08,274 - web_auto_test - INFO - ============================================================
+2026-04-03 17:12:08,274 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-03 17:12:09,554 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-03 17:12:12,057 - web_auto_test - INFO - 点击【人工建档】选项
+2026-04-03 17:12:12,122 - web_auto_test - INFO - ✅ 点击人工建档成功
+2026-04-03 17:12:14,122 - web_auto_test - INFO - 📌 输入企业全称: 测试企业_1775207534
+2026-04-03 17:12:14,122 - web_auto_test - INFO - 输入企业全称: 测试企业_1775207534
+2026-04-03 17:12:14,727 - web_auto_test - INFO - 实际输入值: 测试企业_1775207534
+2026-04-03 17:12:14,727 - web_auto_test - INFO - 📌 选择企业类型
+2026-04-03 17:12:14,727 - web_auto_test - INFO - 选择企业类型（索引: 0）
+2026-04-03 17:12:14,743 - web_auto_test - INFO - ✅ 找到企业类型选择框
+2026-04-03 17:12:14,746 - web_auto_test - INFO - ✅ JS点击企业类型下拉框成功
+2026-04-03 17:12:15,256 - web_auto_test - INFO - ✅ 选择企业类型成功，索引: 0
+2026-04-03 17:12:15,784 - web_auto_test - INFO - 📌 点击提交按钮
+2026-04-03 17:12:15,784 - web_auto_test - INFO - 点击提交按钮
+2026-04-03 17:12:15,859 - web_auto_test - INFO - ✅ 点击提交按钮成功
+2026-04-03 17:12:17,880 - web_auto_test - ERROR - ❌ 表单校验失败，错误信息：['请输入']
+2026-04-03 17:12:17,964 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\submit_form_validate_error_20260403_171217.png
+2026-04-03 17:12:18,056 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\customer_create_and_delete_failure_20260403_171217.png
+2026-04-03 17:12:18,056 - web_auto_test - ERROR - ❌ 用例11测试失败：表单提交失败，可能是校验不通过
+assert False
+2026-04-03 17:12:18,132 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-03 17:12:20,565 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-03 17:12:21,262 - web_auto_test - INFO - ==================================================
+2026-04-03 17:12:21,262 - web_auto_test - INFO - 测试函数结束
+2026-04-03 17:12:21,262 - web_auto_test - INFO - ==================================================

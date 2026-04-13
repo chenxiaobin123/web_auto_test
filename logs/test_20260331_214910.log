@@ -1,0 +1,1088 @@
+2026-03-31 21:49:10,265 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-03-31 21:49:10,270 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='all', env='production', browser='chrome', headless=False, test_file=None, no_email=False)
+2026-03-31 21:49:10,270 - web_auto_test - INFO - 测试环境: production
+2026-03-31 21:49:10,270 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-03-31 21:49:10,270 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-03-31 21:49:10,271 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-03-31 21:49:10,271 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-03-31 21:49:10,271 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-03-31 21:49:10,271 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-03-31 21:49:10,271 - web_auto_test - INFO - 📢 选择模式: 运行所有测试
+2026-03-31 21:49:10,271 - web_auto_test - INFO - ============================================================
+2026-03-31 21:49:10,271 - web_auto_test - INFO - 🚀 开始执行所有测试
+2026-03-31 21:49:10,271 - web_auto_test - INFO - 测试环境: production, 浏览器: chrome, 无头模式: False
+2026-03-31 21:49:10,271 - web_auto_test - INFO - ============================================================
+2026-03-31 21:49:10,271 - web_auto_test - INFO - 📝 执行命令: pytest C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests --browser=chrome --env=production --alluredir=C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -v -s --tb=short
+2026-03-31 21:49:10,904 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-03-31 21:49:10,982 - web_auto_test - INFO - ============================================================
+2026-03-31 21:49:10,982 - web_auto_test - INFO - 测试环境初始化：production
+2026-03-31 21:49:10,982 - web_auto_test - INFO - 当前使用：正式环境
+2026-03-31 21:49:10,982 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-03-31 21:49:10,982 - web_auto_test - INFO - ============================================================
+2026-03-31 21:49:11,254 - web_auto_test - INFO - ==================================================
+2026-03-31 21:49:11,254 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:49:11,255 - web_auto_test - INFO - ==================================================
+2026-03-31 21:49:11,255 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:49:11,255 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:49:11,255 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:49:11,255 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:49:11,255 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:49:12,629 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: d191f330a161e3307d5b15a965255b9f
+2026-03-31 21:49:12,631 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:49:12,632 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:49:12,632 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:49:12,632 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:49:12,632 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:49:12,633 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:49:13,405 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:49:34,484 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:49:34,561 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_214934.png
+2026-03-31 21:49:34,561 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:49:45,119 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:49:45,180 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_214945.png
+2026-03-31 21:49:45,180 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:49:45,245 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:50:00,541 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: d191f330a161e3307d5b15a965255b9f
+2026-03-31 21:50:00,541 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:00,541 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:50:00,541 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:00,544 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:00,545 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:50:00,545 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:00,545 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:50:00,545 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:50:00,545 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:50:00,545 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:50:00,545 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:50:01,920 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 5b5c4dbecfae3c07b156f68ccf6b693b
+2026-03-31 21:50:01,921 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:50:01,922 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:50:01,922 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:50:01,922 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:50:01,922 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:50:01,922 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:50:02,340 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:50:23,431 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:50:23,499 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215023.png
+2026-03-31 21:50:23,499 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:50:34,042 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:50:34,113 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215034.png
+2026-03-31 21:50:34,113 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:50:34,178 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:50:50,359 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 5b5c4dbecfae3c07b156f68ccf6b693b
+2026-03-31 21:50:50,360 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:50,360 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:50:50,362 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:50,369 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:50,369 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:50:50,370 - web_auto_test - INFO - ==================================================
+2026-03-31 21:50:50,370 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:50:50,370 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:50:50,370 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:50:50,370 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:50:50,370 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:50:51,752 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: a1e632704a22a3b4a9e13e652efb6006
+2026-03-31 21:50:51,754 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:50:51,755 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:50:51,755 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:50:51,755 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:50:51,755 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:50:51,755 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:50:52,385 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:51:13,433 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:51:13,493 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215113.png
+2026-03-31 21:51:13,494 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:51:24,030 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:51:24,096 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215124.png
+2026-03-31 21:51:24,096 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:51:24,161 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:51:39,239 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: a1e632704a22a3b4a9e13e652efb6006
+2026-03-31 21:51:39,240 - web_auto_test - INFO - ==================================================
+2026-03-31 21:51:39,241 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:51:39,241 - web_auto_test - INFO - ==================================================
+2026-03-31 21:51:39,251 - web_auto_test - INFO - ==================================================
+2026-03-31 21:51:39,252 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:51:39,252 - web_auto_test - INFO - ==================================================
+2026-03-31 21:51:39,252 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:51:39,252 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:51:39,253 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:51:39,253 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:51:39,254 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:51:40,645 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 7c3b863cab429f30f1ed84645b71cd40
+2026-03-31 21:51:40,647 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:51:40,648 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:51:40,648 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:51:40,648 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:51:40,648 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:51:40,648 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:51:41,059 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:52:02,146 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:52:02,211 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215202.png
+2026-03-31 21:52:02,211 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:52:12,744 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:52:12,814 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215212.png
+2026-03-31 21:52:12,814 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:52:12,878 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:52:27,802 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 7c3b863cab429f30f1ed84645b71cd40
+2026-03-31 21:52:27,803 - web_auto_test - INFO - ==================================================
+2026-03-31 21:52:27,803 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:52:27,804 - web_auto_test - INFO - ==================================================
+2026-03-31 21:52:27,813 - web_auto_test - INFO - ==================================================
+2026-03-31 21:52:27,813 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:52:27,813 - web_auto_test - INFO - ==================================================
+2026-03-31 21:52:27,814 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:52:27,814 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:52:27,815 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:52:27,815 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:52:27,815 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:52:29,215 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 62cd1eb2fb02e3e241c42191ba056392
+2026-03-31 21:52:29,216 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:52:29,217 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:52:29,217 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:52:29,217 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:52:29,217 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:52:29,217 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:52:29,767 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:52:50,921 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:52:50,994 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215250.png
+2026-03-31 21:52:50,994 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:53:01,514 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:53:01,580 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215301.png
+2026-03-31 21:53:01,580 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:53:01,644 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:53:16,750 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 62cd1eb2fb02e3e241c42191ba056392
+2026-03-31 21:53:16,751 - web_auto_test - INFO - ==================================================
+2026-03-31 21:53:16,752 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:53:16,752 - web_auto_test - INFO - ==================================================
+2026-03-31 21:53:16,761 - web_auto_test - INFO - ==================================================
+2026-03-31 21:53:16,761 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:53:16,761 - web_auto_test - INFO - ==================================================
+2026-03-31 21:53:16,761 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:53:16,761 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:53:16,762 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:53:16,762 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:53:16,762 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:53:18,178 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 417c63bd7c40ade49e717398ccbcfe59
+2026-03-31 21:53:18,180 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:53:18,180 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:53:18,181 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:53:18,181 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:53:18,181 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:53:18,181 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:53:18,611 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:53:39,714 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:53:39,781 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215339.png
+2026-03-31 21:53:39,781 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:53:50,316 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:53:50,398 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215350.png
+2026-03-31 21:53:50,399 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:53:50,461 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:54:05,436 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 417c63bd7c40ade49e717398ccbcfe59
+2026-03-31 21:54:05,437 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:05,437 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:54:05,438 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:05,445 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:05,445 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:54:05,445 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:05,445 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:54:05,445 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:54:05,445 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:54:05,445 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:54:05,446 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:54:06,844 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 6ab15a34b8c4f752047938571fb206a8
+2026-03-31 21:54:06,847 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:54:06,847 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:54:06,848 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:54:06,848 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:54:06,848 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:54:06,848 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:54:07,586 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:54:28,692 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:54:28,765 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215428.png
+2026-03-31 21:54:28,765 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:54:39,297 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:54:39,365 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215439.png
+2026-03-31 21:54:39,365 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:54:39,429 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:54:54,495 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 6ab15a34b8c4f752047938571fb206a8
+2026-03-31 21:54:54,496 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:54,496 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:54:54,497 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:54,505 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:54,505 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:54:54,505 - web_auto_test - INFO - ==================================================
+2026-03-31 21:54:54,505 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:54:54,506 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:54:54,506 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:54:54,506 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:54:54,506 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:54:55,893 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 67a03075968332295f6b7f6094d9d1da
+2026-03-31 21:54:55,895 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:54:55,895 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:54:55,895 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:54:55,895 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:54:55,895 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:54:55,896 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:54:56,332 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:55:17,471 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:55:17,544 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215517.png
+2026-03-31 21:55:17,544 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:55:28,110 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:55:28,176 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215528.png
+2026-03-31 21:55:28,176 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:55:28,245 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:55:43,311 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 67a03075968332295f6b7f6094d9d1da
+2026-03-31 21:55:43,312 - web_auto_test - INFO - ==================================================
+2026-03-31 21:55:43,312 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:55:43,313 - web_auto_test - INFO - ==================================================
+2026-03-31 21:55:43,327 - web_auto_test - INFO - ==================================================
+2026-03-31 21:55:43,327 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:55:43,328 - web_auto_test - INFO - ==================================================
+2026-03-31 21:55:43,329 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:55:43,329 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:55:43,330 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:55:43,331 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:55:43,332 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:55:44,724 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: c21135ca78fe44b13eb22b722d12a872
+2026-03-31 21:55:44,727 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:55:44,727 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:55:44,728 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:55:44,728 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:55:44,728 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:55:44,728 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:55:45,350 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:56:06,447 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:56:06,529 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215606.png
+2026-03-31 21:56:06,529 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:56:17,069 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:56:17,143 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215617.png
+2026-03-31 21:56:17,144 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:56:17,210 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:56:32,328 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: c21135ca78fe44b13eb22b722d12a872
+2026-03-31 21:56:32,328 - web_auto_test - INFO - ==================================================
+2026-03-31 21:56:32,328 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:56:32,328 - web_auto_test - INFO - ==================================================
+2026-03-31 21:56:32,331 - web_auto_test - INFO - ==================================================
+2026-03-31 21:56:32,331 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:56:32,331 - web_auto_test - INFO - ==================================================
+2026-03-31 21:56:32,331 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:56:32,331 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:56:32,331 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:56:32,331 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:56:32,332 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:56:33,732 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 3332f5042d41268f33ecba6b65c5a86a
+2026-03-31 21:56:33,735 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:56:33,737 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:56:33,738 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:56:33,738 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:56:33,738 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:56:33,738 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:56:34,167 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:56:55,294 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:56:55,364 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215655.png
+2026-03-31 21:56:55,364 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:57:05,898 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:57:05,960 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215705.png
+2026-03-31 21:57:05,960 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:57:06,029 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:57:21,186 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 3332f5042d41268f33ecba6b65c5a86a
+2026-03-31 21:57:21,187 - web_auto_test - INFO - ==================================================
+2026-03-31 21:57:21,187 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:57:21,188 - web_auto_test - INFO - ==================================================
+2026-03-31 21:57:21,196 - web_auto_test - INFO - ==================================================
+2026-03-31 21:57:21,196 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:57:21,196 - web_auto_test - INFO - ==================================================
+2026-03-31 21:57:21,196 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:57:21,196 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:57:21,196 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:57:21,196 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:57:21,196 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:57:22,569 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: a5037fb25a4ab575ea14a95e27b35577
+2026-03-31 21:57:22,571 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:57:22,572 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:57:22,572 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:57:22,572 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:57:22,572 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:57:22,572 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:57:23,217 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:57:44,320 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:57:44,398 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215744.png
+2026-03-31 21:57:44,398 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:57:54,964 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:57:55,029 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215754.png
+2026-03-31 21:57:55,029 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:57:55,096 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:58:10,205 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: a5037fb25a4ab575ea14a95e27b35577
+2026-03-31 21:58:10,206 - web_auto_test - INFO - ==================================================
+2026-03-31 21:58:10,207 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:58:10,208 - web_auto_test - INFO - ==================================================
+2026-03-31 21:58:10,216 - web_auto_test - INFO - ==================================================
+2026-03-31 21:58:10,216 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:58:10,216 - web_auto_test - INFO - ==================================================
+2026-03-31 21:58:10,216 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:58:10,216 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:58:10,216 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:58:10,216 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:58:10,217 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:58:11,611 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: c85bdf5c4bdd76a6b22cea810cfe5d90
+2026-03-31 21:58:11,613 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:58:11,613 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:58:11,613 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:58:11,614 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:58:11,614 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:58:11,614 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:58:12,028 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:58:33,104 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:58:33,180 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215833.png
+2026-03-31 21:58:33,180 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:58:43,727 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:58:43,794 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215843.png
+2026-03-31 21:58:43,794 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:58:43,859 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:59:00,062 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: c85bdf5c4bdd76a6b22cea810cfe5d90
+2026-03-31 21:59:00,062 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:00,062 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:59:00,062 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:00,064 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:00,065 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:59:00,065 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:00,065 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:59:00,065 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:59:00,065 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:59:00,065 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:59:00,065 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:59:01,458 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 6e2a4707d7d48c8ad40f483d92b47cdd
+2026-03-31 21:59:01,460 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:59:01,461 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:59:01,461 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:59:01,461 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:59:01,461 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:59:01,461 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:59:02,137 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 21:59:23,280 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 21:59:23,353 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_215923.png
+2026-03-31 21:59:23,354 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 21:59:33,898 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 21:59:33,961 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_215933.png
+2026-03-31 21:59:33,961 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:59:34,027 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 21:59:49,078 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 6e2a4707d7d48c8ad40f483d92b47cdd
+2026-03-31 21:59:49,078 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:49,078 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:59:49,079 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:49,082 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:49,082 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:59:49,082 - web_auto_test - INFO - ==================================================
+2026-03-31 21:59:49,082 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:59:49,082 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:59:49,083 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:59:49,083 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:59:49,083 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:59:50,466 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 45fe04ddf3cca757796f072993042986
+2026-03-31 21:59:50,468 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 21:59:50,469 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 21:59:50,469 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 21:59:50,469 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 21:59:50,469 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 21:59:50,469 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 21:59:51,206 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:00:12,250 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:00:12,318 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220012.png
+2026-03-31 22:00:12,318 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:00:22,826 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:00:22,894 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220022.png
+2026-03-31 22:00:22,894 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:00:22,961 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:00:38,038 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 45fe04ddf3cca757796f072993042986
+2026-03-31 22:00:38,038 - web_auto_test - INFO - ==================================================
+2026-03-31 22:00:38,039 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:00:38,040 - web_auto_test - INFO - ==================================================
+2026-03-31 22:00:38,046 - web_auto_test - INFO - ==================================================
+2026-03-31 22:00:38,047 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:00:38,047 - web_auto_test - INFO - ==================================================
+2026-03-31 22:00:38,047 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:00:38,047 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:00:38,047 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:00:38,048 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:00:38,048 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:00:39,437 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 1bd1ee8b484c468e1898dc98a09257a0
+2026-03-31 22:00:39,441 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:00:39,442 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:00:39,442 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:00:39,442 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:00:39,442 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:00:39,442 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:00:39,863 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:01:00,982 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:01:01,044 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220100.png
+2026-03-31 22:01:01,044 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:01:11,556 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:01:11,632 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220111.png
+2026-03-31 22:01:11,632 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:01:11,693 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:01:26,809 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 1bd1ee8b484c468e1898dc98a09257a0
+2026-03-31 22:01:26,810 - web_auto_test - INFO - ==================================================
+2026-03-31 22:01:26,810 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:01:26,811 - web_auto_test - INFO - ==================================================
+2026-03-31 22:01:26,818 - web_auto_test - INFO - ==================================================
+2026-03-31 22:01:26,818 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:01:26,819 - web_auto_test - INFO - ==================================================
+2026-03-31 22:01:26,819 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:01:26,819 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:01:26,819 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:01:26,819 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:01:26,819 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:01:28,218 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 43ad843617f07925801e97ec8f00b1ee
+2026-03-31 22:01:28,221 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:01:28,222 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:01:28,222 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:01:28,222 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:01:28,223 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:01:28,223 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:01:28,668 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:01:49,817 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:01:49,877 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220149.png
+2026-03-31 22:01:49,877 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:02:00,416 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:02:00,494 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220200.png
+2026-03-31 22:02:00,494 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:02:00,559 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:02:15,593 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 43ad843617f07925801e97ec8f00b1ee
+2026-03-31 22:02:15,593 - web_auto_test - INFO - ==================================================
+2026-03-31 22:02:15,593 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:02:15,594 - web_auto_test - INFO - ==================================================
+2026-03-31 22:02:15,600 - web_auto_test - INFO - ==================================================
+2026-03-31 22:02:15,600 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:02:15,600 - web_auto_test - INFO - ==================================================
+2026-03-31 22:02:15,600 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:02:15,600 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:02:15,601 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:02:15,601 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:02:15,601 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:02:17,001 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: cfeccd8228a3626cd4496d7f0814af4a
+2026-03-31 22:02:17,005 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:02:17,006 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:02:17,006 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:02:17,006 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:02:17,007 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:02:17,007 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:02:18,053 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:02:39,144 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:02:39,210 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220239.png
+2026-03-31 22:02:39,210 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:02:49,760 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:02:49,827 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220249.png
+2026-03-31 22:02:49,827 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:02:49,894 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:03:04,871 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: cfeccd8228a3626cd4496d7f0814af4a
+2026-03-31 22:03:04,871 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:04,872 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:03:04,872 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:04,878 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:04,879 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:03:04,879 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:04,879 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:03:04,879 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:03:04,879 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:03:04,879 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:03:04,880 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:03:06,258 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 6b048e66f87f47fdcae5318dd1b386c1
+2026-03-31 22:03:06,261 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:03:06,261 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:03:06,261 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:03:06,261 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:03:06,262 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:03:06,262 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:03:06,675 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:03:27,779 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:03:27,847 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220327.png
+2026-03-31 22:03:27,847 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:03:38,380 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:03:38,446 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220338.png
+2026-03-31 22:03:38,446 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:03:38,509 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:03:53,417 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 6b048e66f87f47fdcae5318dd1b386c1
+2026-03-31 22:03:53,417 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:53,417 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:03:53,418 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:53,422 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:53,422 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:03:53,422 - web_auto_test - INFO - ==================================================
+2026-03-31 22:03:53,422 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:03:53,422 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:03:53,422 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:03:53,422 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:03:53,423 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:03:54,813 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: c09e7b2d08e08e1890648d811000a827
+2026-03-31 22:03:54,816 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:03:54,817 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:03:54,817 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:03:54,817 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:03:54,817 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:03:54,817 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:03:55,237 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:04:16,340 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:04:16,410 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220416.png
+2026-03-31 22:04:16,410 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:04:26,931 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:04:26,997 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220426.png
+2026-03-31 22:04:26,997 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:04:27,060 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:04:41,935 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: c09e7b2d08e08e1890648d811000a827
+2026-03-31 22:04:41,936 - web_auto_test - INFO - ==================================================
+2026-03-31 22:04:41,936 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:04:41,937 - web_auto_test - INFO - ==================================================
+2026-03-31 22:04:41,945 - web_auto_test - INFO - ==================================================
+2026-03-31 22:04:41,945 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:04:41,945 - web_auto_test - INFO - ==================================================
+2026-03-31 22:04:41,945 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:04:41,946 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:04:41,946 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:04:41,946 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:04:41,946 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:04:43,325 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 5074180ae043e069538de955135fe435
+2026-03-31 22:04:43,327 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:04:43,327 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:04:43,328 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:04:43,328 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:04:43,328 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:04:43,328 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:04:43,857 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:05:04,895 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:05:04,962 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220504.png
+2026-03-31 22:05:04,962 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:05:15,519 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:05:15,593 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220515.png
+2026-03-31 22:05:15,593 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:05:15,661 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:05:31,614 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 5074180ae043e069538de955135fe435
+2026-03-31 22:05:31,615 - web_auto_test - INFO - ==================================================
+2026-03-31 22:05:31,615 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:05:31,616 - web_auto_test - INFO - ==================================================
+2026-03-31 22:05:31,623 - web_auto_test - INFO - ==================================================
+2026-03-31 22:05:31,623 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:05:31,624 - web_auto_test - INFO - ==================================================
+2026-03-31 22:05:31,624 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:05:31,624 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:05:31,624 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:05:31,624 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:05:31,624 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:05:33,019 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 9e14e99f5aa3bc4376f103e82530e64b
+2026-03-31 22:05:33,023 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:05:33,024 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:05:33,024 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:05:33,025 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:05:33,025 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:05:33,025 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:05:33,467 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:05:54,532 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:05:54,595 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220554.png
+2026-03-31 22:05:54,595 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:06:05,149 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:06:05,209 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220605.png
+2026-03-31 22:06:05,209 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:06:05,276 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:06:20,207 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 9e14e99f5aa3bc4376f103e82530e64b
+2026-03-31 22:06:20,207 - web_auto_test - INFO - ==================================================
+2026-03-31 22:06:20,207 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:06:20,207 - web_auto_test - INFO - ==================================================
+2026-03-31 22:06:20,210 - web_auto_test - INFO - ==================================================
+2026-03-31 22:06:20,210 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 22:06:20,210 - web_auto_test - INFO - ==================================================
+2026-03-31 22:06:20,210 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 22:06:20,211 - web_auto_test - INFO - 无头模式: False
+2026-03-31 22:06:20,211 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 22:06:20,211 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 22:06:20,212 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 22:06:21,606 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 0358b1694fea01325f30bbf9994b1283
+2026-03-31 22:06:21,608 - web_auto_test - INFO - 浏览器已最大化
+2026-03-31 22:06:21,609 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-03-31 22:06:21,609 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-03-31 22:06:21,609 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-03-31 22:06:21,610 - web_auto_test - INFO - 初始化全局访问页面类
+2026-03-31 22:06:21,610 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-03-31 22:06:22,023 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-03-31 22:06:43,085 - web_auto_test - ERROR - 切换到密码登录选项卡超时或失败
+2026-03-31 22:06:43,146 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_220643.png
+2026-03-31 22:06:43,147 - web_auto_test - WARNING - ⚠️ 可能已是密码登录模式，跳过切换
+2026-03-31 22:06:53,663 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-03-31 22:06:53,728 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_220653.png
+2026-03-31 22:06:53,728 - web_auto_test - ERROR - ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 22:06:53,792 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-03-31 22:07:08,721 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 0358b1694fea01325f30bbf9994b1283
+2026-03-31 22:07:08,722 - web_auto_test - INFO - ==================================================
+2026-03-31 22:07:08,723 - web_auto_test - INFO - 测试函数结束
+2026-03-31 22:07:08,723 - web_auto_test - INFO - ==================================================
+2026-03-31 22:08:38,402 - web_auto_test - INFO - 🏁 测试执行完成，失败，退出码: 1
+2026-03-31 22:08:38,404 - web_auto_test - INFO - 📝 准备生成Allure报告，路径: D:\allure\allure-2.33.0\bin\allure.bat
+2026-03-31 22:08:38,404 - web_auto_test - INFO - ✅ Allure可执行文件存在
+2026-03-31 22:08:38,405 - web_auto_test - INFO - 📝 执行命令: D:\allure\allure-2.33.0\bin\allure.bat generate C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -o C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report --clean
+2026-03-31 22:08:51,397 - web_auto_test - INFO - ✅ Allure报告生成成功！
+2026-03-31 22:08:51,397 - web_auto_test - INFO - 📧 开始发送测试报告邮件
+2026-03-31 22:08:51,401 - web_auto_test - INFO - 📦 准备打包Allure报告到: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-03-31 22:08:51,635 - web_auto_test - INFO - ✅ Allure报告已打包: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-03-31 22:08:51,636 - web_auto_test - INFO - 📤 发送测试报告: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-03-31 22:08:53,409 - web_auto_test - INFO - ✅ 测试报告邮件发送成功！
+2026-03-31 22:08:53,409 - web_auto_test - INFO - 🎯 测试执行器完成，退出码: 1

@@ -1,0 +1,268 @@
+2026-04-01 11:53:20,441 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 11:53:20,477 - web_auto_test - INFO - ============================================================
+2026-04-01 11:53:20,477 - web_auto_test - INFO - 测试环境初始化：production
+2026-04-01 11:53:20,477 - web_auto_test - INFO - 当前使用：正式环境
+2026-04-01 11:53:20,478 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-01 11:53:20,478 - web_auto_test - INFO - ============================================================
+2026-04-01 11:53:20,636 - web_auto_test - INFO - ==================================================
+2026-04-01 11:53:20,636 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:53:20,636 - web_auto_test - INFO - ==================================================
+2026-04-01 11:53:21,365 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:53:21,366 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:53:21,367 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:53:21,367 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:53:46,066 - web_auto_test - ERROR - webdriver-manager初始化失败：Could not reach host. Are you offline?
+2026-04-01 11:53:46,067 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:53:46,069 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:53:46,069 - web_auto_test - INFO - ==================================================
+2026-04-01 11:53:46,070 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:53:46,071 - web_auto_test - INFO - ==================================================
+2026-04-01 11:53:48,319 - web_auto_test - INFO - ==================================================
+2026-04-01 11:53:48,320 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:53:48,320 - web_auto_test - INFO - ==================================================
+2026-04-01 11:53:49,023 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:53:49,024 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:53:49,026 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:53:49,027 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:54:13,997 - web_auto_test - ERROR - webdriver-manager初始化失败：Could not reach host. Are you offline?
+2026-04-01 11:54:13,999 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:54:14,001 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:54:14,002 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:14,003 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:54:14,003 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:16,201 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:16,202 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:54:16,202 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:16,986 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:54:16,987 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:54:16,987 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:54:16,988 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:54:41,076 - web_auto_test - ERROR - webdriver-manager初始化失败：Could not reach host. Are you offline?
+2026-04-01 11:54:41,077 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:54:41,079 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:54:41,079 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:41,079 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:54:41,079 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:43,109 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:43,110 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:54:43,110 - web_auto_test - INFO - ==================================================
+2026-04-01 11:54:43,829 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:54:43,829 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:54:43,830 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:54:43,830 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:55:09,134 - web_auto_test - ERROR - webdriver-manager初始化失败：Could not reach host. Are you offline?
+2026-04-01 11:55:09,136 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:55:09,138 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:55:09,138 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:09,138 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:55:09,138 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:09,160 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:09,161 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:55:09,161 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:09,862 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:55:09,863 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:55:09,865 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:55:09,866 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:55:34,535 - web_auto_test - ERROR - webdriver-manager初始化失败：Could not reach host. Are you offline?
+2026-04-01 11:55:34,537 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:55:34,539 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:55:34,540 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:34,540 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:55:34,540 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:36,575 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:36,575 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:55:36,575 - web_auto_test - INFO - ==================================================
+2026-04-01 11:55:37,272 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:55:37,273 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:55:37,273 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:55:37,273 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:56:01,522 - web_auto_test - ERROR - webdriver-manager初始化失败：Could not reach host. Are you offline?
+2026-04-01 11:56:01,525 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:56:01,527 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:56:01,528 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:01,529 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:56:01,529 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:03,573 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:03,573 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:56:03,573 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:04,297 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:56:04,298 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:56:04,300 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:56:04,301 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:56:25,663 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 11:56:25,663 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:56:25,664 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:56:25,664 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:25,664 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:56:25,664 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:27,701 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:27,702 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:56:27,702 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:28,414 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:56:28,415 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:56:28,417 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:56:28,418 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:56:37,508 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 11:56:37,513 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:56:37,516 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:56:37,517 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:37,517 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:56:37,518 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:37,541 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:37,541 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:56:37,542 - web_auto_test - INFO - ==================================================
+2026-04-01 11:56:38,251 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:56:38,252 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:56:38,260 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:56:38,269 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 11:57:29,738 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 11:57:29,738 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 11:57:29,739 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 11:57:29,739 - web_auto_test - INFO - ==================================================
+2026-04-01 11:57:29,739 - web_auto_test - INFO - 测试函数结束
+2026-04-01 11:57:29,739 - web_auto_test - INFO - ==================================================
+2026-04-01 11:57:31,788 - web_auto_test - INFO - ==================================================
+2026-04-01 11:57:31,788 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 11:57:31,788 - web_auto_test - INFO - ==================================================
+2026-04-01 11:57:32,522 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 11:57:32,523 - web_auto_test - INFO - 无头模式: False
+2026-04-01 11:57:32,524 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 11:57:32,524 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 12:04:22,407 - web_auto_test - ERROR - webdriver-manager初始化失败：('Connection broken: IncompleteRead(815265 bytes read, 1030381 more expected)', IncompleteRead(815265 bytes read, 1030381 more expected))
+2026-04-01 12:04:22,408 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 12:04:22,409 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 12:04:22,410 - web_auto_test - INFO - ==================================================
+2026-04-01 12:04:22,410 - web_auto_test - INFO - 测试函数结束
+2026-04-01 12:04:22,410 - web_auto_test - INFO - ==================================================
+2026-04-01 12:04:24,445 - web_auto_test - INFO - ==================================================
+2026-04-01 12:04:24,445 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 12:04:24,445 - web_auto_test - INFO - ==================================================
+2026-04-01 12:04:25,170 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 12:04:25,171 - web_auto_test - INFO - 无头模式: False
+2026-04-01 12:04:25,173 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 12:04:25,174 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 12:10:42,379 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 12:10:42,381 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 12:10:42,382 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 12:10:42,382 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:42,382 - web_auto_test - INFO - 测试函数结束
+2026-04-01 12:10:42,382 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:44,423 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:44,423 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 12:10:44,424 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:45,118 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 12:10:45,119 - web_auto_test - INFO - 无头模式: False
+2026-04-01 12:10:45,121 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 12:10:45,121 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 12:10:52,966 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 12:10:52,967 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 12:10:52,967 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 12:10:52,967 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:52,967 - web_auto_test - INFO - 测试函数结束
+2026-04-01 12:10:52,967 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:52,988 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:52,988 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 12:10:52,988 - web_auto_test - INFO - ==================================================
+2026-04-01 12:10:53,685 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 12:10:53,686 - web_auto_test - INFO - 无头模式: False
+2026-04-01 12:10:53,688 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 12:10:53,689 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 12:11:27,501 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 12:11:27,503 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 12:11:27,503 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 12:11:27,504 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:27,504 - web_auto_test - INFO - 测试函数结束
+2026-04-01 12:11:27,504 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:29,545 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:29,545 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 12:11:29,545 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:30,253 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 12:11:30,254 - web_auto_test - INFO - 无头模式: False
+2026-04-01 12:11:30,255 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 12:11:30,256 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 12:11:38,627 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 12:11:38,629 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 12:11:38,631 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 12:11:38,631 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:38,631 - web_auto_test - INFO - 测试函数结束
+2026-04-01 12:11:38,631 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:40,674 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:40,675 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 12:11:40,675 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:41,382 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 12:11:41,383 - web_auto_test - INFO - 无头模式: False
+2026-04-01 12:11:41,385 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 12:11:41,386 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-04-01 12:11:51,185 - web_auto_test - ERROR - webdriver-manager初始化失败：[WinError 5] 拒绝访问。: 'C:\\Users\\Administrator\\.wdm\\drivers\\geckodriver'
+2026-04-01 12:11:51,186 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 220, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-04-01 12:11:51,187 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 12:11:51,187 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:51,187 - web_auto_test - INFO - 测试函数结束
+2026-04-01 12:11:51,187 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:53,219 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:53,219 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 12:11:53,219 - web_auto_test - INFO - ==================================================
+2026-04-01 12:11:53,925 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-01 12:11:53,926 - web_auto_test - INFO - 无头模式: False
+2026-04-01 12:11:53,928 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-01 12:11:53,929 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本

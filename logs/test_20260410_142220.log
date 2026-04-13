@@ -1,0 +1,157 @@
+2026-04-10 14:22:21,137 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-10 14:22:21,252 - web_auto_test - INFO - ============================================================
+2026-04-10 14:22:21,252 - web_auto_test - INFO - 测试环境：staging
+2026-04-10 14:22:21,252 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-10 14:22:21,252 - web_auto_test - INFO - ============================================================
+2026-04-10 14:22:21,435 - web_auto_test - INFO - ==================================================
+2026-04-10 14:22:21,436 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-10 14:22:21,437 - web_auto_test - INFO - ==================================================
+2026-04-10 14:22:22,155 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-10 14:22:22,155 - web_auto_test - INFO - 无头模式: False
+2026-04-10 14:22:22,159 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-10 14:22:22,160 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-10 14:22:23,638 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: c009d631a340e1e50162a0de824ed267
+2026-04-10 14:22:23,662 - web_auto_test - INFO - 浏览器已最大化
+2026-04-10 14:22:23,662 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-10 14:22:23,663 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-10 14:22:23,663 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-10 14:22:23,687 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-10 14:22:23,687 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-10 14:22:23,688 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-10 14:22:23,688 - web_auto_test - INFO - 📱 开始登录，用户手机号：18016788526
+2026-04-10 14:22:31,437 - web_auto_test - INFO - ✅ 打开登录页面：https://erpdm.jinsubao.cn/user/login
+2026-04-10 14:22:41,951 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-10 14:22:42,205 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260410_142241.png
+2026-04-10 14:22:42,278 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-10 14:22:42,289 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-10 14:22:42,297 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-10 14:22:42,432 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-10 14:22:42,433 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-10 14:22:42,445 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-10 14:22:42,548 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-10 14:22:42,548 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-10 14:22:42,548 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-10 14:22:42,563 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-10 14:22:42,568 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-10 14:22:42,613 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-10 14:22:42,671 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-10 14:22:44,672 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-10 14:22:55,222 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-10 14:22:55,225 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-10 14:22:55,229 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-10 14:22:55,229 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-10 14:22:56,230 - web_auto_test - INFO - ✅ 登录成功
+2026-04-10 14:22:56,248 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-10 14:22:56,293 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-10 14:22:57,677 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-10 14:23:08,211 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-10 14:23:08,211 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-10 14:23:08,218 - web_auto_test - INFO - ✅ 进入销售计划列表页成功
+2026-04-10 14:23:08,219 - web_auto_test - INFO - ============================================================
+2026-04-10 14:23:08,219 - web_auto_test - INFO - 📝 开始测试：其他档案 - 文件重命名弹窗验证
+2026-04-10 14:23:08,219 - web_auto_test - INFO - ============================================================
+2026-04-10 14:23:08,220 - web_auto_test - INFO - 📋 导航到计划 XJ232604090001 的详情页
+2026-04-10 14:23:08,220 - web_auto_test - INFO - 🔍 开始搜索计划编号：XJ232604090001
+2026-04-10 14:23:08,236 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//input[@placeholder='请输入' and @label='计划编号']")
+2026-04-10 14:23:08,282 - web_auto_test - INFO - 📝 输入计划编号：XJ232604090001
+2026-04-10 14:23:08,297 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[text()='查 询']]")
+2026-04-10 14:23:08,919 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-10 14:23:08,920 - web_auto_test - INFO - 🔍 点击查询按钮
+2026-04-10 14:23:10,922 - web_auto_test - INFO - ✅ 计划编号 XJ232604090001 搜索完成
+2026-04-10 14:23:10,922 - web_auto_test - INFO - 🔍 第 1 次尝试查找计划编号：XJ232604090001
+2026-04-10 14:23:10,949 - web_auto_test - INFO - ✅ 找到计划编号为「XJ232604090001」的计划行
+2026-04-10 14:23:10,949 - web_auto_test - INFO - 🖱️ 点击计划 XJ232604090001 的详情按钮
+2026-04-10 14:23:21,528 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-10 14:23:21,529 - web_auto_test - INFO - 🔹 点击「详情」按钮成功（包含span的按钮）
+2026-04-10 14:23:21,549 - web_auto_test - INFO - ✅ 在销售计划详情页（通过计划编号 XJ232604090001）
+2026-04-10 14:23:21,549 - web_auto_test - INFO - ✅ 成功进入计划 XJ232604090001 的详情页
+2026-04-10 14:23:24,550 - web_auto_test - INFO - ⌛ 等待页面元素完全加载完成
+2026-04-10 14:23:24,550 - web_auto_test - INFO - 📌 点击其他档案tab
+2026-04-10 14:23:24,615 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[@role='tab' and text()='其他档案']")
+2026-04-10 14:23:26,616 - web_auto_test - INFO - ✅ 点击其他档案tab成功
+2026-04-10 14:23:26,616 - web_auto_test - INFO - 📍 获取文件名称
+2026-04-10 14:23:26,624 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'truncate') and contains(@class, 'w-200px')]")
+2026-04-10 14:23:26,630 - web_auto_test - INFO - ✅ 文件名称：test_customer2.png
+2026-04-10 14:23:26,631 - web_auto_test - INFO - 📝 原始文件名：test_customer2.png
+2026-04-10 14:23:26,631 - web_auto_test - INFO - 🖱️ 鼠标悬浮到文件更多图标上
+2026-04-10 14:23:26,639 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//img[contains(@class, 'w-20px') and contains(@class, 'h-20px')]")
+2026-04-10 14:23:27,921 - web_auto_test - INFO - ✅ 鼠标悬浮成功
+2026-04-10 14:23:27,921 - web_auto_test - INFO - 📌 点击悬浮重命名按钮
+2026-04-10 14:23:27,982 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-popover-inner-content')]//div[contains(text(), '重命名')]")
+2026-04-10 14:23:28,983 - web_auto_test - INFO - ✅ 点击悬浮重命名按钮成功
+2026-04-10 14:23:31,004 - web_auto_test - INFO - ✅ 重命名弹窗显示
+2026-04-10 14:23:31,005 - web_auto_test - INFO - 📝 输入新文件名：新文件名
+2026-04-10 14:23:31,012 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//textarea[@id='form_item_name']")
+2026-04-10 14:23:31,084 - web_auto_test - INFO - ✅ 输入新文件名成功
+2026-04-10 14:23:31,085 - web_auto_test - INFO - 📌 点击重命名取消按钮
+2026-04-10 14:23:31,163 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span[text()='取 消']]")
+2026-04-10 14:23:32,164 - web_auto_test - INFO - ✅ 点击重命名取消按钮成功
+2026-04-10 14:23:33,165 - web_auto_test - INFO - 📍 获取文件名称
+2026-04-10 14:23:33,171 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'truncate') and contains(@class, 'w-200px')]")
+2026-04-10 14:23:33,175 - web_auto_test - INFO - ✅ 文件名称：test_customer2.png
+2026-04-10 14:23:33,176 - web_auto_test - INFO - ✅ 取消后文件名没变：test_customer2.png
+2026-04-10 14:23:33,176 - web_auto_test - INFO - 🖱️ 鼠标悬浮到文件更多图标上
+2026-04-10 14:23:33,179 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//img[contains(@class, 'w-20px') and contains(@class, 'h-20px')]")
+2026-04-10 14:23:34,448 - web_auto_test - INFO - ✅ 鼠标悬浮成功
+2026-04-10 14:23:34,448 - web_auto_test - INFO - 📌 点击悬浮重命名按钮
+2026-04-10 14:23:34,487 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-popover-inner-content')]//div[contains(text(), '重命名')]")
+2026-04-10 14:23:35,488 - web_auto_test - INFO - ✅ 点击悬浮重命名按钮成功
+2026-04-10 14:23:37,489 - web_auto_test - INFO - 📝 输入新文件名：新文件名
+2026-04-10 14:23:37,500 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//textarea[@id='form_item_name']")
+2026-04-10 14:23:37,544 - web_auto_test - INFO - ✅ 输入新文件名成功
+2026-04-10 14:23:37,544 - web_auto_test - INFO - 📌 点击重命名确认按钮
+2026-04-10 14:23:37,593 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 认']]")
+2026-04-10 14:23:39,594 - web_auto_test - INFO - ✅ 点击重命名确认按钮成功
+2026-04-10 14:23:41,604 - web_auto_test - INFO - ❌ 重命名弹窗未显示
+2026-04-10 14:23:41,604 - web_auto_test - INFO - 📍 获取文件名称
+2026-04-10 14:23:41,609 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'truncate') and contains(@class, 'w-200px')]")
+2026-04-10 14:23:41,613 - web_auto_test - INFO - ✅ 文件名称：新文件名.png
+2026-04-10 14:23:41,614 - web_auto_test - INFO - ✅ 重命名成功，新文件名：新文件名.png
+2026-04-10 14:23:41,614 - web_auto_test - INFO - 🖱️ 鼠标悬浮到文件更多图标上
+2026-04-10 14:23:41,617 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//img[contains(@class, 'w-20px') and contains(@class, 'h-20px')]")
+2026-04-10 14:23:42,881 - web_auto_test - INFO - ✅ 鼠标悬浮成功
+2026-04-10 14:23:42,881 - web_auto_test - INFO - 📌 点击悬浮重命名按钮
+2026-04-10 14:23:42,927 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-popover-inner-content')]//div[contains(text(), '重命名')]")
+2026-04-10 14:23:43,928 - web_auto_test - INFO - ✅ 点击悬浮重命名按钮成功
+2026-04-10 14:23:45,928 - web_auto_test - INFO - 📝 输入新文件名：test_customer2.png
+2026-04-10 14:23:45,932 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//textarea[@id='form_item_name']")
+2026-04-10 14:23:46,006 - web_auto_test - INFO - ✅ 输入新文件名成功
+2026-04-10 14:23:46,007 - web_auto_test - INFO - 📌 点击重命名确认按钮
+2026-04-10 14:23:46,070 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 认']]")
+2026-04-10 14:23:48,071 - web_auto_test - INFO - ✅ 点击重命名确认按钮成功
+2026-04-10 14:23:50,072 - web_auto_test - INFO - 📍 获取文件名称
+2026-04-10 14:23:50,086 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'truncate') and contains(@class, 'w-200px')]")
+2026-04-10 14:23:50,092 - web_auto_test - INFO - ✅ 文件名称：test_customer2.png.png
+2026-04-10 14:23:50,092 - web_auto_test - ERROR - ❌ 测试用例 测试用例4 执行失败：文件名未还原，当前：test_customer2.png.png，期望：test_customer2.png
+assert 'test_customer2.png.png' == 'test_customer2.png'
+  - test_customer2.png
+  + test_customer2.png.png
+  ?                   ++++
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_sales_plan_documents.py", line 617, in _test_other_documents_file_rename_modal
+    assert restored_file_name == original_file_name, f"文件名未还原，当前：{restored_file_name}，期望：{original_file_name}"
+AssertionError: 文件名未还原，当前：test_customer2.png.png，期望：test_customer2.png
+assert 'test_customer2.png.png' == 'test_customer2.png'
+  - test_customer2.png
+  + test_customer2.png.png
+  ?                   ++++
+2026-04-10 14:23:50,172 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\test_other_documents_file_rename_modal_failure_20260410_142350.png
+2026-04-10 14:23:50,173 - web_auto_test - ERROR - ❌ 测试 other_documents_file_rename_modal 执行失败: 文件名未还原，当前：test_customer2.png.png，期望：test_customer2.png
+assert 'test_customer2.png.png' == 'test_customer2.png'
+  - test_customer2.png
+  + test_customer2.png.png
+  ?                   ++++
+2026-04-10 14:23:50,242 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\other_documents_file_rename_modal_failure_20260410_142350.png
+2026-04-10 14:23:50,244 - web_auto_test - INFO - ℹ️ 只有一个窗口，导航回列表页
+2026-04-10 14:23:50,256 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-10 14:23:50,329 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-10 14:23:51,517 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-10 14:24:02,041 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-10 14:24:02,041 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-10 14:24:02,123 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-10 14:24:12,155 - web_auto_test - INFO - ❌ 删除确认弹窗未显示
+2026-04-10 14:24:12,156 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-10 14:24:14,580 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-10 14:24:15,303 - web_auto_test - INFO - ==================================================
+2026-04-10 14:24:15,303 - web_auto_test - INFO - 测试函数结束
+2026-04-10 14:24:15,303 - web_auto_test - INFO - ==================================================

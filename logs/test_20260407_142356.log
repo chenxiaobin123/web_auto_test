@@ -1,0 +1,87 @@
+2026-04-07 14:23:56,437 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 14:23:56,524 - web_auto_test - INFO - ============================================================
+2026-04-07 14:23:56,525 - web_auto_test - INFO - 测试环境：production
+2026-04-07 14:23:56,525 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-07 14:23:56,525 - web_auto_test - INFO - ============================================================
+2026-04-07 14:23:56,814 - web_auto_test - INFO - ==================================================
+2026-04-07 14:23:56,815 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-07 14:23:56,815 - web_auto_test - INFO - ==================================================
+2026-04-07 14:23:57,505 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-07 14:23:57,506 - web_auto_test - INFO - 无头模式: False
+2026-04-07 14:23:57,511 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-07 14:23:57,512 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-07 14:23:58,990 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: cb8906e3ecd7908af23f2de864e0fdfa
+2026-04-07 14:23:59,029 - web_auto_test - INFO - 浏览器已最大化
+2026-04-07 14:23:59,032 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-07 14:23:59,032 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-07 14:23:59,033 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-07 14:23:59,033 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-07 14:23:59,033 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-07 14:23:59,735 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-07 14:24:10,251 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 14:24:10,521 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260407_142410.png
+2026-04-07 14:24:10,591 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-07 14:24:10,609 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-07 14:24:10,615 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-07 14:24:10,714 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-07 14:24:10,714 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-07 14:24:10,720 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-07 14:24:10,786 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-07 14:24:10,786 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-07 14:24:10,786 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-07 14:24:10,800 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-07 14:24:10,804 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-07 14:24:10,850 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-07 14:24:10,911 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-07 14:24:12,911 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-07 14:24:12,923 - web_auto_test - INFO - ✅ 检测到多企业选择弹窗
+2026-04-07 14:24:12,969 - web_auto_test - INFO - ✅ 已选择第一个企业
+2026-04-07 14:24:14,976 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-07 14:24:15,767 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 14:24:15,767 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-07 14:24:16,768 - web_auto_test - INFO - ✅ 登录成功
+2026-04-07 14:24:16,778 - web_auto_test - INFO - 当前页面标题: 金塑E管家 - 工作台
+2026-04-07 14:24:16,780 - web_auto_test - INFO - 当前页面URL: https://eom.jinsubao.cn/dashboard
+2026-04-07 14:24:16,780 - web_auto_test - INFO - 🔄 从销售订单入口打开AI智能录单页面...
+2026-04-07 14:24:26,093 - web_auto_test - INFO - 打开后页面标题: 金塑E管家 - AI智能录单
+2026-04-07 14:24:26,095 - web_auto_test - INFO - 打开后页面URL: https://eom.jinsubao.cn/ai-order-input
+2026-04-07 14:24:26,095 - web_auto_test - INFO - ============================================================
+2026-04-07 14:24:26,095 - web_auto_test - INFO - 开始测试：AI智能录单 - 下拉列表新增弹窗验证
+2026-04-07 14:24:26,095 - web_auto_test - INFO - ============================================================
+2026-04-07 14:24:26,096 - web_auto_test - INFO - 📌 步骤1：先执行用例13的步骤进入编辑页面
+2026-04-07 14:24:26,096 - web_auto_test - INFO - 🔄 从销售订单入口打开AI智能录单页面...
+2026-04-07 14:24:26,096 - web_auto_test - INFO -    调用open_ai_intelligent_record_page方法...
+2026-04-07 14:24:32,484 - web_auto_test - INFO -    open_ai_intelligent_record_page方法执行完成
+2026-04-07 14:24:32,484 - web_auto_test - INFO -    验证页面是否为AI智能录单页面...
+2026-04-07 14:24:32,507 - web_auto_test - INFO -    页面验证完成
+2026-04-07 14:24:32,511 - web_auto_test - INFO -    最终页面标题: 金塑E管家 - AI智能录单
+2026-04-07 14:24:32,512 - web_auto_test - INFO -    最终页面URL: https://eom.jinsubao.cn/ai-order-input
+2026-04-07 14:25:08,153 - web_auto_test - INFO - ✅ 识别成功提示显示，使用定位器: ('xpath', "//div[contains(@class, 'ant-flex') and contains(@class, 'ant-flex-align-center') and contains(@class, 'ant-flex-justify-space-between')]")
+2026-04-07 14:26:16,189 - web_auto_test - INFO - ✅ 已成功进入编辑页面
+2026-04-07 14:26:26,737 - web_auto_test - ERROR - ❌ customer_supplier_dropdown_add_modal - 操作超时：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-07 14:26:27,010 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-07 14:26:42,016 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-07 14:26:42,743 - web_auto_test - INFO - ==================================================
+2026-04-07 14:26:42,743 - web_auto_test - INFO - 测试函数结束
+2026-04-07 14:26:42,744 - web_auto_test - INFO - ==================================================

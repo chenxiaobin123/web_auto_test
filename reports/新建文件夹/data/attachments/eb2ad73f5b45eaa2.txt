@@ -1,0 +1,19 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: True
+[32mINFO    [0m web_auto_test:conftest.py:103 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+[32mINFO    [0m web_auto_test:conftest.py:133 已启用Chrome无头模式（后台运行，不显示窗口）
+[33mWARNING [0m web_auto_test:conftest.py:170 本地驱动不存在或路径错误：../drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:174 尝试使用webdriver-manager自动管理驱动版本
+[1m[31mERROR   [0m web_auto_test:conftest.py:185 webdriver-manager初始化失败：[Errno 13] Permission denied: 'C:\\Users\\Administrator\\.wdm\\drivers\\chromedriver\\win64\\146.0.7680.165\\chromedriver-win32.zip'
+[1m[31mERROR   [0m web_auto_test:conftest.py:258 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 197, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+[33mWARNING [0m web_auto_test:conftest.py:271 驱动没初始化成功，不需要关闭
+[32mINFO    [0m web_auto_test:conftest.py:272 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:273 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:274 ==================================================

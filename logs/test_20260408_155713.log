@@ -1,0 +1,88 @@
+2026-04-08 15:57:13,376 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 15:57:13,463 - web_auto_test - INFO - ============================================================
+2026-04-08 15:57:13,463 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 15:57:13,463 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 15:57:13,463 - web_auto_test - INFO - ============================================================
+2026-04-08 15:57:13,653 - web_auto_test - INFO - ==================================================
+2026-04-08 15:57:13,654 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 15:57:13,654 - web_auto_test - INFO - ==================================================
+2026-04-08 15:57:14,365 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 15:57:14,365 - web_auto_test - INFO - 无头模式: False
+2026-04-08 15:57:14,366 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 15:57:14,366 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 15:57:15,834 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: d9802c79111f4df49e866bea3a6a3e4a
+2026-04-08 15:57:15,857 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 15:57:15,859 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 15:57:15,860 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 15:57:15,860 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 15:57:15,860 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 15:57:15,860 - web_auto_test - INFO - 🔍 验证测试配置...
+2026-04-08 15:57:15,860 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 15:57:37,080 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 15:57:37,315 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_155737.png
+2026-04-08 15:57:37,377 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 15:57:37,394 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 15:57:37,559 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 15:57:37,559 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 15:57:37,566 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 15:57:37,655 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 15:57:37,655 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 15:57:37,655 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 15:57:37,670 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 15:57:37,678 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 15:57:37,746 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 15:57:37,827 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 15:57:39,828 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 15:57:50,407 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 15:57:50,413 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 15:57:50,419 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 15:57:50,420 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 15:57:50,420 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 15:57:51,420 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 15:57:51,420 - web_auto_test - INFO - 📌 导航到销售订单管理页面
+2026-04-08 15:57:51,482 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='SalesOrderTable']")
+2026-04-08 15:57:51,482 - web_auto_test - INFO - ✅ 点击销售订单菜单（定位器：('xpath', "//li[@data-menu-id='SalesOrderTable']")）
+2026-04-08 15:57:54,638 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 15:57:54,638 - web_auto_test - INFO - ✅ 成功进入销售订单管理页面
+2026-04-08 15:57:54,638 - web_auto_test - INFO - ✅ 进入销售订单管理页面成功
+2026-04-08 15:57:54,640 - web_auto_test - INFO - ============================================================
+2026-04-08 15:57:54,641 - web_auto_test - INFO - 📝 开始测试：用例20 - 联系人 - 点击快速回填验证
+2026-04-08 15:57:54,641 - web_auto_test - INFO - ============================================================
+2026-04-08 15:57:54,641 - web_auto_test - INFO - 📌 在销售订单页面输入订单号搜索：SO232603300001
+2026-04-08 15:57:54,703 - web_auto_test - INFO - ✅ 输入订单号：SO232603300001
+2026-04-08 15:57:54,815 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 15:57:54,815 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 15:57:56,854 - web_auto_test - INFO - ✅ 搜索成功，找到订单号：SO232603300001
+2026-04-08 15:57:58,855 - web_auto_test - INFO - 📌 点击编辑按钮
+2026-04-08 15:57:58,937 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and contains(@class, '!text-[#ff8500]') and .//span[text()='编辑']]")
+2026-04-08 15:58:00,951 - web_auto_test - INFO - ✅ 成功进入编辑页面
+2026-04-08 15:58:03,952 - web_auto_test - INFO - 📍 选择客户：新增客户测试
+2026-04-08 15:58:03,952 - web_auto_test - INFO - 📌 选择客户：新增客户测试
+2026-04-08 15:58:04,077 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-select') and .//span[contains(text(), '请选择客户')]] | //input[@placeholder='请选择客户']")
+2026-04-08 15:58:07,087 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal') and .//div[contains(text(), '选择客户')]]")
+2026-04-08 15:58:17,614 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//div[text()='新增客户测试']/ancestor::tr//input[@type='radio']")
+2026-04-08 15:58:17,703 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//div[text()='新增客户测试']/ancestor::tr//input[@type='_20260408_155817.png
+2026-04-08 15:58:28,242 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//td[contains(., '新增客户测试')]/ancestor::tr//input[@type='radio']")
+2026-04-08 15:58:28,327 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//td[contains(., '新增客户测试')]/ancestor::tr//input[@t_20260408_155828.png
+2026-04-08 15:58:28,327 - web_auto_test - ERROR - ❌ 无法找到客户 新增客户测试 的单选按钮
+2026-04-08 15:58:28,393 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\customer_radio_not_found_20260408_155828.png
+2026-04-08 15:58:30,394 - web_auto_test - INFO - 📍 点击联系人输入框，展开下拉列表
+2026-04-08 15:58:30,394 - web_auto_test - INFO - 📌 点击联系人输入框
+2026-04-08 15:58:31,460 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//input[@id='form_item_contact'] | //div[contains(text(), '联系人')]/following::input[1]")
+2026-04-08 15:58:31,469 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//input[@id='form_item_contact'] | //div[contains(text(), '联系人')]/following::input[1]")
+2026-04-08 15:58:32,470 - web_auto_test - INFO - ✅ 点击联系人输入框成功
+2026-04-08 15:58:34,471 - web_auto_test - INFO - 📍 从下拉列表选择联系人：测试221
+2026-04-08 15:58:34,471 - web_auto_test - INFO - 📌 从下拉列表选择联系人：测试221
+2026-04-08 15:58:45,024 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//div[contains(@class, 'ant-select-dropdown')]//div[contains(@class, 'ant-select-item-option')]//div[text()='测试221']")
+2026-04-08 15:58:45,129 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[contains(@class, 'ant-select-dropdown')]//di_20260408_155845.png
+2026-04-08 15:58:55,656 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//div[contains(@class, 'ant-select-dropdown')]//div[contains(@class, 'ant-select-item') and @title='测试221']")
+2026-04-08 15:58:55,742 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[contains(@class, 'ant-select-dropdown')]//di_20260408_155855.png
+2026-04-08 15:59:06,269 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//div[contains(@class, 'ant-select-dropdown')]//div[contains(@class, 'ant-select-item-option-content') and text()='测试221']")
+2026-04-08 15:59:06,366 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[contains(@class, 'ant-select-dropdown')]//di_20260408_155906.png
+2026-04-08 15:59:16,930 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//div[contains(@class, 'rc-virtual-list-holder-inner')]//div[contains(@class, 'ant-select-item-option')]//div[text()='测试221']")
+2026-04-08 15:59:17,011 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//div[contains(@class, 'rc-virtual-list-holder-inn_20260408_155916.png
+2026-04-08 15:59:17,333 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-08 15:59:17,349 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-08 15:59:24,441 - web_auto_test - INFO - ==================================================
+2026-04-08 15:59:24,468 - web_auto_test - INFO - 测试函数结束
+2026-04-08 15:59:24,486 - web_auto_test - INFO - ==================================================

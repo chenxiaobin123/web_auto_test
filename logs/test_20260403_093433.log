@@ -1,0 +1,70 @@
+2026-04-03 09:34:33,715 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 09:34:33,848 - web_auto_test - INFO - ============================================================
+2026-04-03 09:34:33,863 - web_auto_test - INFO - 测试环境：staging
+2026-04-03 09:34:33,864 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-03 09:34:33,867 - web_auto_test - INFO - ============================================================
+2026-04-03 09:34:34,421 - web_auto_test - INFO - ==================================================
+2026-04-03 09:34:34,423 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-03 09:34:34,426 - web_auto_test - INFO - ==================================================
+2026-04-03 09:34:35,234 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-03 09:34:35,234 - web_auto_test - INFO - 无头模式: False
+2026-04-03 09:34:35,236 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-03 09:34:35,237 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-03 09:34:36,880 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 25a888cd24757fd369d7dd84b8833925
+2026-04-03 09:34:36,912 - web_auto_test - INFO - 浏览器已最大化
+2026-04-03 09:34:36,913 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-03 09:34:36,913 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-03 09:34:36,913 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-03 09:34:36,913 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-03 09:34:36,913 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-03 09:34:36,913 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-03 09:34:42,696 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-03 09:34:53,221 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 09:34:53,474 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260403_093453.png
+2026-04-03 09:34:53,547 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-03 09:34:53,562 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-03 09:34:53,570 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-03 09:34:53,671 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-03 09:34:53,671 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-03 09:34:53,676 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-03 09:34:53,748 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-03 09:34:53,748 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-03 09:34:53,749 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-03 09:34:53,766 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-03 09:34:53,774 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-03 09:34:53,821 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-03 09:34:53,882 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-03 09:34:55,883 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-03 09:35:06,458 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-03 09:35:06,462 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 09:35:06,466 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 09:35:06,466 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-03 09:35:07,467 - web_auto_test - INFO - ✅ 登录成功
+2026-04-03 09:35:07,467 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-03 09:35:07,570 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-03 09:35:07,570 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-03 09:35:10,602 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 09:35:10,606 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-03 09:35:10,608 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-03 09:35:10,608 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-03 09:35:12,610 - web_auto_test - INFO - ============================================================
+2026-04-03 09:35:12,611 - web_auto_test - INFO - 开始测试：识别成功（单个主体）验证
+2026-04-03 09:35:12,611 - web_auto_test - INFO - ============================================================
+2026-04-03 09:35:12,612 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-03 09:35:14,440 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-03 09:35:16,942 - web_auto_test - INFO - 点击【AI 快速建档】选项
+2026-04-03 09:35:17,012 - web_auto_test - INFO - ✅ 点击AI快速建档成功
+2026-04-03 09:35:19,032 - web_auto_test - INFO - ✅ 上传文件弹窗显示成功
+2026-04-03 09:35:19,032 - web_auto_test - INFO - 上传测试文件: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_customer.png
+2026-04-03 09:35:19,032 - web_auto_test - INFO - ✅ 测试文件存在
+2026-04-03 09:35:19,039 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-03 09:35:19,056 - web_auto_test - INFO - ✅ 文件已选择：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_customer.png
+2026-04-03 09:35:19,057 - web_auto_test - INFO - 尝试定位开始识别按钮（方法1）：//button[contains(@class, 'ant-btn-primary') and .//span[text()='开始识别并录入']]
+2026-04-03 09:35:34,546 - web_auto_test - WARNING - 定位开始识别按钮失败（方法1）：Message: 未找到开始识别按钮（方法1）
+
+2026-04-03 09:35:34,547 - web_auto_test - INFO - 尝试定位开始识别按钮（方法2）：//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary') and .//span[text()='开始识别并录入']]
+2026-04-03 09:35:43,707 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-03 09:36:04,320 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-03 09:36:05,100 - web_auto_test - INFO - ==================================================
+2026-04-03 09:36:05,100 - web_auto_test - INFO - 测试函数结束
+2026-04-03 09:36:05,100 - web_auto_test - INFO - ==================================================

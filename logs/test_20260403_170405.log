@@ -1,0 +1,136 @@
+2026-04-03 17:04:05,568 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 17:04:05,678 - web_auto_test - INFO - ============================================================
+2026-04-03 17:04:05,678 - web_auto_test - INFO - 测试环境：staging
+2026-04-03 17:04:05,679 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-03 17:04:05,679 - web_auto_test - INFO - ============================================================
+2026-04-03 17:04:05,878 - web_auto_test - INFO - ==================================================
+2026-04-03 17:04:05,882 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-03 17:04:05,883 - web_auto_test - INFO - ==================================================
+2026-04-03 17:04:06,589 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-03 17:04:06,590 - web_auto_test - INFO - 无头模式: False
+2026-04-03 17:04:06,596 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-03 17:04:06,597 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-03 17:04:08,010 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 3f9a4cebee2919d08b63ce9efe6c1c22
+2026-04-03 17:04:08,035 - web_auto_test - INFO - 浏览器已最大化
+2026-04-03 17:04:08,037 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-03 17:04:08,037 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-03 17:04:08,037 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-03 17:04:08,037 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-03 17:04:08,038 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-03 17:04:08,038 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-03 17:04:15,038 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-03 17:04:25,597 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 17:04:25,838 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260403_170425.png
+2026-04-03 17:04:25,905 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-03 17:04:25,916 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-03 17:04:25,924 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-03 17:04:26,018 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-03 17:04:26,019 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-03 17:04:26,023 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-03 17:04:26,087 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-03 17:04:26,088 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-03 17:04:26,088 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-03 17:04:26,104 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-03 17:04:26,110 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-03 17:04:26,150 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-03 17:04:26,209 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-03 17:04:28,210 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-03 17:04:38,748 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-03 17:04:38,753 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 17:04:38,757 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 17:04:38,757 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-03 17:04:39,758 - web_auto_test - INFO - ✅ 登录成功
+2026-04-03 17:04:39,758 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-03 17:04:39,816 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-03 17:04:39,816 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-03 17:04:42,850 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 17:04:42,854 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-03 17:04:42,856 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-03 17:04:42,856 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-03 17:04:44,857 - web_auto_test - INFO - ============================================================
+2026-04-03 17:04:44,857 - web_auto_test - INFO - 开始测试：客户管理 - 创建并删除客户验证
+2026-04-03 17:04:44,858 - web_auto_test - INFO - ============================================================
+2026-04-03 17:04:44,858 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-03 17:04:46,146 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-03 17:04:48,648 - web_auto_test - INFO - 点击【人工建档】选项
+2026-04-03 17:04:48,715 - web_auto_test - INFO - ✅ 点击人工建档成功
+2026-04-03 17:04:50,716 - web_auto_test - INFO - 📌 输入企业全称: 测试企业_1775207090
+2026-04-03 17:04:50,717 - web_auto_test - INFO - 输入企业全称: 测试企业_1775207090
+2026-04-03 17:04:51,308 - web_auto_test - INFO - 实际输入值: 测试企业_1775207090
+2026-04-03 17:04:51,308 - web_auto_test - INFO - 📌 选择企业类型
+2026-04-03 17:04:51,308 - web_auto_test - INFO - 选择企业类型（索引: 0）
+2026-04-03 17:04:51,837 - web_auto_test - INFO - ✅ 找到企业类型选择框
+2026-04-03 17:04:52,896 - web_auto_test - ERROR - ❌ 选择企业类型失败：Message: element click intercepted: Element <div class="ant-select-selector">...</div> is not clickable at point (468, 277). Other element would receive the click: <div role="listbox" id="form_item_szyCustomerSupplier_name_list" class="ant-select-item-empty">...</div>
+  (Session info: chrome=146.0.7680.178)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7aa2e29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff7aa00a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff7a9d6db2d]
+	chromedriver!(No symbol) [0x7ff7a9dcf0e5]
+	chromedriver!(No symbol) [0x7ff7a9dcc7fa]
+	chromedriver!(No symbol) [0x7ff7a9dc9685]
+	chromedriver!(No symbol) [0x7ff7a9dc8537]
+	chromedriver!(No symbol) [0x7ff7a9dbb186]
+	chromedriver!(No symbol) [0x7ff7a9deff8a]
+	chromedriver!(No symbol) [0x7ff7a9dbaa06]
+	chromedriver!(No symbol) [0x7ff7a9e13b9b]
+	chromedriver!(No symbol) [0x7ff7a9db9298]
+	chromedriver!(No symbol) [0x7ff7a9dba183]
+	chromedriver!GetHandleVerifier [0x7ff7aa30de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff7aa308588+313348]
+	chromedriver!GetHandleVerifier [0x7ff7aa329d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff7aa026785+31545]
+	chromedriver!GetHandleVerifier [0x7ff7aa02facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff7aa013634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff7aa0137e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff7a9ff7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\customer_management_page.py", line 741, in select_company_type
+    select_box.click()
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 93, in click
+    self._execute(Command.CLICK_ELEMENT)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 394, in _execute
+    return self._parent.execute(command, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <div class="ant-select-selector">...</div> is not clickable at point (468, 277). Other element would receive the click: <div role="listbox" id="form_item_szyCustomerSupplier_name_list" class="ant-select-item-empty">...</div>
+  (Session info: chrome=146.0.7680.178)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7aa2e29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff7aa00a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff7a9d6db2d]
+	chromedriver!(No symbol) [0x7ff7a9dcf0e5]
+	chromedriver!(No symbol) [0x7ff7a9dcc7fa]
+	chromedriver!(No symbol) [0x7ff7a9dc9685]
+	chromedriver!(No symbol) [0x7ff7a9dc8537]
+	chromedriver!(No symbol) [0x7ff7a9dbb186]
+	chromedriver!(No symbol) [0x7ff7a9deff8a]
+	chromedriver!(No symbol) [0x7ff7a9dbaa06]
+	chromedriver!(No symbol) [0x7ff7a9e13b9b]
+	chromedriver!(No symbol) [0x7ff7a9db9298]
+	chromedriver!(No symbol) [0x7ff7a9dba183]
+	chromedriver!GetHandleVerifier [0x7ff7aa30de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff7aa308588+313348]
+	chromedriver!GetHandleVerifier [0x7ff7aa329d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff7aa026785+31545]
+	chromedriver!GetHandleVerifier [0x7ff7aa02facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff7aa013634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff7aa0137e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff7a9ff7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-03 17:04:53,002 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\select_company_type_failed_20260403_170452.png
+2026-04-03 17:04:53,101 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\customer_create_and_delete_failure_20260403_170453.png
+2026-04-03 17:04:53,101 - web_auto_test - ERROR - ❌ 用例11测试失败：选择企业类型失败
+assert False
+2026-04-03 17:04:53,188 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-03 17:04:55,647 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-03 17:04:56,346 - web_auto_test - INFO - ==================================================
+2026-04-03 17:04:56,347 - web_auto_test - INFO - 测试函数结束
+2026-04-03 17:04:56,347 - web_auto_test - INFO - ==================================================

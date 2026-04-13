@@ -1,0 +1,80 @@
+2026-04-07 17:32:58,100 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 17:32:58,189 - web_auto_test - INFO - ============================================================
+2026-04-07 17:32:58,189 - web_auto_test - INFO - 测试环境：staging
+2026-04-07 17:32:58,189 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-07 17:32:58,189 - web_auto_test - INFO - ============================================================
+2026-04-07 17:32:58,392 - web_auto_test - INFO - ==================================================
+2026-04-07 17:32:58,393 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-07 17:32:58,393 - web_auto_test - INFO - ==================================================
+2026-04-07 17:32:59,109 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-07 17:32:59,109 - web_auto_test - INFO - 无头模式: False
+2026-04-07 17:32:59,112 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-07 17:32:59,112 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-07 17:33:00,542 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 2cd5b7d992d311ae72722d4b73ac5da7
+2026-04-07 17:33:00,570 - web_auto_test - INFO - 浏览器已最大化
+2026-04-07 17:33:00,571 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-07 17:33:00,572 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-07 17:33:00,572 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-07 17:33:00,573 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-07 17:33:00,573 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-07 17:33:06,132 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-07 17:33:16,637 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 17:33:16,884 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260407_173316.png
+2026-04-07 17:33:17,017 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-07 17:33:17,030 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-07 17:33:17,037 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-07 17:33:17,137 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-07 17:33:17,137 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-07 17:33:17,149 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-07 17:33:17,218 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-07 17:33:17,218 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-07 17:33:17,218 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-07 17:33:17,232 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-07 17:33:17,242 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-07 17:33:17,344 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-07 17:33:17,402 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-07 17:33:19,403 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-07 17:33:29,964 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-07 17:33:29,977 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-07 17:33:29,981 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 17:33:29,982 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-07 17:33:30,982 - web_auto_test - INFO - ✅ 登录成功
+2026-04-07 17:33:30,985 - web_auto_test - INFO - 当前页面标题: 金塑E管家 - 工作台
+2026-04-07 17:33:30,988 - web_auto_test - INFO - 当前页面URL: https://erpdm.jinsubao.cn/dashboard
+2026-04-07 17:33:30,989 - web_auto_test - INFO - 🔄 从销售订单入口打开AI智能录单页面...
+2026-04-07 17:33:40,249 - web_auto_test - INFO - 打开后页面标题: 金塑E管家 - AI智能录单
+2026-04-07 17:33:40,251 - web_auto_test - INFO - 打开后页面URL: https://erpdm.jinsubao.cn/ai-order-input
+2026-04-07 17:33:40,251 - web_auto_test - INFO - ============================================================
+2026-04-07 17:33:40,252 - web_auto_test - INFO - 开始测试：AI智能录单 - 下拉列表新增客户成功验证
+2026-04-07 17:33:40,252 - web_auto_test - INFO - ============================================================
+2026-04-07 17:33:40,252 - web_auto_test - INFO - 📌 步骤1：先执行用例13的步骤进入编辑页面
+2026-04-07 17:33:40,252 - web_auto_test - INFO - 🔄 从销售订单入口打开AI智能录单页面...
+2026-04-07 17:33:40,252 - web_auto_test - INFO -    调用open_ai_intelligent_record_page方法...
+2026-04-07 17:33:46,621 - web_auto_test - INFO -    open_ai_intelligent_record_page方法执行完成
+2026-04-07 17:33:46,621 - web_auto_test - INFO -    验证页面是否为AI智能录单页面...
+2026-04-07 17:33:46,628 - web_auto_test - INFO -    页面验证完成
+2026-04-07 17:33:46,630 - web_auto_test - INFO -    最终页面标题: 金塑E管家 - AI智能录单
+2026-04-07 17:33:46,631 - web_auto_test - INFO -    最终页面URL: https://erpdm.jinsubao.cn/ai-order-input
+2026-04-07 17:34:22,315 - web_auto_test - INFO - ✅ 识别成功提示显示，使用定位器: ('xpath', "//div[contains(@class, 'ant-flex') and contains(@class, 'ant-flex-align-center') and contains(@class, 'ant-flex-justify-space-between')]")
+2026-04-07 17:34:22,528 - web_auto_test - INFO - ✅ 已成功进入编辑页面
+2026-04-07 17:34:22,542 - web_auto_test - INFO - ✅ 找到客户/供应商输入框，使用定位器: ('xpath', "//div[contains(@class, 'ant-select-selector') and .//input[@id='form_item_formData_0_custId']]")
+2026-04-07 17:34:22,916 - web_auto_test - INFO - ✅ 已发送向下箭头键，下拉菜单应已展开
+2026-04-07 17:34:24,436 - web_auto_test - INFO - ✅ 下拉菜单已展开
+2026-04-07 17:34:24,745 - web_auto_test - INFO - ✅ 点击新增按钮成功，使用定位器: ('xpath', "//button[contains(@class, 'ant-btn-link') and .//span[text()='新增']]")
+2026-04-07 17:35:11,313 - web_auto_test - ERROR - ❌ customer_supplier_add_success - 未预期的错误：所有定位器都无法找到选项【贸易】
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_ai_intelligent_add_page.py", line 203, in _execute_with_enhanced_error_handling
+    return test_func()
+           ^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_ai_intelligent_add_page.py", line 2781, in <lambda>
+    前置条件：进入【AI 智能录单 - 编辑】页面
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_ai_intelligent_add_page.py", line 2867, in _test_customer_supplier_add_success
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\ai_intelligent_add_page.py", line 1325, in select_company_type
+    raise Exception(f"所有定位器都无法找到选项【{select_text}】")
+Exception: 所有定位器都无法找到选项【贸易】
+2026-04-07 17:35:11,546 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-07 17:35:16,054 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-07 17:35:16,788 - web_auto_test - INFO - ==================================================
+2026-04-07 17:35:16,788 - web_auto_test - INFO - 测试函数结束
+2026-04-07 17:35:16,788 - web_auto_test - INFO - ==================================================

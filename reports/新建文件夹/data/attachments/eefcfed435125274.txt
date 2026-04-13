@@ -1,0 +1,67 @@
+[32mINFO    [0m web_auto_test:conftest.py:81 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:82 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:83 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:91 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:92 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:142 使用本地驱动路径：drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:156 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:167 chrome浏览器驱动创建成功（原生模式），会话ID: fbde7e2aa84bc7ea17a90b2cbd4a065c
+[32mINFO    [0m web_auto_test:conftest.py:172 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:179 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_department_management.py:240 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:241 开始测试：部门删除验证
+[32mINFO    [0m web_auto_test:test_department_management.py:242 ============================================================
+[32mINFO    [0m web_auto_test:test_department_management.py:247 📌 步骤1：登录系统
+[32mINFO    [0m web_auto_test:test_department_management.py:53 当前登录用户数据：手机号=18016788526，密码=x9245733
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:220 ℹ️  未检测到多企业选择弹窗，跳过企业选择
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:65 ✅ 账号18016788526登录成功，已进入工作台
+[32mINFO    [0m web_auto_test:test_department_management.py:250 📌 步骤2：进入成员与部门模块
+[32mINFO    [0m web_auto_test:department_management_page.py:94 🔍 开始进入成员与部门模块...
+[33mWARNING [0m web_auto_test:base_page.py:105 ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:base_page.py:107 ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+[32mINFO    [0m web_auto_test:department_management_page.py:97 ✅ 已进入成员与部门模块
+[32mINFO    [0m web_auto_test:test_department_management.py:252 ✅ 已进入成员与部门页面
+[32mINFO    [0m web_auto_test:test_department_management.py:254 📌 步骤3：鼠标移入部门【测试部门-编辑后】并点击操作图标
+[32mINFO    [0m web_auto_test:department_management_page.py:221 🔍 鼠标移入部门【测试部门-编辑后】并点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:224    使用具体XPath定位操作图标...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[2]/div/div/div[1]/div[1]/div[1]/ul/li[14]/div/span[4]")
+[32mINFO    [0m web_auto_test:department_management_page.py:227    找到操作图标，class: anticon anticon-more px-1 border rounded   text-[18px] text-[#999] hover:text-[#ff8500] ant-dropdown-trigger
+[32mINFO    [0m web_auto_test:department_management_page.py:232    使用JavaScript点击操作图标...
+[32mINFO    [0m web_auto_test:department_management_page.py:236    操作图标点击完成
+[32mINFO    [0m web_auto_test:test_department_management.py:257 📌 步骤4：点击删除部门选项
+[32mINFO    [0m web_auto_test:department_management_page.py:381 🔍 点击删除部门选项...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//span[contains(@class, 'ant-dropdown-menu-title-content') and contains(., '删除')]")
+[32mINFO    [0m web_auto_test:test_department_management.py:260 📌 步骤5：点击确认删除按钮
+[32mINFO    [0m web_auto_test:department_management_page.py:401 🔍 点击确认删除按钮...
+[32mINFO    [0m web_auto_test:base_page.py:102 ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//span[contains(text(), '确认删除')]]//button[.//span/text()='确 认']")
+[32mINFO    [0m web_auto_test:test_department_management.py:262 ✅ 已执行删除部门操作：测试部门-编辑后
+[32mINFO    [0m web_auto_test:test_department_management.py:264 📌 步骤6：验证部门是否删除成功
+[32mINFO    [0m web_auto_test:department_management_page.py:536 🔍 检查部门【测试部门-编辑后】是否存在...
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-编辑后')]]")
+[32mINFO    [0m web_auto_test:department_management_page.py:539 ✅ 部门【测试部门-编辑后】存在
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\delete_dept_failure_测试部门-编辑后_20260313_110136.png
+[1m[31mERROR   [0m web_auto_test:test_department_management.py:272 ❌ 用例4测试失败（部门：测试部门-编辑后）：部门删除失败，部门仍存在：测试部门-编辑后
+assert not True
+[32mINFO    [0m web_auto_test:conftest.py:222 chrome浏览器驱动已正常关闭（原生模式），会话ID: fbde7e2aa84bc7ea17a90b2cbd4a065c
+[32mINFO    [0m web_auto_test:conftest.py:228 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:229 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:230 ==================================================

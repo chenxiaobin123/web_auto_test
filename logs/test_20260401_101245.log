@@ -1,0 +1,597 @@
+2026-04-01 10:12:45,395 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 10:12:45,430 - web_auto_test - INFO - ============================================================
+2026-04-01 10:12:45,431 - web_auto_test - INFO - 测试环境初始化：production
+2026-04-01 10:12:45,431 - web_auto_test - INFO - 当前使用：正式环境
+2026-04-01 10:12:45,431 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-01 10:12:45,431 - web_auto_test - INFO - ============================================================
+2026-04-01 10:12:45,497 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-04-01 10:12:45,502 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='all', env='production', browser='chrome', headless=False, test_file=None, no_email=False)
+2026-04-01 10:12:45,502 - web_auto_test - INFO - 测试环境: production
+2026-04-01 10:12:45,502 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-01 10:12:45,502 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-01 10:12:45,502 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-01 10:12:45,503 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-01 10:12:45,503 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-01 10:12:45,503 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-01 10:12:45,503 - web_auto_test - INFO - 📢 选择模式: 运行所有测试
+2026-04-01 10:12:45,504 - web_auto_test - INFO - ============================================================
+2026-04-01 10:12:45,504 - web_auto_test - INFO - 🚀 开始执行所有测试
+2026-04-01 10:12:45,504 - web_auto_test - INFO - 测试环境: production, 浏览器: chrome, 无头模式: False
+2026-04-01 10:12:45,504 - web_auto_test - INFO - ============================================================
+2026-04-01 10:12:45,504 - web_auto_test - INFO - 📝 执行命令: pytest C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests --browser=chrome --env=production --alluredir=C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -v -s --tb=short
+2026-04-01 10:12:45,596 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:45,596 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:12:45,596 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:45,596 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:12:45,596 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:12:45,596 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:12:45,597 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:12:46,152 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 10:12:46,274 - web_auto_test - INFO - ============================================================
+2026-04-01 10:12:46,274 - web_auto_test - INFO - 测试环境初始化：production
+2026-04-01 10:12:46,274 - web_auto_test - INFO - 当前使用：正式环境
+2026-04-01 10:12:46,274 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-01 10:12:46,274 - web_auto_test - INFO - ============================================================
+2026-04-01 10:12:46,578 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:46,578 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:12:46,578 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:46,578 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:12:46,578 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:12:46,578 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:12:46,578 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:12:47,967 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 519bec3071095b123ad7dfb72a5ce812
+2026-04-01 10:12:48,006 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 10:12:48,006 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 10:12:48,007 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 10:12:48,007 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-01 10:12:48,007 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 10:12:48,007 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-01 10:12:48,206 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:12:48,218 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:12:48,218 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:48,219 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:12:48,220 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:48,799 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-01 10:12:49,084 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 10:12:49,111 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-01 10:12:49,117 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 10:12:49,176 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-01 10:12:49,176 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-01 10:12:49,178 - web_auto_test - ERROR - ❌ 前置条件失败：Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b01d4322]
+	chromedriver!(No symbol) [0x7ff6b0286e86]
+	chromedriver!(No symbol) [0x7ff6b02a3482]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:12:49,180 - web_auto_test - WARNING - ⚠️ 截图失败
+2026-04-01 10:12:49,180 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-01 10:12:50,657 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:50,657 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:12:50,657 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:50,657 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:12:50,657 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:12:50,658 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:12:50,658 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:12:53,265 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:12:53,270 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:12:53,270 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:53,270 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:12:53,270 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:55,329 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:55,329 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:12:55,329 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:55,330 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:12:55,330 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:12:55,330 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:12:55,331 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:12:57,925 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:12:57,929 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:12:57,929 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:57,929 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:12:57,929 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:59,988 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:59,988 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:12:59,989 - web_auto_test - INFO - ==================================================
+2026-04-01 10:12:59,989 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:12:59,989 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:12:59,990 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:12:59,990 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:13:02,574 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:13:02,576 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:13:02,577 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:02,577 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:13:02,577 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:02,624 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:02,624 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:13:02,624 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:02,624 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:13:02,624 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:13:02,624 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:13:02,625 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:13:05,217 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:13:05,220 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:13:05,220 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:05,220 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:13:05,220 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:07,288 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:07,289 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:13:07,289 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:07,289 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:13:07,290 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:13:07,290 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:13:07,291 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:13:09,897 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:13:09,906 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:13:09,907 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:09,907 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:13:09,907 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:11,968 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:11,968 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 10:13:11,968 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:11,969 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 10:13:11,969 - web_auto_test - INFO - 无头模式: False
+2026-04-01 10:13:11,970 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 10:13:11,970 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 10:13:14,553 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 194, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 46, in __init__
+    super().__init__(
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 71, in __init__
+    super().__init__(command_executor=executor, options=options)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 263, in __init__
+    self.start_session(capabilities)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 366, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "D:\miniconda3\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create temp dir for user data dir; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b023c862]
+	chromedriver!(No symbol) [0x7ff6b02397a1]
+	chromedriver!(No symbol) [0x7ff6b028dc51]
+	chromedriver!(No symbol) [0x7ff6b028d4b6]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-01 10:13:14,555 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-04-01 10:13:14,555 - web_auto_test - INFO - ==================================================
+2026-04-01 10:13:14,556 - web_auto_test - INFO - 测试函数结束
+2026-04-01 10:13:14,556 - web_auto_test - INFO - ==================================================

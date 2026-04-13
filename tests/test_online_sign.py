@@ -70,6 +70,7 @@ SIGN_TEST_DATA = [
 ]
 
 
+@pytest.mark.nondestructive  # 加上这个
 class TestOnlineSign:
     """在线签章模块测试类（含完整场景）"""
     driver: WebDriver

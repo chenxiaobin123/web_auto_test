@@ -1,0 +1,62 @@
+[32mINFO    [0m web_auto_test:conftest.py:82 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:83 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:84 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:92 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:93 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:104 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+[32mINFO    [0m web_auto_test:conftest.py:157 尝试使用本地驱动路径：./drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:201 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:212 chrome浏览器驱动创建成功（原生模式），会话ID: 3ba5df495a58f5d28d0bc7056206eeea
+[32mINFO    [0m web_auto_test:conftest.py:217 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:224 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:102 登录用户：手机号=18016788526
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:107 ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:111 ✅ 切换到密码登录模式
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:205 ✅ 检测到多企业选择弹窗
+[32mINFO    [0m web_auto_test:login_page.py:213 ✅ 已选择第一个企业
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:64 ✅ 登录成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:67 当前页面标题: 金塑E管家 - 工作台
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:68 当前页面URL: https://eom.jinsubao.cn/dashboard
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:71 🔄 从销售订单入口打开AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:76 打开后页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:77 打开后页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:232 ============================================================
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:233 开始测试：销售订单入口新标签页打开验证
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:234 ============================================================
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:239 原始标签页数量: 1
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:128 🔄 从销售订单入口打开AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:131    调用open_ai_intelligent_record_page方法...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:133    open_ai_intelligent_record_page方法执行完成
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:136    验证页面是否为AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:149    页面验证完成
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:156    最终页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:157    最终页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:245 当前页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:246 当前页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:264 新标签页数量: 1
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:268 ⚠️ 未打开新标签页，但页面已正确加载
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:270 ✅ 用例1测试通过
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:182 🧹 执行测试后清理...
+[32mINFO    [0m web_auto_test:conftest.py:267 chrome浏览器驱动已正常关闭（原生模式），会话ID: 3ba5df495a58f5d28d0bc7056206eeea
+[32mINFO    [0m web_auto_test:conftest.py:273 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:274 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:275 ==================================================

@@ -1,0 +1,48 @@
+[32mINFO    [0m web_auto_test:conftest.py:82 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:83 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:84 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:92 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:93 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:104 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+[32mINFO    [0m web_auto_test:conftest.py:157 尝试使用本地驱动路径：./drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:201 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:212 chrome浏览器驱动创建成功（原生模式），会话ID: d191f330a161e3307d5b15a965255b9f
+[32mINFO    [0m web_auto_test:conftest.py:217 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:224 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:102 登录用户：手机号=18016788526
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:107 ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+[31m[1mERROR   [0m web_auto_test:login_page.py:178 切换到密码登录选项卡超时或失败
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\switch_to_password_login_failure_20260331_214934.png
+[33mWARNING [0m web_auto_test:test_ai_intelligent_add_page.py:113 ⚠️ 可能已是密码登录模式，跳过切换
+[31m[1mERROR   [0m web_auto_test:base_page.py:56 ❌ 超时未找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:520 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@placeholder='请输入手机号']_20260331_214945.png
+[31m[1mERROR   [0m web_auto_test:test_ai_intelligent_add_page.py:80 ❌ 前置条件失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:182 🧹 执行测试后清理...
+[32mINFO    [0m web_auto_test:conftest.py:267 chrome浏览器驱动已正常关闭（原生模式），会话ID: d191f330a161e3307d5b15a965255b9f
+[32mINFO    [0m web_auto_test:conftest.py:273 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:274 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:275 ==================================================

@@ -1,0 +1,85 @@
+2026-04-01 17:20:01,214 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 17:20:01,331 - web_auto_test - INFO - ============================================================
+2026-04-01 17:20:01,332 - web_auto_test - INFO - 测试环境初始化：staging
+2026-04-01 17:20:01,332 - web_auto_test - INFO - 当前使用：预发环境
+2026-04-01 17:20:01,332 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-01 17:20:01,332 - web_auto_test - INFO - ============================================================
+2026-04-01 17:20:01,528 - web_auto_test - INFO - ==================================================
+2026-04-01 17:20:01,529 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 17:20:01,529 - web_auto_test - INFO - ==================================================
+2026-04-01 17:20:02,226 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 17:20:02,226 - web_auto_test - INFO - 无头模式: False
+2026-04-01 17:20:02,227 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 17:20:02,229 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 17:20:03,631 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 31b62d74b6e3a1b85ebe8b0da5c89132
+2026-04-01 17:20:03,668 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 17:20:03,670 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 17:20:03,671 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 17:20:03,671 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-01 17:20:03,671 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 17:20:03,671 - web_auto_test - INFO - ============================================================
+2026-04-01 17:20:03,672 - web_auto_test - INFO - 开始测试：成员头像上传验证
+2026-04-01 17:20:03,672 - web_auto_test - INFO - ============================================================
+2026-04-01 17:20:03,672 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-01 17:20:03,672 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-01 17:20:21,252 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 17:20:21,514 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260401_172021.png
+2026-04-01 17:20:21,599 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 17:20:21,618 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 17:20:21,741 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-01 17:20:21,742 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-01 17:20:21,750 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-01 17:20:21,827 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-01 17:20:21,827 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-01 17:20:21,827 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-01 17:20:21,841 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-01 17:20:21,849 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-01 17:20:21,896 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-01 17:20:21,959 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-01 17:20:23,960 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-01 17:20:34,470 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-01 17:20:34,477 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-01 17:20:34,483 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 17:20:34,483 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-01 17:20:34,483 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-01 17:20:35,484 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-01 17:20:35,485 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-01 17:20:36,569 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-01 17:20:36,595 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-01 17:20:38,595 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-01 17:20:38,674 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-01 17:20:39,676 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-01 17:20:39,676 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-01 17:20:39,676 - web_auto_test - INFO - 📌 步骤3：搜索成员【eg修改个人信息2】
+2026-04-01 17:20:39,676 - web_auto_test - INFO - 🔍 搜索成员: eg修改个人信息2
+2026-04-01 17:20:39,684 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入关键字' and @label='姓名']")
+2026-04-01 17:20:40,308 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span/text()='查 询']")
+2026-04-01 17:20:42,309 - web_auto_test - INFO - ✅ 已搜索成员: eg修改个人信息2
+2026-04-01 17:20:42,309 - web_auto_test - INFO - 📌 步骤4：检查成员【eg修改个人信息2】是否存在
+2026-04-01 17:20:42,309 - web_auto_test - INFO - 🔍 检查成员【eg修改个人信息2】是否存在...
+2026-04-01 17:20:42,317 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), 'eg修改个人信息2')]]")
+2026-04-01 17:20:42,317 - web_auto_test - INFO - ✅ 成员【eg修改个人信息2】存在
+2026-04-01 17:20:42,317 - web_auto_test - INFO - 📌 步骤5：点击成员【eg修改个人信息2】的编辑按钮
+2026-04-01 17:20:42,317 - web_auto_test - INFO - 🔍 点击成员编辑按钮...
+2026-04-01 17:20:42,436 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and .//span/text()='编辑']")
+2026-04-01 17:20:44,437 - web_auto_test - INFO - ✅ 已点击成员编辑按钮
+2026-04-01 17:20:44,437 - web_auto_test - INFO - 📌 步骤6：验证编辑弹窗标题
+2026-04-01 17:20:44,437 - web_auto_test - INFO - 🔍 检查编辑成员弹窗标题...
+2026-04-01 17:20:44,446 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[@class='mb-5' and text()='编辑']")
+2026-04-01 17:20:44,446 - web_auto_test - INFO - ✅ 编辑成员弹窗标题正确
+2026-04-01 17:20:44,446 - web_auto_test - INFO - 📌 步骤7：上传头像文件【test_up.png】
+2026-04-01 17:20:44,446 - web_auto_test - INFO - 🔍 上传头像文件: test_up.png
+2026-04-01 17:20:44,452 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-01 17:20:44,478 - web_auto_test - INFO - ✅ 头像上传成功：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_up.png
+2026-04-01 17:20:46,479 - web_auto_test - INFO - 📌 步骤8：检查头像是否上传成功
+2026-04-01 17:20:46,479 - web_auto_test - INFO - 🔍 检查头像是否上传成功...
+2026-04-01 17:20:47,479 - web_auto_test - INFO - ✅ 头像上传成功（等待完成）
+2026-04-01 17:20:47,479 - web_auto_test - INFO - 📌 步骤9：点击确定按钮
+2026-04-01 17:20:47,479 - web_auto_test - INFO - 🔍 点击编辑成员确认按钮...
+2026-04-01 17:20:47,545 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span/text()='确 定']")
+2026-04-01 17:20:49,546 - web_auto_test - INFO - ✅ 已点击编辑成员确认按钮
+2026-04-01 17:20:49,546 - web_auto_test - INFO - ✅ 用例10测试通过，成员头像上传验证成功
+2026-04-01 17:20:51,817 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 31b62d74b6e3a1b85ebe8b0da5c89132
+2026-04-01 17:20:51,817 - web_auto_test - INFO - ==================================================
+2026-04-01 17:20:51,817 - web_auto_test - INFO - 测试函数结束
+2026-04-01 17:20:51,817 - web_auto_test - INFO - ==================================================

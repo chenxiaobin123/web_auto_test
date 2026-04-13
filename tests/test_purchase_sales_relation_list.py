@@ -28,6 +28,7 @@ psr_list_data = test_data.get('purchase_sales_relation_list', {})
 TEST_DATA = psr_list_data.copy()
 
 
+@pytest.mark.nondestructive  # 加上这个
 class TestPurchaseSalesRelationList:
 
 
@@ -818,3 +819,4 @@ class TestPurchaseSalesRelationList:
         assert selected_count > 0, f"未成功选择任何行，按钮文本：{btn_text}"
         
         self.logger.info("✅ 用例9 - 列表 - 批量生成采购（有选中项）数量显示验证通过")
+

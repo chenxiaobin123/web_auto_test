@@ -57,6 +57,7 @@ if not (valid_user and valid_user.get('phone') and valid_user.get('password')):
 
 
 # 定义提货委托书的测试类（所有提货委托书的用例都写在这个类里，方便管理）
+@pytest.mark.nondestructive  # 加上这个
 class TestPickupAuthorization:
     """提货委托书测试类（包含6条核心测试用例）"""
     driver: WebDriver

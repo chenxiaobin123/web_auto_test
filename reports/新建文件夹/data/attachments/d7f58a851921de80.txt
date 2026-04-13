@@ -1,0 +1,74 @@
+[32mINFO    [0m web_auto_test:conftest.py:82 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:83 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:84 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:92 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:93 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:147 尝试使用本地驱动路径：./drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:191 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:202 chrome浏览器驱动创建成功（原生模式），会话ID: c8d3eb458b3b93e854f899ff47162f16
+[32mINFO    [0m web_auto_test:conftest.py:207 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:214 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:102 登录用户：手机号=18016788526
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:107 ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:111 ✅ 切换到密码登录模式
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:205 ✅ 检测到多企业选择弹窗
+[32mINFO    [0m web_auto_test:login_page.py:213 ✅ 已选择第一个企业
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:64 ✅ 登录成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:67 当前页面标题: 金塑E管家 - 工作台
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:68 当前页面URL: https://eom.jinsubao.cn/dashboard
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:71 🔄 从销售订单入口打开AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:76 打开后页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:77 打开后页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2562 ============================================================
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2563 开始测试：编辑页 - 移除记录二次确认弹窗验证
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2564 ============================================================
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2568 1. 打开AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2571 当前页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2572 当前页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2575 2. 输入包含两个订单的信息...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2578 ✅ 输入订单信息成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2582 3. 点击开始识别按钮...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2586 4. 等待识别完成并进入预览页...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2590 ✅ 成功进入预览页
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2593 5. 获取预览页识别的订单总数...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2595 预览页识别到的订单总数: 2
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2603 ✅ 订单数量≥2，符合测试条件
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2606 6. 点击编辑按钮...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2610 7. 等待编辑页面加载...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2614 8. 获取编辑页初始记录数...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2616 编辑页记录数: 2
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2624 ✅ 编辑页面有2条或以上记录，符合预期
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2627 8. 点击第二条记录的移除按钮...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2634 9. 等待移除确认弹窗显示...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2641 10. 点击确认移除按钮...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2648 11. 等待移除操作完成...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2652 12. 验证移除后只剩下一条记录...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2654 移除后记录数: 1
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2658 13. 验证移除后只剩下一条记录...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2661 移除后记录数: 1
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2663 ✅ 移除后只剩下一条记录，符合预期
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:2674 ✅ 用例22测试通过
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:182 🧹 执行测试后清理...
+[32mINFO    [0m web_auto_test:conftest.py:257 chrome浏览器驱动已正常关闭（原生模式），会话ID: c8d3eb458b3b93e854f899ff47162f16
+[32mINFO    [0m web_auto_test:conftest.py:263 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:264 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:265 ==================================================

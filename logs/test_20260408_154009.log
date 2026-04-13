@@ -1,0 +1,12 @@
+2026-04-08 15:40:10,133 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 15:40:10,165 - web_auto_test - INFO - ============================================================
+2026-04-08 15:40:10,165 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 15:40:10,165 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 15:40:10,165 - web_auto_test - INFO - ============================================================
+2026-04-08 15:40:10,232 - web_auto_test - INFO - ==================================================
+2026-04-08 15:40:10,232 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 15:40:10,232 - web_auto_test - INFO - ==================================================
+2026-04-08 15:40:10,981 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 15:40:10,981 - web_auto_test - INFO - 无头模式: False
+2026-04-08 15:40:10,982 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 15:40:10,983 - web_auto_test - INFO - 用selenium原生创建浏览器驱动

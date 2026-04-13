@@ -37,6 +37,7 @@ valid_user = login_data.get('valid_user', {})
 # ==============================
 # 测试类（框架要求：类名必须以Test开头）
 # ==============================
+@pytest.mark.nondestructive  # 加上这个
 class TestGlobalAccess:
     """全局访问模块测试类：包含未登录/已登录/登录后/登出后的访问验证"""
     driver: WebDriver

@@ -1,0 +1,172 @@
+2026-04-08 10:52:32,729 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 10:52:32,816 - web_auto_test - INFO - ============================================================
+2026-04-08 10:52:32,816 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 10:52:32,817 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:52:32,817 - web_auto_test - INFO - ============================================================
+2026-04-08 10:52:32,985 - web_auto_test - INFO - ==================================================
+2026-04-08 10:52:32,990 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:52:32,990 - web_auto_test - INFO - ==================================================
+2026-04-08 10:52:33,712 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:52:33,712 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:52:33,713 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:52:33,714 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:52:35,184 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 7e218fcf0fed46087a2a0a5849c4bae5
+2026-04-08 10:52:35,206 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:52:35,207 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:52:35,208 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:52:35,208 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:52:35,208 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:52:35,208 - web_auto_test - INFO - ============================================================
+2026-04-08 10:52:35,208 - web_auto_test - INFO - 开始测试：部门上移/下移验证（部门列表页）
+2026-04-08 10:52:35,208 - web_auto_test - INFO - ============================================================
+2026-04-08 10:52:35,208 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:52:35,208 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:52:55,317 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:52:55,568 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_105255.png
+2026-04-08 10:52:55,644 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:52:55,671 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:52:55,776 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:52:55,776 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:52:55,782 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:52:58,914 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:52:58,914 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:52:58,914 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:52:59,135 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:52:59,149 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:52:59,307 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:52:59,381 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:53:01,383 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:53:12,170 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:53:12,530 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:53:12,637 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:53:12,637 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:53:12,637 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:53:13,639 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:53:13,639 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:53:14,726 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:53:14,744 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:53:16,746 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:53:16,809 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:53:17,810 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:53:17,810 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:53:17,810 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:53:17,811 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:53:17,896 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:53:18,897 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:53:18,897 - web_auto_test - INFO - 📌 步骤4：检查测试部门【测试部门-移动】是否存在
+2026-04-08 10:53:18,897 - web_auto_test - INFO - 🔍 检查部门【测试部门-移动】是否存在...
+2026-04-08 10:53:18,897 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:53:19,042 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-移动')]]")
+2026-04-08 10:53:19,043 - web_auto_test - INFO - ✅ 部门【测试部门-移动】存在（表格结构）
+2026-04-08 10:53:19,043 - web_auto_test - INFO - 📌 步骤5：查找部门【测试部门-移动】并悬浮到更多按钮上
+2026-04-08 10:53:19,043 - web_auto_test - INFO - 🔍 查找部门【测试部门-移动】并悬浮到更多按钮上...
+2026-04-08 10:53:19,043 - web_auto_test - INFO -    在表格中查找包含部门名称的行...
+2026-04-08 10:53:19,175 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-移动')]]")
+2026-04-08 10:53:19,175 - web_auto_test - INFO -    找到包含部门名称【测试部门-移动】的表格行
+2026-04-08 10:53:19,175 - web_auto_test - INFO -    在目标行中查找操作列的ant-dropdown-trigger...
+2026-04-08 10:53:19,349 - web_auto_test - INFO -    鼠标悬浮到更多按钮上...
+2026-04-08 10:53:22,070 - web_auto_test - INFO -    悬浮完成
+2026-04-08 10:53:22,070 - web_auto_test - INFO - 📌 步骤6：先检查是否有上移选项，如果有就先点击上移
+2026-04-08 10:53:22,070 - web_auto_test - INFO -    尝试点击上移选项...
+2026-04-08 10:53:22,071 - web_auto_test - INFO - 🔍 点击上移选项...
+2026-04-08 10:53:22,071 - web_auto_test - INFO -    查找包含'上移'的下拉菜单项...
+2026-04-08 10:53:32,769 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//li[contains(@class, 'ant-dropdown-menu-item') and @data-menu-id='up']")
+2026-04-08 10:53:33,324 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//li[contains(@class, 'ant-dropdown-menu-item') an_20260408_105332.png
+2026-04-08 10:53:33,324 - web_auto_test - ERROR - ❌ 点击上移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:53:33,325 - web_auto_test - WARNING -    点击上移失败（可能部门在第一个位置）：点击上移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:53:33,325 - web_auto_test - INFO - 📌 步骤7：点击下移选项
+2026-04-08 10:53:33,325 - web_auto_test - INFO - 🔍 点击下移选项...
+2026-04-08 10:53:33,325 - web_auto_test - INFO -    查找包含'下移'的下拉菜单项...
+2026-04-08 10:53:43,910 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//li[contains(@class, 'ant-dropdown-menu-item') and @data-menu-id='down']")
+2026-04-08 10:53:43,973 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//li[contains(@class, 'ant-dropdown-menu-item') an_20260408_105343.png
+2026-04-08 10:53:43,973 - web_auto_test - ERROR - ❌ 点击下移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:53:44,036 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\move_dept_failure_测试部门-移动_20260408_105343.png
+2026-04-08 10:53:44,036 - web_auto_test - ERROR - ❌ 用例15测试失败（部门：测试部门-移动）：点击下移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:53:46,574 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:53:47,277 - web_auto_test - INFO - ==================================================
+2026-04-08 10:53:47,278 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:53:47,278 - web_auto_test - INFO - ==================================================

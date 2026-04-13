@@ -1,0 +1,95 @@
+2026-04-01 17:21:05,131 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 17:21:05,213 - web_auto_test - INFO - ============================================================
+2026-04-01 17:21:05,213 - web_auto_test - INFO - 测试环境初始化：staging
+2026-04-01 17:21:05,213 - web_auto_test - INFO - 当前使用：预发环境
+2026-04-01 17:21:05,214 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-01 17:21:05,214 - web_auto_test - INFO - ============================================================
+2026-04-01 17:21:05,397 - web_auto_test - INFO - ==================================================
+2026-04-01 17:21:05,397 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 17:21:05,397 - web_auto_test - INFO - ==================================================
+2026-04-01 17:21:06,106 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 17:21:06,106 - web_auto_test - INFO - 无头模式: False
+2026-04-01 17:21:06,106 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 17:21:06,106 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 17:21:07,790 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 3ea77941d30dbd97a271d75bf40fff57
+2026-04-01 17:21:07,825 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 17:21:07,829 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 17:21:07,829 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 17:21:07,829 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-01 17:21:07,830 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 17:21:07,830 - web_auto_test - INFO - ============================================================
+2026-04-01 17:21:07,830 - web_auto_test - INFO - 开始测试：生成提货委托书 - 无电子签署授权校验
+2026-04-01 17:21:07,831 - web_auto_test - INFO - ============================================================
+2026-04-01 17:21:07,831 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788533，密码=x9245733
+2026-04-01 17:21:25,486 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 17:21:25,744 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260401_172125.png
+2026-04-01 17:21:25,809 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 17:21:25,828 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 17:21:25,931 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788533
+2026-04-01 17:21:25,931 - web_auto_test - INFO - ✅ 输入手机号: 18016788533
+2026-04-01 17:21:25,939 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-01 17:21:26,007 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-01 17:21:26,007 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-01 17:21:26,007 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-01 17:21:26,018 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-01 17:21:26,024 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-01 17:21:26,067 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-01 17:21:26,127 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-01 17:21:28,128 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-01 17:21:38,641 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-01 17:21:38,646 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-01 17:21:38,650 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 17:21:38,651 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-01 17:21:38,651 - web_auto_test - INFO - ✅ 账号18016788533登录成功，已进入工作台
+2026-04-01 17:21:50,292 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-01 17:21:50,437 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-01 17:21:51,060 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-01 17:21:51,119 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-01 17:21:51,119 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-01 17:21:51,171 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-01 17:21:51,172 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-01 17:21:51,621 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-01 17:21:51,634 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-01 17:21:51,646 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-01 17:21:51,652 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-01 17:21:51,652 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-01 17:21:51,755 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-01 17:21:51,785 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-01 17:21:52,877 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(.//span/text(), '生成提货委托书')]")
+2026-04-01 17:21:52,877 - web_auto_test - INFO - 📌 点击生成提货委托书按钮
+2026-04-01 17:21:52,933 - web_auto_test - INFO - ✅ 提货委托书信息确认弹窗已弹出
+2026-04-01 17:21:52,934 - web_auto_test - INFO - 📋 开始获取提货商品信息
+2026-04-01 17:21:52,945 - web_auto_test - INFO - ✅ 弹窗已确认显示
+2026-04-01 17:21:53,959 - web_auto_test - INFO - ✅ 提货商品标签已找到
+2026-04-01 17:21:53,960 - web_auto_test - INFO - 🔍 尝试定位商品输入框（备选定位器1：直接匹配input）
+2026-04-01 17:22:04,519 - web_auto_test - WARNING - ⚠️  备选定位器1定位失败，尝试备选定位器2
+2026-04-01 17:22:04,520 - web_auto_test - INFO - 🔍 尝试定位商品输入框（备选定位器2：优化后的下拉框容器内input）
+2026-04-01 17:22:04,538 - web_auto_test - INFO - ✅ 通过备选定位器2找到商品输入框
+2026-04-01 17:22:04,557 - web_auto_test - INFO - ✅ 从选中项获取默认商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-01 17:22:04,557 - web_auto_test - INFO - 📌 尝试展开商品下拉框
+2026-04-01 17:22:04,930 - web_auto_test - INFO - 🔍 已点击下拉框容器，开始验证是否展开
+2026-04-01 17:22:05,456 - web_auto_test - INFO - ✅ 下拉框已成功展开（验证可见+有选项）
+2026-04-01 17:22:05,967 - web_auto_test - INFO - ✅ 原始匹配到1个选项节点（未去重）
+2026-04-01 17:22:06,017 - web_auto_test - INFO - ✅ 有效可选商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-01 17:22:06,017 - web_auto_test - INFO - 📊 商品信息获取成功 - 有效商品：1个，置灰商品：0个，默认选中：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-01 17:22:06,017 - web_auto_test - INFO - 🔍 尝试选择商品：【意大利Franplast】SBS | Franprene A FA 2970B（第1次）
+2026-04-01 17:22:06,391 - web_auto_test - INFO - ✅ 已连续点击2次下拉框，强制展开
+2026-04-01 17:22:06,913 - web_auto_test - INFO - ✅ 已锁定body下的下拉框
+2026-04-01 17:22:07,045 - web_auto_test - INFO - ✅ 已通过JS点击商品选项：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-01 17:22:07,060 - web_auto_test - INFO - ✅ 商品选择成功：当前选中「【意大利Franplast】SBS | Franprene A FA 2970B」
+2026-04-01 17:22:07,061 - web_auto_test - INFO - ✅ 已选择商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-01 17:22:07,061 - web_auto_test - INFO - 📌 开始执行地址快速选择操作（选择第一个地址）
+2026-04-01 17:22:07,149 - web_auto_test - INFO - ✅ 已点击「快速选择」按钮
+2026-04-01 17:22:07,673 - web_auto_test - INFO - ✅ 地址选择弹窗已显示
+2026-04-01 17:22:07,735 - web_auto_test - INFO - ✅ 已选择第一个地址
+2026-04-01 17:22:07,824 - web_auto_test - INFO - ✅ 已点击地址弹窗的「确 认」按钮
+2026-04-01 17:22:08,342 - web_auto_test - INFO - ✅ 提货地址已正确显示（非空）：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-01 17:22:08,342 - web_auto_test - INFO - ✅ 已快速选择地址
+2026-04-01 17:22:08,342 - web_auto_test - INFO - 📌 点击生成并预览按钮
+2026-04-01 17:22:08,742 - web_auto_test - INFO - ✅ 已点击生成并预览按钮，等待错误提示出现
+2026-04-01 17:22:12,767 - web_auto_test - INFO - ✅ 捕获到权限错误提示：您暂无【电子签署授权】权限，如有需要，请联系企业管理员进行【电子签署授权】
+2026-04-01 17:22:12,767 - web_auto_test - INFO - ✅ 权限校验通过，显示正确错误提示：您暂无【电子签署授权】权限，如有需要，请联系企业管理员进行【电子签署授权】
+2026-04-01 17:22:15,002 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 3ea77941d30dbd97a271d75bf40fff57
+2026-04-01 17:22:15,002 - web_auto_test - INFO - ==================================================
+2026-04-01 17:22:15,002 - web_auto_test - INFO - 测试函数结束
+2026-04-01 17:22:15,002 - web_auto_test - INFO - ==================================================

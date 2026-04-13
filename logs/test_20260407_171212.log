@@ -1,0 +1,80 @@
+2026-04-07 17:12:12,564 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 17:12:12,659 - web_auto_test - INFO - ============================================================
+2026-04-07 17:12:12,659 - web_auto_test - INFO - 测试环境：staging
+2026-04-07 17:12:12,660 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-07 17:12:12,660 - web_auto_test - INFO - ============================================================
+2026-04-07 17:12:12,831 - web_auto_test - INFO - ==================================================
+2026-04-07 17:12:12,832 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-07 17:12:12,833 - web_auto_test - INFO - ==================================================
+2026-04-07 17:12:13,530 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-07 17:12:13,530 - web_auto_test - INFO - 无头模式: False
+2026-04-07 17:12:13,532 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-07 17:12:13,532 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-07 17:12:15,663 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 5e3da52d8942e7f584ee5bfacd19f4af
+2026-04-07 17:12:15,694 - web_auto_test - INFO - 浏览器已最大化
+2026-04-07 17:12:15,695 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-07 17:12:15,695 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-07 17:12:15,695 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-07 17:12:15,695 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-07 17:12:15,695 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-07 17:12:18,916 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-07 17:12:29,448 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 17:12:29,697 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260407_171229.png
+2026-04-07 17:12:29,767 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-07 17:12:29,783 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-07 17:12:29,789 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-07 17:12:29,916 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-07 17:12:29,916 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-07 17:12:29,921 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-07 17:12:29,991 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-07 17:12:29,992 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-07 17:12:29,992 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-07 17:12:30,004 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-07 17:12:30,012 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-07 17:12:30,054 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-07 17:12:30,113 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-07 17:12:32,114 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-07 17:12:42,659 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-07 17:12:42,686 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-07 17:12:42,693 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 17:12:42,694 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-07 17:12:43,695 - web_auto_test - INFO - ✅ 登录成功
+2026-04-07 17:12:43,697 - web_auto_test - INFO - 当前页面标题: 金塑E管家 - 工作台
+2026-04-07 17:12:43,699 - web_auto_test - INFO - 当前页面URL: https://erpdm.jinsubao.cn/dashboard
+2026-04-07 17:12:43,699 - web_auto_test - INFO - 🔄 从销售订单入口打开AI智能录单页面...
+2026-04-07 17:12:52,955 - web_auto_test - INFO - 打开后页面标题: 金塑E管家 - AI智能录单
+2026-04-07 17:12:52,958 - web_auto_test - INFO - 打开后页面URL: https://erpdm.jinsubao.cn/ai-order-input
+2026-04-07 17:12:52,959 - web_auto_test - INFO - ============================================================
+2026-04-07 17:12:52,959 - web_auto_test - INFO - 开始测试：编辑页 - 移除记录二次确认弹窗验证
+2026-04-07 17:12:52,959 - web_auto_test - INFO - ============================================================
+2026-04-07 17:12:52,959 - web_auto_test - INFO - 1. 打开AI智能录单页面...
+2026-04-07 17:13:04,312 - web_auto_test - INFO - 当前页面标题: 金塑E管家 - AI智能录单
+2026-04-07 17:13:04,313 - web_auto_test - INFO - 当前页面URL: https://erpdm.jinsubao.cn/ai-order-input
+2026-04-07 17:13:04,313 - web_auto_test - INFO - 2. 输入包含两个订单的信息...
+2026-04-07 17:13:04,839 - web_auto_test - INFO - ✅ 输入订单信息成功
+2026-04-07 17:13:06,840 - web_auto_test - INFO - 3. 点击开始识别按钮...
+2026-04-07 17:13:06,891 - web_auto_test - INFO - 4. 等待识别完成并进入预览页...
+2026-04-07 17:13:16,311 - web_auto_test - INFO - ✅ 成功进入预览页
+2026-04-07 17:13:16,311 - web_auto_test - INFO - 5. 获取预览页识别的订单总数...
+2026-04-07 17:13:16,327 - web_auto_test - INFO - 预览页识别到的订单总数: 2
+2026-04-07 17:13:16,327 - web_auto_test - INFO - ✅ 订单数量≥2，符合测试条件
+2026-04-07 17:13:16,328 - web_auto_test - INFO - 6. 点击编辑按钮...
+2026-04-07 17:13:16,669 - web_auto_test - INFO - 7. 等待编辑页面加载...
+2026-04-07 17:13:16,670 - web_auto_test - ERROR - ❌ 测试失败：'AIIntelligentRecordPage' object has no attribute 'wait_for_edit_page_loaded'
+2026-04-07 17:13:16,819 - web_auto_test - ERROR - ❌ edit_remove_confirm_dialog - 未预期的错误：'AIIntelligentRecordPage' object has no attribute 'wait_for_edit_page_loaded'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_ai_intelligent_add_page.py", line 203, in _execute_with_enhanced_error_handling
+    return test_func()
+           ^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_ai_intelligent_add_page.py", line 2557, in <lambda>
+    lambda: self._test_edit_remove_confirm_dialog(),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_ai_intelligent_add_page.py", line 2611, in _test_edit_remove_confirm_dialog
+    self.ai_page.wait_for_edit_page_loaded(timeout=15)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AIIntelligentRecordPage' object has no attribute 'wait_for_edit_page_loaded'. Did you mean: 'wait_for_page_load'?
+2026-04-07 17:13:17,116 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-07 17:13:32,125 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-07 17:13:32,864 - web_auto_test - INFO - ==================================================
+2026-04-07 17:13:32,864 - web_auto_test - INFO - 测试函数结束
+2026-04-07 17:13:32,864 - web_auto_test - INFO - ==================================================

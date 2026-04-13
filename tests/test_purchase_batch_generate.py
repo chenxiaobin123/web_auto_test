@@ -24,6 +24,7 @@ valid_user = login_data.get('valid_user', {})
 purchase_batch_data = test_data.get('purchase_batch_generate', {})
 product_name_for_merge = purchase_batch_data.get('product_name_for_merge')
 
+@pytest.mark.nondestructive  # 加上这个标记，避免测试被跳过
 class TestPurchaseBatchGenerate:
     """批量生成采购页面测试用例"""
     
@@ -945,7 +946,8 @@ class TestPurchaseBatchGenerate:
         assert after_count == merge_before_count, f"取消合并后行数应该恢复到合并前的行数，合并前行数：{merge_before_count}，取消合并后行数：{after_count}"
         
         self.logger.info("✅ 用例14 - 批量生成采购 - 取消合并拆分条数验证通过")
-    
+
+
     def test_batch_generate_submit_order_creation(self):
         """
         用例15 - 批量生成采购 - 提交后采购订单创建及关联验证 (P1)
@@ -1124,3 +1126,35 @@ class TestPurchaseBatchGenerate:
         assert submit_success, "提交失败，既没有页面跳转，也没有成功提示"
         
         self.logger.info("✅ 用例15 - 批量生成采购 - 提交后采购订单创建及关联验证通过")
+
+    def test_supplier_dropdown_add_modal(self):
+        """
+        用例16 批量生成采购 - 下拉列表新增弹窗验证
+        前置条件：进入【采购中心 - 采销关联 - 批量生成采购】页面
+        操作步骤：点击【供应商名称】下拉框，点击底部【新增】按钮
+        预期结果：弹出【新增供应商】弹窗，字段与新增供应商弹窗规则一致
+        """
+        return self._execute_with_enhanced_error_handling(
+            lambda: self._test_supplier_dropdown_add_modal(),
+            "supplier_dropdown_add_modal"
+        )
+
+    def _test_supplier_dropdown_add_modal(self):
+        self.logger.info("============================================================")
+        self.logger.info("📝 开始测试：用例16 - 批量生成采购 - 下拉列表新增弹窗验证")
+        self.logger.info("============================================================")
+        # 1. 确保当前页面是批量生成采购页面
+        assert self.batch_generate_page.is_page_loaded(), "批量生成采购页面加载失败"
+
+        # 点击供应商名称下拉框
+        self.batch_generate_page.click_supplier_name_select()
+        time.sleep(1)
+
+        # 点击新增按钮
+        self.batch_generate_page.click_supplier_add_new_button()
+        time.sleep(1)
+
+        # 验证新增供应商弹窗是否显示
+        assert self.batch_generate_page.is_add_supplier_modal_displayed(), "新增供应商弹窗未显示"
+
+        self.logger.info("✅ 用例16 - 批量生成采购 - 下拉列表新增弹窗验证通过")

@@ -1,0 +1,149 @@
+2026-04-07 11:08:18,517 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 11:08:18,605 - web_auto_test - INFO - ============================================================
+2026-04-07 11:08:18,606 - web_auto_test - INFO - 测试环境：staging
+2026-04-07 11:08:18,606 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-07 11:08:18,606 - web_auto_test - INFO - ============================================================
+2026-04-07 11:08:18,779 - web_auto_test - INFO - ==================================================
+2026-04-07 11:08:18,780 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-07 11:08:18,780 - web_auto_test - INFO - ==================================================
+2026-04-07 11:08:19,500 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-07 11:08:19,500 - web_auto_test - INFO - 无头模式: False
+2026-04-07 11:08:19,501 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-07 11:08:19,501 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-07 11:08:20,966 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: f0341677c6e49cb938896abd557d193b
+2026-04-07 11:08:21,007 - web_auto_test - INFO - 浏览器已最大化
+2026-04-07 11:08:21,008 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-07 11:08:21,008 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-07 11:08:21,008 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-07 11:08:21,008 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-07 11:08:21,009 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-07 11:08:21,009 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-07 11:08:28,228 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-07 11:08:38,790 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 11:08:39,037 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260407_110838.png
+2026-04-07 11:08:39,100 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-07 11:08:39,109 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-07 11:08:39,117 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-07 11:08:39,207 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-07 11:08:39,207 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-07 11:08:39,212 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-07 11:08:39,276 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-07 11:08:39,276 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-07 11:08:39,276 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-07 11:08:39,292 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-07 11:08:39,298 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-07 11:08:39,336 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-07 11:08:39,395 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-07 11:08:41,396 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-07 11:08:51,947 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-07 11:08:51,954 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-07 11:08:51,959 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-07 11:08:51,960 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-07 11:08:52,960 - web_auto_test - INFO - ✅ 登录成功
+2026-04-07 11:08:52,960 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-07 11:08:53,017 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-07 11:08:53,017 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-07 11:08:56,055 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-07 11:08:56,063 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-07 11:08:56,067 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-07 11:08:56,067 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-07 11:08:58,069 - web_auto_test - INFO - ============================================================
+2026-04-07 11:08:58,070 - web_auto_test - INFO - 开始测试：客户管理 - 创建并删除客户验证
+2026-04-07 11:08:58,070 - web_auto_test - INFO - ============================================================
+2026-04-07 11:08:58,070 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-07 11:08:59,353 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-07 11:09:01,855 - web_auto_test - INFO - 点击【人工建档】选项
+2026-04-07 11:09:02,950 - web_auto_test - INFO - ✅ 点击人工建档成功
+2026-04-07 11:09:04,951 - web_auto_test - INFO - 📌 输入企业全称: 测试企业_1775531344
+2026-04-07 11:09:04,951 - web_auto_test - INFO - 输入企业全称: 测试企业_1775531344
+2026-04-07 11:09:05,555 - web_auto_test - INFO - 实际输入值: 测试企业_1775531344
+2026-04-07 11:09:05,556 - web_auto_test - INFO - 📌 选择企业类型
+2026-04-07 11:09:05,556 - web_auto_test - INFO - ==================================================
+2026-04-07 11:09:05,556 - web_auto_test - INFO - 开始：点击企业类型选择框，目标选项：贸易
+2026-04-07 11:09:05,556 - web_auto_test - INFO - ==================================================
+2026-04-07 11:09:05,556 - web_auto_test - INFO - 1. 点击空白处，关闭所有遮挡的下拉框...
+2026-04-07 11:09:06,595 - web_auto_test - INFO - 2. 定位企业类型选择框...
+2026-04-07 11:09:06,610 - web_auto_test - INFO - ✅ 企业类型选择框定位成功
+2026-04-07 11:09:07,119 - web_auto_test - INFO - ✅ 企业类型选择框已点击
+2026-04-07 11:09:08,121 - web_auto_test - INFO - 3. 发送向下箭头键以展开下拉菜单...
+2026-04-07 11:09:08,152 - web_auto_test - INFO - ✅ 已发送向下箭头键
+2026-04-07 11:09:09,153 - web_auto_test - INFO - 4. 等待下拉选项加载...
+2026-04-07 11:09:09,162 - web_auto_test - INFO - ✅ 下拉选项已出现
+2026-04-07 11:09:09,163 - web_auto_test - INFO - 5. 定位并点击选项【贸易】...
+2026-04-07 11:09:09,190 - web_auto_test - INFO - ✅ 选项【贸易】点击成功
+2026-04-07 11:09:10,725 - web_auto_test - INFO - ==================================================
+2026-04-07 11:09:10,725 - web_auto_test - INFO - 🎉 企业类型选择全部完成
+2026-04-07 11:09:10,725 - web_auto_test - INFO - ==================================================
+2026-04-07 11:09:10,725 - web_auto_test - INFO - 📌 点击提交按钮
+2026-04-07 11:09:10,726 - web_auto_test - INFO - 点击提交按钮
+2026-04-07 11:09:21,298 - web_auto_test - INFO - ✅ 已执行提交按钮点击（JS）
+2026-04-07 11:09:21,298 - web_auto_test - INFO - ⏳ 等待页面跳转回客户列表页...
+2026-04-07 11:09:24,824 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-07 11:09:24,824 - web_auto_test - INFO - ✅ 表单提交成功，已跳转回客户管理列表页
+2026-04-07 11:09:25,825 - web_auto_test - INFO - 📌 检查客户是否在列表中
+2026-04-07 11:09:25,825 - web_auto_test - INFO - 检查客户 测试企业_1775531344 是否在列表中
+2026-04-07 11:09:26,038 - web_auto_test - INFO - ✅ 客户 测试企业_1775531344 在列表中
+2026-04-07 11:09:26,038 - web_auto_test - INFO - 📌 删除客户
+2026-04-07 11:09:26,038 - web_auto_test - INFO - 删除客户: 测试企业_1775531344
+2026-04-07 11:09:26,044 - web_auto_test - INFO - ✅ 找到客户所在行
+2026-04-07 11:09:26,052 - web_auto_test - INFO - ✅ 找到更多按钮
+2026-04-07 11:09:27,332 - web_auto_test - INFO - ✅ 悬浮到更多按钮
+2026-04-07 11:09:37,868 - web_auto_test - ERROR - 删除客户失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\customer_management_page.py", line 902, in delete_customer
+    delete_opt = WebDriverWait(self.driver, 10, poll_frequency=0.5).until(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 101, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-07 11:09:47,894 - web_auto_test - INFO - 当前可见菜单项数量: 0
+2026-04-07 11:09:47,966 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\delete_customer_failed_20260407_110947.png
+2026-04-07 11:09:48,033 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\customer_create_and_delete_failure_20260407_110947.png
+2026-04-07 11:09:48,034 - web_auto_test - ERROR - ❌ 用例10测试失败：删除客户失败
+assert False
+2026-04-07 11:09:48,312 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-07 11:10:08,896 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-07 11:10:09,736 - web_auto_test - INFO - ==================================================
+2026-04-07 11:10:09,736 - web_auto_test - INFO - 测试函数结束
+2026-04-07 11:10:09,736 - web_auto_test - INFO - ==================================================

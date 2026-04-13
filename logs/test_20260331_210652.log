@@ -1,0 +1,36 @@
+2026-03-31 21:06:52,619 - web_auto_test - WARNING - ⚠️  本地chrome驱动未找到：../drivers/chromedriver.exe
+2026-03-31 21:06:52,620 - web_auto_test - WARNING - ⚠️  请将chrome驱动放入对应路径，或修改LOCAL_DRIVER_PATH配置
+2026-03-31 21:06:52,955 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-03-31 21:06:52,989 - web_auto_test - INFO - ============================================================
+2026-03-31 21:06:52,989 - web_auto_test - INFO - 测试环境初始化：production
+2026-03-31 21:06:52,989 - web_auto_test - INFO - 当前使用：正式环境
+2026-03-31 21:06:52,989 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-03-31 21:06:52,990 - web_auto_test - INFO - ============================================================
+2026-03-31 21:06:53,191 - web_auto_test - INFO - ==================================================
+2026-03-31 21:06:53,191 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:06:53,192 - web_auto_test - INFO - ==================================================
+2026-03-31 21:06:53,192 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:06:53,192 - web_auto_test - INFO - 无头模式: True
+2026-03-31 21:06:53,192 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:06:53,192 - web_auto_test - INFO - 已启用Chrome无头模式（后台运行，不显示窗口）
+2026-03-31 21:06:53,193 - web_auto_test - WARNING - 本地驱动不存在或路径错误：../drivers/chromedriver.exe
+2026-03-31 21:06:53,193 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
+2026-03-31 21:12:00,886 - web_auto_test - ERROR - webdriver-manager初始化失败：[Errno 13] Permission denied: 'C:\\Users\\Administrator\\.wdm\\drivers\\chromedriver\\win64\\146.0.7680.165\\chromedriver-win32.zip'
+2026-03-31 21:12:00,888 - web_auto_test - ERROR - 驱动创建失败！未知错误：无法创建驱动：所有尝试都失败
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 197, in driver
+    raise Exception(f"无法创建驱动：所有尝试都失败")
+Exception: 无法创建驱动：所有尝试都失败
+2026-03-31 21:12:00,889 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:12:00,889 - web_auto_test - INFO - ==================================================
+2026-03-31 21:12:00,889 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:12:00,889 - web_auto_test - INFO - ==================================================
+2026-03-31 21:12:03,129 - web_auto_test - INFO - ==================================================
+2026-03-31 21:12:03,129 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:12:03,129 - web_auto_test - INFO - ==================================================
+2026-03-31 21:12:03,129 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:12:03,129 - web_auto_test - INFO - 无头模式: True
+2026-03-31 21:12:03,130 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:12:03,130 - web_auto_test - INFO - 已启用Chrome无头模式（后台运行，不显示窗口）
+2026-03-31 21:12:03,130 - web_auto_test - WARNING - 本地驱动不存在或路径错误：../drivers/chromedriver.exe
+2026-03-31 21:12:03,130 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本

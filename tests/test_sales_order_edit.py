@@ -41,6 +41,7 @@ sales_order_edit_data = sales_order_data.get('edit', {})
 
 # ====================== 测试类定义 ======================
 # 定义编辑订单模块的测试类
+@pytest.mark.nondestructive  # 加上这个
 class TestSalesOrderEdit:
     """编辑订单模块测试类"""
 
@@ -573,4 +574,233 @@ class TestSalesOrderEdit:
             # 截取失败截图
             self.edit_page.take_screenshot("test_4_failure")
             # 抛出异常
+            raise
+
+    @pytest.mark.testcase_5
+    @pytest.mark.p2
+    def test_05_quick_select_hidden_when_product_not_editable(self):
+        """用例5快速选择 - 商品不可编辑时隐藏验证 (P2)"""
+        self.logger.info("=" * 60)
+        self.logger.info("📝 开始测试：用例6 - 快速选择 - 商品不可编辑时隐藏验证")
+        self.logger.info("=" * 60)
+        try:
+            # 1. 获取已提交/不可编辑的销售订单号
+            not_editable_order = sales_order_edit_data.get('not_editable_order_no')
+            assert not_editable_order, "请在TEST_DATA中配置已提交/不可编辑订单号（not_editable_order_no）"
+            
+            # 2. 搜索订单
+            self.edit_page.search_order_by_order_no(not_editable_order)
+            time.sleep(2)
+            
+            # 3. 进入订单详情/编辑页
+            self.edit_page.click_edit_button()
+            time.sleep(3)
+            
+            # 4. 验证快速选择模块不存在
+            self.logger.info("📍 验证快速选择模块是否隐藏")
+            is_quick_select_displayed = self.edit_page.is_quick_select_module_displayed()
+            assert not is_quick_select_displayed, "商品不可编辑时快速选择模块应该隐藏"
+            
+            # 5. 取消编辑
+            self.edit_page.click_cancel_button()
+            time.sleep(2)
+            
+            self.logger.info("✅ 测试用例 用例5 执行成功")
+        except Exception as e:
+            self.logger.error(f"❌ 测试用例 用例5 执行失败：{str(e)}", exc_info=True)
+            self.edit_page.take_screenshot("test_17_failure")
+            raise
+
+    @pytest.mark.testcase_6
+    @pytest.mark.p2
+    def test_6_quick_select_displayed_when_product_editable(self):
+        """用例6 快速选择 - 商品可编辑时显示验证 (P2)"""
+        self.logger.info("=" * 60)
+        self.logger.info("📝 开始测试：用例6 - 快速选择 - 商品可编辑时显示验证")
+        self.logger.info("=" * 60)
+        try:
+            # 1. 获取可编辑的销售订单号
+            editable_order = sales_order_edit_data.get('editable_order_no')
+            assert editable_order, "请在TEST_DATA中配置可编辑订单号（editable_order_no）"
+            
+            # 2. 搜索订单
+            self.edit_page.search_order_by_order_no(editable_order)
+            time.sleep(2)
+            
+            # 3. 进入订单编辑页
+            self.edit_page.click_edit_button()
+            time.sleep(3)
+            
+            # 4. 验证快速选择模块存在
+            self.logger.info("📍 验证快速选择模块是否显示")
+            is_quick_select_displayed = self.edit_page.is_quick_select_module_displayed()
+            assert is_quick_select_displayed, "商品可编辑时快速选择模块应该显示"
+            
+            # 5. 取消编辑
+            self.edit_page.click_cancel_button()
+            time.sleep(2)
+            
+            self.logger.info("✅ 测试用例 用例6 执行成功")
+        except Exception as e:
+            self.logger.error(f"❌ 测试用例 用例6执行失败：{str(e)}", exc_info=True)
+            self.edit_page.take_screenshot("test_18_failure")
+            raise
+
+    @pytest.mark.testcase_19
+    @pytest.mark.p2
+    def test_7_contact_default_fill_after_selecting_customer(self):
+        """用例7 联系人 - 选择客户后默认带入验证（有默认联系人）(P2)"""
+        self.logger.info("=" * 60)
+        self.logger.info("📝 开始测试：用例7 - 联系人 - 选择客户后默认带入验证")
+        self.logger.info("=" * 60)
+        try:
+            # 1. 获取测试数据
+            customer_with_default_contact = sales_order_edit_data.get('customer_with_default_contact')
+            expected_contact_person = sales_order_edit_data.get('expected_contact_person')
+            expected_contact_phone = sales_order_edit_data.get('expected_contact_phone')
+            assert customer_with_default_contact, "（customer_with_default_contact）"
+            assert expected_contact_person, "（expected_contact_person）"
+            assert expected_contact_phone, "（expected_contact_phone）"
+            
+            # 2. 先回到销售订单页面（需要先重置）
+            self.edit_page.click_reset()
+            time.sleep(1)
+            
+            # 3. 进入新建销售订单页（这里需要根据实际页面结构调整）
+            # 这里假设有一个新建订单的按钮，或者直接通过测试数据配置
+            self.logger.info("📌 进入新建销售订单页面")
+            self.edit_page.click_new_order_button()
+            time.sleep(3)
+            
+            # 替代方案：使用可编辑订单测试
+            # editable_order = sales_order_edit_data.get('editable_order_no')
+            # if editable_order:
+                # self.edit_page.search_order_by_order_no(editable_order)
+                # time.sleep(2)
+                # self.edit_page.click_edit_button()
+                # time.sleep(3)
+            
+            # 4. 选择客户
+            self.logger.info(f"📍 选择客户：{customer_with_default_contact}")
+            self.edit_page.select_customer(customer_with_default_contact)
+            time.sleep(2)
+            
+            # 5. 验证联系人字段值
+            self.logger.info("📍 验证联系人字段值")
+            actual_contact_person = self.edit_page.get_contact_person_value()
+            assert actual_contact_person == expected_contact_person, f"联系人不匹配，期望：{expected_contact_person}，实际：{actual_contact_person}"
+            
+            # 6. 验证联系方式字段值
+            self.logger.info("📍 验证联系方式字段值")
+            actual_contact_phone = self.edit_page.get_contact_phone_value()
+            assert actual_contact_phone == expected_contact_phone, f"联系方式不匹配，期望：{expected_contact_phone}，实际：{actual_contact_phone}"
+            
+            self.logger.info("✅ 测试用例 用例7 执行成功")
+        except Exception as e:
+            self.logger.error(f"❌ 测试用例 用例7 执行失败：{str(e)}", exc_info=True)
+            self.edit_page.take_screenshot("test_19_failure")
+            raise
+
+    @pytest.mark.testcase_20
+    @pytest.mark.p2
+    def test_8_contact_quick_fill_from_dropdown(self):
+        """用例8 联系人 - 点击快速回填验证 (P2)"""
+        self.logger.info("=" * 60)
+        self.logger.info("📝 开始测试：用例20 - 联系人 - 点击快速回填验证")
+        self.logger.info("=" * 60)
+        try:
+            # 1. 获取测试数据
+            customer_name = sales_order_edit_data.get('customer_name')
+            contact_name_to_select = sales_order_edit_data.get('contact_name_to_select')
+            expected_contact_phone_after_fill = sales_order_edit_data.get('expected_contact_phone_after_fill')
+            assert customer_name, "（customer_name）"
+            assert contact_name_to_select, "（contact_name_to_select）"
+            assert expected_contact_phone_after_fill, "（expected_contact_phone_after_fill）"
+
+            # 2. 先回到销售订单页面（需要先重置）
+            self.edit_page.click_reset()
+            time.sleep(1)
+
+            # 3. 进入新建销售订单页（这里需要根据实际页面结构调整）
+            # 这里假设有一个新建订单的按钮，或者直接通过测试数据配置
+            self.logger.info("📌 进入新建销售订单页面")
+            self.edit_page.click_new_order_button()
+            time.sleep(3)
+
+
+            # 3. 进入可编辑订单
+            #editable_order = sales_order_edit_data.get('editable_order_no')
+            #if editable_order:
+                #self.edit_page.search_order_by_order_no(editable_order)
+                #time.sleep(2)
+                #self.edit_page.click_edit_button()
+                #time.sleep(3)
+            
+            # 4. 先选择客户
+            self.logger.info(f"📍 选择客户：{customer_name}")
+            self.edit_page.select_customer(customer_name)
+            time.sleep(2)
+            
+            # 5. 点击联系人输入框，展开下拉列表
+            self.logger.info("📍 点击联系人输入框，展开下拉列表")
+            self.edit_page.click_contact_person_input()
+            time.sleep(2)
+            
+            # 6. 从下拉列表选择联系人
+            self.logger.info(f"📍 从下拉列表选择联系人：{contact_name_to_select}")
+            self.edit_page.select_contact_from_dropdown(contact_name_to_select)
+            time.sleep(2)
+            
+            # 7. 验证联系人字段值
+            self.logger.info("📍 验证联系人字段值")
+            actual_contact_person = self.edit_page.get_contact_person_value()
+            assert actual_contact_person == contact_name_to_select, f"联系人不匹配，期望：{contact_name_to_select}，实际：{actual_contact_person}"
+            
+            # 8. 验证联系方式字段值
+            self.logger.info("📍 验证联系方式字段值")
+            actual_contact_phone = self.edit_page.get_contact_phone_value()
+            assert actual_contact_phone == expected_contact_phone_after_fill, f"联系方式不匹配，期望：{expected_contact_phone_after_fill}，实际：{actual_contact_phone}"
+
+            
+            self.logger.info("✅ 测试用例 用例8 执行成功")
+        except Exception as e:
+            self.logger.error(f"❌ 测试用例 用例8 执行失败：{str(e)}", exc_info=True)
+            self.edit_page.take_screenshot("test_20_failure")
+            raise
+
+    @pytest.mark.testcase_9
+    @pytest.mark.p2
+    def test_9_relation_detail_hidden_when_not_related(self):
+        """用例9 订单详情 - 关联状态为未关联时隐藏关联明细入口验证 (P2)"""
+        self.logger.info("=" * 60)
+        self.logger.info("📝 开始测试：用例9 - 订单详情 - 关联状态为未关联时隐藏关联明细入口验证")
+        self.logger.info("=" * 60)
+        try:
+            # 1. 获取未关联的订单号
+            not_related_order = sales_order_edit_data.get('not_related_order_no')
+            assert not_related_order, "请在TEST_DATA中配置未关联订单号（not_related_order_no）"
+            
+            # 2. 搜索订单
+            self.logger.info(f"📍 搜索订单：{not_related_order}")
+            self.edit_page.search_order_by_order_no(not_related_order)
+            time.sleep(2)
+            
+            # 3. 进入订单详情页（通过点击编辑按钮）
+            self.logger.info("📍 进入订单详情页")
+            self.edit_page.click_edit_button()
+            time.sleep(3)
+            
+            # 4. 验证关联明细入口不存在
+            self.logger.info("📍 验证关联明细入口是否隐藏")
+            is_relation_detail_displayed = self.edit_page.is_relation_detail_entry_displayed()
+            assert not is_relation_detail_displayed, "关联状态为未关联时关联明细入口应该隐藏"
+            
+            # 5. 取消编辑
+            self.edit_page.click_cancel_button()
+            time.sleep(2)
+            
+            self.logger.info("✅ 测试用例 用例9 执行成功")
+        except Exception as e:
+            self.logger.error(f"❌ 测试用例 用例9 执行失败：{str(e)}", exc_info=True)
+            self.edit_page.take_screenshot("test_21_failure")
             raise

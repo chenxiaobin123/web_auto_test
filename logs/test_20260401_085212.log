@@ -1,0 +1,60 @@
+2026-04-01 08:52:12,585 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-04-01 08:52:12,593 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='all', env='production', browser='chrome', headless=False, test_file=None, no_email=False)
+2026-04-01 08:52:12,593 - web_auto_test - INFO - 测试环境: production
+2026-04-01 08:52:12,593 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-01 08:52:12,593 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-01 08:52:12,593 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-01 08:52:12,593 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-01 08:52:12,593 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-01 08:52:12,594 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-01 08:52:12,594 - web_auto_test - INFO - 📢 选择模式: 运行所有测试
+2026-04-01 08:52:12,594 - web_auto_test - INFO - ============================================================
+2026-04-01 08:52:12,594 - web_auto_test - INFO - 🚀 开始执行所有测试
+2026-04-01 08:52:12,594 - web_auto_test - INFO - 测试环境: production, 浏览器: chrome, 无头模式: False
+2026-04-01 08:52:12,594 - web_auto_test - INFO - ============================================================
+2026-04-01 08:52:12,594 - web_auto_test - INFO - 📝 执行命令: pytest C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests --browser=chrome --env=production --alluredir=C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -v -s --tb=short
+2026-04-01 08:52:13,251 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 08:52:13,428 - web_auto_test - INFO - ============================================================
+2026-04-01 08:52:13,428 - web_auto_test - INFO - 测试环境初始化：production
+2026-04-01 08:52:13,428 - web_auto_test - INFO - 当前使用：正式环境
+2026-04-01 08:52:13,428 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-01 08:52:13,428 - web_auto_test - INFO - ============================================================
+2026-04-01 08:52:13,707 - web_auto_test - INFO - ==================================================
+2026-04-01 08:52:13,708 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 08:52:13,708 - web_auto_test - INFO - ==================================================
+2026-04-01 08:52:13,708 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 08:52:13,708 - web_auto_test - INFO - 无头模式: False
+2026-04-01 08:52:13,708 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-04-01 08:52:13,708 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 08:52:13,708 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 08:52:15,121 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 480524d9950934a398dc8b514ee7cc52
+2026-04-01 08:52:15,123 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 08:52:15,124 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 08:52:15,124 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 08:52:15,124 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-01 08:52:15,124 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 08:52:15,125 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-01 08:52:15,925 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-01 08:52:17,442 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 08:52:17,460 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-01 08:52:17,466 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 08:52:17,571 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-01 08:52:17,571 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-01 08:52:17,579 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-01 08:52:17,655 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-01 08:52:17,655 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-01 08:52:17,655 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-01 08:52:17,669 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-01 08:52:17,676 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-01 08:52:17,726 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-01 08:52:17,779 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-01 08:52:19,780 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-01 08:52:19,791 - web_auto_test - INFO - ✅ 检测到多企业选择弹窗
+2026-04-01 08:52:19,837 - web_auto_test - INFO - ✅ 已选择第一个企业
+2026-04-01 08:52:21,996 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-01 08:52:22,023 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 08:52:22,024 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-01 08:52:23,025 - web_auto_test - INFO - ✅ 登录成功
+2026-04-01 08:52:23,029 - web_auto_test - INFO - 当前页面标题: 金塑E管家 - 工作台
+2026-04-01 08:52:23,031 - web_auto_test - INFO - 当前页面URL: https://eom.jinsubao.cn/dashboard
+2026-04-01 08:52:23,032 - web_auto_test - INFO - 🔄 从销售订单入口打开AI智能录单页面...

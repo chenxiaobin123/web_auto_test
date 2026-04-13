@@ -39,6 +39,7 @@ RESERVATION_TEST_DATA = reservation_data.get('test_data', [
 
 
 # 定义测试类，所有预约演示的测试用例都放在这个类里
+@pytest.mark.nondestructive  # 加上这个标记，避免测试被跳过
 class TestReservation:
     """预约演示模块的测试类，包含所有预约表单相关的测试用例"""
 

@@ -1,0 +1,25 @@
+2026-04-03 14:27:11,538 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-04-03 14:27:11,540 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='specific', env='production', browser='chrome', headless=False, test_file='tests/test_customer_management.py::TestCustomerManagement::test_contact_person_default_radio_exclusive', no_email=False)
+2026-04-03 14:27:11,540 - web_auto_test - INFO - 测试环境: production
+2026-04-03 14:27:11,540 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-03 14:27:11,541 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-03 14:27:11,541 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-03 14:27:11,541 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-03 14:27:11,542 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-03 14:27:11,543 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-03 14:27:11,543 - web_auto_test - INFO - 📢 选择模式: 运行指定测试
+2026-04-03 14:27:11,543 - web_auto_test - INFO - 🚀 开始执行指定测试: tests/test_customer_management.py::TestCustomerManagement::test_contact_person_default_radio_exclusive
+2026-04-03 14:27:11,543 - web_auto_test - INFO - 测试环境: production
+2026-04-03 14:27:11,923 - web_auto_test - INFO - 🧹 已清理旧的Allure结果文件
+2026-04-03 14:27:13,309 - web_auto_test - INFO - 🏁 指定测试执行完成，失败，退出码: 4
+2026-04-03 14:27:13,309 - web_auto_test - INFO - 📝 准备生成Allure报告，路径: D:\allure\allure-2.33.0\bin\allure.bat
+2026-04-03 14:27:13,309 - web_auto_test - INFO - ✅ Allure可执行文件存在
+2026-04-03 14:27:13,310 - web_auto_test - INFO - 📝 执行命令: D:\allure\allure-2.33.0\bin\allure.bat generate C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -o C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report --clean
+2026-04-03 14:27:16,908 - web_auto_test - INFO - ✅ Allure报告生成成功！
+2026-04-03 14:27:16,908 - web_auto_test - INFO - 📧 开始发送测试报告邮件
+2026-04-03 14:27:16,909 - web_auto_test - INFO - 🚀 启动报告服务器，报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-03 14:27:18,474 - web_auto_test - INFO - ⏹️ 测试执行被用户中断
+2026-04-03 14:27:18,475 - web_auto_test - INFO - 📧 开始发送测试报告邮件
+2026-04-03 14:27:18,475 - web_auto_test - INFO - 🚀 启动报告服务器，报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-03 14:27:20,668 - web_auto_test - INFO - 📤 发送测试报告链接: http://192.168.100.65:8080/index.html
+2026-04-03 14:27:21,541 - web_auto_test - INFO - ✅ 测试报告邮件发送成功！

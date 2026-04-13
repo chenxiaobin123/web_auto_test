@@ -1,0 +1,9 @@
+2026-04-01 09:47:32,407 - web_auto_test - INFO - 测试环境: staging
+2026-04-01 09:47:32,408 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-01 09:47:32,408 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-01 09:47:32,408 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-01 09:47:32,408 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-01 09:47:32,409 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-01 09:47:32,410 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-01 09:47:32,411 - web_auto_test - INFO - 📦 准备打包Allure报告到: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-04-01 09:47:32,977 - web_auto_test - INFO - ✅ Allure报告已打包: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip

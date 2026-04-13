@@ -1,0 +1,143 @@
+2026-04-10 16:58:30,649 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-10 16:58:30,760 - web_auto_test - INFO - ============================================================
+2026-04-10 16:58:30,760 - web_auto_test - INFO - 测试环境：staging
+2026-04-10 16:58:30,760 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-10 16:58:30,760 - web_auto_test - INFO - ============================================================
+2026-04-10 16:58:30,951 - web_auto_test - INFO - ==================================================
+2026-04-10 16:58:30,952 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-10 16:58:30,952 - web_auto_test - INFO - ==================================================
+2026-04-10 16:58:31,657 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-10 16:58:31,657 - web_auto_test - INFO - 无头模式: False
+2026-04-10 16:58:31,658 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-10 16:58:31,658 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-10 16:58:33,116 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 981482957d9d2d1ffb3e246aceea663a
+2026-04-10 16:58:33,152 - web_auto_test - INFO - 浏览器已最大化
+2026-04-10 16:58:33,154 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-10 16:58:33,155 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-10 16:58:33,155 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-10 16:58:33,190 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-10 16:58:33,190 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-10 16:58:33,190 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-10 16:58:33,190 - web_auto_test - INFO - 📱 开始登录，用户手机号：18016788526
+2026-04-10 16:58:39,982 - web_auto_test - INFO - ✅ 打开登录页面：https://erpdm.jinsubao.cn/user/login
+2026-04-10 16:58:50,515 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-10 16:58:50,766 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260410_165850.png
+2026-04-10 16:58:50,829 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-10 16:58:50,843 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-10 16:58:50,848 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-10 16:58:50,938 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-10 16:58:50,939 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-10 16:58:50,944 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-10 16:58:51,006 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-10 16:58:51,007 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-10 16:58:51,007 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-10 16:58:51,022 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-10 16:58:51,029 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-10 16:58:51,066 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-10 16:58:51,125 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-10 16:58:53,126 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-10 16:59:03,670 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-10 16:59:03,672 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-10 16:59:03,675 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-10 16:59:03,676 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-10 16:59:04,676 - web_auto_test - INFO - ✅ 登录成功
+2026-04-10 16:59:04,690 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-10 16:59:04,734 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-10 16:59:06,094 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-10 16:59:16,627 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-10 16:59:16,627 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-10 16:59:16,633 - web_auto_test - INFO - ✅ 进入销售计划列表页成功
+2026-04-10 16:59:16,634 - web_auto_test - INFO - ============================================================
+2026-04-10 16:59:16,634 - web_auto_test - INFO - 📝 开始测试：合同 - 上传和删除验证（独立按钮版本）
+2026-04-10 16:59:16,635 - web_auto_test - INFO - ============================================================
+2026-04-10 16:59:16,635 - web_auto_test - INFO - 📋 导航到计划 XJ232604090001 的详情页
+2026-04-10 16:59:16,635 - web_auto_test - INFO - 🔍 开始搜索计划编号：XJ232604090001
+2026-04-10 16:59:16,649 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//input[@placeholder='请输入' and @label='计划编号']")
+2026-04-10 16:59:16,692 - web_auto_test - INFO - 📝 输入计划编号：XJ232604090001
+2026-04-10 16:59:16,707 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[text()='查 询']]")
+2026-04-10 16:59:17,310 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-10 16:59:17,312 - web_auto_test - INFO - 🔍 点击查询按钮
+2026-04-10 16:59:19,312 - web_auto_test - INFO - ✅ 计划编号 XJ232604090001 搜索完成
+2026-04-10 16:59:19,312 - web_auto_test - INFO - 🔍 第 1 次尝试查找计划编号：XJ232604090001
+2026-04-10 16:59:19,344 - web_auto_test - INFO - ✅ 找到计划编号为「XJ232604090001」的计划行
+2026-04-10 16:59:19,344 - web_auto_test - INFO - 🖱️ 点击计划 XJ232604090001 的详情按钮
+2026-04-10 16:59:29,966 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-10 16:59:29,966 - web_auto_test - INFO - 🔹 点击「详情」按钮成功（包含span的按钮）
+2026-04-10 16:59:29,983 - web_auto_test - INFO - ✅ 在销售计划详情页（通过计划编号 XJ232604090001）
+2026-04-10 16:59:29,984 - web_auto_test - INFO - ✅ 成功进入计划 XJ232604090001 的详情页
+2026-04-10 16:59:32,984 - web_auto_test - INFO - ⌛ 等待页面元素完全加载完成
+2026-04-10 16:59:32,984 - web_auto_test - INFO - 📌 点击上传合同及附件按钮
+2026-04-10 16:59:33,092 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='上传合同及附件']]")
+2026-04-10 16:59:35,106 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-title') and text()='上传合同及附件']")
+2026-04-10 16:59:35,107 - web_auto_test - INFO - ✅ 上传合同及附件弹窗显示
+2026-04-10 16:59:35,107 - web_auto_test - INFO - 📂 上传购销合同文件：C:/Users/Administrator/PycharmProjects/PythonProject/web_auto_test/test_files/test_customer2.png
+2026-04-10 16:59:35,113 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[.//label[contains(text(),'上传购销合同')]]//input[@type='file']")
+2026-04-10 16:59:38,142 - web_auto_test - INFO - ✅ 购销合同文件上传成功
+2026-04-10 16:59:38,142 - web_auto_test - INFO - ⏳ 等待识别完成...
+2026-04-10 16:59:41,143 - web_auto_test - ERROR - ❌ 测试 contract_upload_and_delete_v2 执行失败: name 'datetime' is not defined
+2026-04-10 16:59:41,221 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\contract_upload_and_delete_v2_failure_20260410_165941.png
+2026-04-10 16:59:41,223 - web_auto_test - INFO - ℹ️ 只有一个窗口，导航回列表页
+2026-04-10 16:59:41,234 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-10 16:59:42,278 - web_auto_test - WARNING - 导航失败，重试 1/2: Message: element click intercepted: Element <span class="menu-title" title="">...</span> is not clickable at point (169, 285). Other element would receive the click: <div tabindex="-1" class="ant-modal-wrap" role="dialog" aria-labelledby="vcDialogTitle0">...</div>
+  (Session info: chrome=146.0.7680.178)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff64510f0e5]
+	chromedriver!(No symbol) [0x7ff64510c7fa]
+	chromedriver!(No symbol) [0x7ff645109685]
+	chromedriver!(No symbol) [0x7ff645108537]
+	chromedriver!(No symbol) [0x7ff6450fb186]
+	chromedriver!(No symbol) [0x7ff64512ff8a]
+	chromedriver!(No symbol) [0x7ff6450faa06]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-10 16:59:44,301 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-10 16:59:45,325 - web_auto_test - ERROR - ❌ 导航至销售计划列表页失败（已重试最大次数）：Message: element click intercepted: Element <span class="menu-title" title="">...</span> is not clickable at point (169, 285). Other element would receive the click: <div tabindex="-1" class="ant-modal-wrap" role="dialog" aria-labelledby="vcDialogTitle0">...</div>
+  (Session info: chrome=146.0.7680.178)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff64510f0e5]
+	chromedriver!(No symbol) [0x7ff64510c7fa]
+	chromedriver!(No symbol) [0x7ff645109685]
+	chromedriver!(No symbol) [0x7ff645108537]
+	chromedriver!(No symbol) [0x7ff6450fb186]
+	chromedriver!(No symbol) [0x7ff64512ff8a]
+	chromedriver!(No symbol) [0x7ff6450faa06]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-10 16:59:45,392 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\navigate_sales_plan_fail_20260410_165945.png
+2026-04-10 16:59:45,519 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-10 16:59:55,727 - web_auto_test - INFO - ❌ 删除确认弹窗未显示
+2026-04-10 16:59:55,728 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-10 16:59:58,171 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-10 16:59:58,877 - web_auto_test - INFO - ==================================================
+2026-04-10 16:59:58,877 - web_auto_test - INFO - 测试函数结束
+2026-04-10 16:59:58,878 - web_auto_test - INFO - ==================================================

@@ -1,0 +1,113 @@
+2026-04-03 14:30:17,308 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 14:30:17,397 - web_auto_test - INFO - ============================================================
+2026-04-03 14:30:17,398 - web_auto_test - INFO - 测试环境：staging
+2026-04-03 14:30:17,398 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-03 14:30:17,398 - web_auto_test - INFO - ============================================================
+2026-04-03 14:30:17,592 - web_auto_test - INFO - ==================================================
+2026-04-03 14:30:17,593 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-03 14:30:17,593 - web_auto_test - INFO - ==================================================
+2026-04-03 14:30:18,287 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-03 14:30:18,287 - web_auto_test - INFO - 无头模式: False
+2026-04-03 14:30:18,288 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-03 14:30:18,289 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-03 14:30:19,663 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: a90bf485de7811d4942dc5dbf1f95ae8
+2026-04-03 14:30:19,690 - web_auto_test - INFO - 浏览器已最大化
+2026-04-03 14:30:19,691 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-03 14:30:19,691 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-03 14:30:19,691 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-03 14:30:19,691 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-03 14:30:19,691 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-03 14:30:19,691 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-03 14:30:30,901 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-03 14:30:41,417 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 14:30:41,668 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260403_143041.png
+2026-04-03 14:30:41,739 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-03 14:30:41,752 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-03 14:30:41,759 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-03 14:30:41,875 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-03 14:30:41,875 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-03 14:30:41,886 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-03 14:30:41,972 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-03 14:30:41,972 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-03 14:30:41,972 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-03 14:30:41,986 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-03 14:30:41,991 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-03 14:30:42,035 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-03 14:30:42,090 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-03 14:30:44,091 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-03 14:30:54,600 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-03 14:30:54,609 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 14:30:54,621 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 14:30:54,622 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-03 14:30:55,623 - web_auto_test - INFO - ✅ 登录成功
+2026-04-03 14:30:55,623 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-03 14:30:55,681 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-03 14:30:55,682 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-03 14:30:58,711 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 14:30:58,715 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-03 14:30:58,716 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-03 14:30:58,716 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-03 14:31:00,717 - web_auto_test - INFO - ============================================================
+2026-04-03 14:31:00,717 - web_auto_test - INFO - 开始测试：企业联系人 - 是否默认单选互斥验证
+2026-04-03 14:31:00,717 - web_auto_test - INFO - ============================================================
+2026-04-03 14:31:00,717 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-03 14:31:02,017 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-03 14:31:04,519 - web_auto_test - INFO - 点击【人工建档】选项
+2026-04-03 14:31:04,584 - web_auto_test - INFO - ✅ 点击人工建档成功
+2026-04-03 14:31:06,586 - web_auto_test - INFO - 📌 点击第1次新增按钮
+2026-04-03 14:31:06,586 - web_auto_test - INFO - 🔍 点击企业联系人下的新增按钮...
+2026-04-03 14:31:06,622 - web_auto_test - INFO - ✅ 点击企业联系人下的新增按钮成功
+2026-04-03 14:31:07,622 - web_auto_test - INFO - 📌 点击第2次新增按钮
+2026-04-03 14:31:07,622 - web_auto_test - INFO - 🔍 点击企业联系人下的新增按钮...
+2026-04-03 14:31:07,640 - web_auto_test - INFO - ✅ 点击企业联系人下的新增按钮成功
+2026-04-03 14:31:08,641 - web_auto_test - INFO - 📌 点击联系人1的是否默认开关
+2026-04-03 14:31:08,641 - web_auto_test - INFO - 🔍 点击联系人 0 的默认开关...
+2026-04-03 14:31:08,650 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@id, 'contactList_0_defaultFlag')]")
+2026-04-03 14:31:08,650 - web_auto_test - INFO - ✅ 找到联系人 0 的默认开关
+2026-04-03 14:31:09,681 - web_auto_test - INFO - ✅ 点击联系人 0 的默认开关成功
+2026-04-03 14:31:09,685 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@id, 'contactList_0_defaultFlag')]")
+2026-04-03 14:31:09,685 - web_auto_test - INFO - ✅ 找到联系人 0 的默认开关
+2026-04-03 14:31:09,696 - web_auto_test - INFO - 联系人 0 的默认开关状态: True (aria-checked: 1)
+2026-04-03 14:31:09,697 - web_auto_test - INFO - ✅ 联系人1的默认开关已开启
+2026-04-03 14:31:09,697 - web_auto_test - INFO - 📌 点击联系人2的是否默认开关
+2026-04-03 14:31:09,697 - web_auto_test - INFO - 🔍 点击联系人 1 的默认开关...
+2026-04-03 14:31:09,703 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@id, 'contactList_1_defaultFlag')]")
+2026-04-03 14:31:09,703 - web_auto_test - INFO - ✅ 找到联系人 1 的默认开关
+2026-04-03 14:31:10,735 - web_auto_test - WARNING - ⚠️ 点击联系人 1 的默认开关失败: Message: element click intercepted: Element <button data-v-86ea7354="" id="form_item_contactList_1_defaultFlag" type="button" role="switch" aria-checked="0" class="ant-switch css-1s5lla0">...</button> is not clickable at point (1242, 910). Other element would receive the click: <div class="sticky bottom-16px flex justify-end p-[14px_20px] bg-white rounded-10px" style="box-shadow: rgba(0, 0, 0, 0.06) 0px -3px 6px 1px;">...</div>
+  (Session info: chrome=146.0.7680.167)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7aa2e29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff7aa00a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff7a9d6db2d]
+	chromedriver!(No symbol) [0x7ff7a9dcf0e5]
+	chromedriver!(No symbol) [0x7ff7a9dcc7fa]
+	chromedriver!(No symbol) [0x7ff7a9dc9685]
+	chromedriver!(No symbol) [0x7ff7a9dc8537]
+	chromedriver!(No symbol) [0x7ff7a9dbb186]
+	chromedriver!(No symbol) [0x7ff7a9deff8a]
+	chromedriver!(No symbol) [0x7ff7a9dbaa06]
+	chromedriver!(No symbol) [0x7ff7a9e13b9b]
+	chromedriver!(No symbol) [0x7ff7a9db9298]
+	chromedriver!(No symbol) [0x7ff7a9dba183]
+	chromedriver!GetHandleVerifier [0x7ff7aa30de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff7aa308588+313348]
+	chromedriver!GetHandleVerifier [0x7ff7aa329d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff7aa026785+31545]
+	chromedriver!GetHandleVerifier [0x7ff7aa02facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff7aa013634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff7aa0137e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff7a9ff7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-03 14:31:10,742 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@id, 'contactList_1_defaultFlag')]")
+2026-04-03 14:31:10,742 - web_auto_test - INFO - ✅ 找到联系人 1 的默认开关
+2026-04-03 14:31:10,746 - web_auto_test - INFO - 联系人 1 的默认开关状态: False (aria-checked: 0)
+2026-04-03 14:31:10,817 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\contact_person_default_radio_exclusive_failure_20260403_143110.png
+2026-04-03 14:31:10,817 - web_auto_test - ERROR - ❌ 用例9测试失败：联系人2的默认开关应该开启
+assert False
+2026-04-03 14:31:10,893 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-03 14:31:13,282 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-03 14:31:14,051 - web_auto_test - INFO - ==================================================
+2026-04-03 14:31:14,051 - web_auto_test - INFO - 测试函数结束
+2026-04-03 14:31:14,051 - web_auto_test - INFO - ==================================================

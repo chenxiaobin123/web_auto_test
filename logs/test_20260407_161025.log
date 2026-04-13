@@ -1,0 +1,30 @@
+2026-04-07 16:10:25,642 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 16:10:25,721 - web_auto_test - INFO - ============================================================
+2026-04-07 16:10:25,722 - web_auto_test - INFO - 测试环境：staging
+2026-04-07 16:10:25,722 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-07 16:10:25,722 - web_auto_test - INFO - ============================================================
+2026-04-07 16:10:25,923 - web_auto_test - INFO - ==================================================
+2026-04-07 16:10:25,924 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-07 16:10:25,925 - web_auto_test - INFO - ==================================================
+2026-04-07 16:10:26,637 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-07 16:10:26,638 - web_auto_test - INFO - 无头模式: False
+2026-04-07 16:10:26,642 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-07 16:10:26,642 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-07 16:10:29,191 - web_auto_test - ERROR - 驱动创建失败：Message: Service ./drivers/chromedriver.exe unexpectedly exited. Status code was: 1
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 163, in driver
+    driver = webdriver.Chrome(service=service, options=options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 53, in __init__
+    self.service.start()
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\common\service.py", line 102, in start
+    self.assert_process_still_running()
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\common\service.py", line 115, in assert_process_still_running
+    raise WebDriverException(f"Service {self._path} unexpectedly exited. Status code was: {return_code}")
+selenium.common.exceptions.WebDriverException: Message: Service ./drivers/chromedriver.exe unexpectedly exited. Status code was: 1
+
+2026-04-07 16:10:29,918 - web_auto_test - INFO - ==================================================
+2026-04-07 16:10:29,918 - web_auto_test - INFO - 测试函数结束
+2026-04-07 16:10:29,918 - web_auto_test - INFO - ==================================================

@@ -1,0 +1,5 @@
+2026-04-07 18:02:01,021 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-07 18:02:01,135 - web_auto_test - INFO - ============================================================
+2026-04-07 18:02:01,135 - web_auto_test - INFO - 测试环境：staging
+2026-04-07 18:02:01,135 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-07 18:02:01,135 - web_auto_test - INFO - ============================================================

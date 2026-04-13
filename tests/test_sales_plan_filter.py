@@ -49,6 +49,7 @@ sales_plan_filter_data = test_data.get('sales_plan_filter', {})
 # 测试数据从配置文件读取
 
 # ====================== 测试类定义 ======================
+@pytest.mark.nondestructive  # 加上这个
 class TestSalesPlanFilter:
     """销售计划筛选模块测试类（包含8条核心测试用例，已优化修复）"""
 

@@ -1,0 +1,73 @@
+2026-04-08 16:51:45,179 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 16:51:45,270 - web_auto_test - INFO - ============================================================
+2026-04-08 16:51:45,270 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 16:51:45,270 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 16:51:45,270 - web_auto_test - INFO - ============================================================
+2026-04-08 16:51:45,444 - web_auto_test - INFO - ==================================================
+2026-04-08 16:51:45,445 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 16:51:45,445 - web_auto_test - INFO - ==================================================
+2026-04-08 16:51:46,148 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 16:51:46,148 - web_auto_test - INFO - 无头模式: False
+2026-04-08 16:51:46,149 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 16:51:46,150 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 16:51:47,770 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 6e9e02dbb33228ee325ac721f867ebc5
+2026-04-08 16:51:47,797 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 16:51:47,798 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 16:51:47,799 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 16:51:47,799 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 16:51:47,799 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 16:51:47,799 - web_auto_test - INFO - 🔍 验证测试配置...
+2026-04-08 16:51:47,799 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 16:52:00,704 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 16:52:00,943 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_165200.png
+2026-04-08 16:52:01,004 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 16:52:01,022 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 16:52:01,116 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 16:52:01,116 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 16:52:01,122 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 16:52:01,188 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 16:52:01,190 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 16:52:01,190 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 16:52:01,206 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 16:52:01,213 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 16:52:01,250 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 16:52:01,357 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 16:52:03,358 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 16:52:13,919 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 16:52:13,926 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 16:52:13,931 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 16:52:13,931 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 16:52:13,931 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 16:52:14,932 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 16:52:14,932 - web_auto_test - INFO - 📌 导航到销售订单管理页面
+2026-04-08 16:52:14,988 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='SalesOrderTable']")
+2026-04-08 16:52:14,989 - web_auto_test - INFO - ✅ 点击销售订单菜单（定位器：('xpath', "//li[@data-menu-id='SalesOrderTable']")）
+2026-04-08 16:52:18,094 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 16:52:18,094 - web_auto_test - INFO - ✅ 成功进入销售订单管理页面
+2026-04-08 16:52:18,094 - web_auto_test - INFO - ✅ 进入销售订单管理页面成功
+2026-04-08 16:52:18,095 - web_auto_test - INFO - ============================================================
+2026-04-08 16:52:18,095 - web_auto_test - INFO - 📝 开始测试：用例9 - 订单详情 - 关联状态为未关联时隐藏关联明细入口验证
+2026-04-08 16:52:18,095 - web_auto_test - INFO - ============================================================
+2026-04-08 16:52:18,095 - web_auto_test - INFO - 📍 搜索订单：SO232603300001
+2026-04-08 16:52:18,095 - web_auto_test - INFO - 📌 在销售订单页面输入订单号搜索：SO232603300001
+2026-04-08 16:52:18,144 - web_auto_test - INFO - ✅ 输入订单号：SO232603300001
+2026-04-08 16:52:18,233 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 16:52:18,233 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 16:52:20,269 - web_auto_test - INFO - ✅ 搜索成功，找到订单号：SO232603300001
+2026-04-08 16:52:22,270 - web_auto_test - INFO - 📍 进入订单详情页
+2026-04-08 16:52:22,270 - web_auto_test - INFO - 📌 点击编辑按钮
+2026-04-08 16:52:22,327 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and contains(@class, '!text-[#ff8500]') and .//span[text()='编辑']]")
+2026-04-08 16:52:24,342 - web_auto_test - INFO - ✅ 成功进入编辑页面
+2026-04-08 16:52:27,344 - web_auto_test - INFO - 📍 验证关联明细入口是否隐藏
+2026-04-08 16:52:27,344 - web_auto_test - INFO - 📍 检查关联明细入口是否显示
+2026-04-08 16:52:37,401 - web_auto_test - INFO - ❌ 关联明细入口未显示
+2026-04-08 16:52:37,401 - web_auto_test - INFO - 📌 点击取消按钮
+2026-04-08 16:52:37,521 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-space-item')]//button[contains(@class, 'ant-btn-default') and .//span[text()='取消编辑']]")
+2026-04-08 16:52:39,521 - web_auto_test - INFO - ✅ 取消按钮点击成功（使用定位器：('xpath', "//div[contains(@class, 'ant-space-item')]//button[contains(@class, 'ant-btn-default') and .//span[text()='取消编辑']]")
+2026-04-08 16:52:41,523 - web_auto_test - INFO - ✅ 测试用例 用例9 执行成功
+2026-04-08 16:52:41,523 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-08 16:52:41,523 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-08 16:52:43,923 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 16:52:44,615 - web_auto_test - INFO - ==================================================
+2026-04-08 16:52:44,615 - web_auto_test - INFO - 测试函数结束
+2026-04-08 16:52:44,615 - web_auto_test - INFO - ==================================================

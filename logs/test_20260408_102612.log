@@ -1,0 +1,1981 @@
+2026-04-08 10:26:12,397 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 10:26:12,493 - web_auto_test - INFO - ============================================================
+2026-04-08 10:26:12,493 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 10:26:12,493 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:26:12,493 - web_auto_test - INFO - ============================================================
+2026-04-08 10:26:12,704 - web_auto_test - INFO - ==================================================
+2026-04-08 10:26:12,705 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:26:12,705 - web_auto_test - INFO - ==================================================
+2026-04-08 10:26:13,445 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:26:13,446 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:26:13,451 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:26:13,452 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:26:14,969 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: e55ddec95680a909a54a23b33e511b1d
+2026-04-08 10:26:14,990 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:26:14,991 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:26:14,991 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:26:14,991 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:26:14,991 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:26:14,992 - web_auto_test - INFO - ============================================================
+2026-04-08 10:26:14,992 - web_auto_test - INFO - 开始测试：手动添加部门（添加部门按钮）验证
+2026-04-08 10:26:14,992 - web_auto_test - INFO - ============================================================
+2026-04-08 10:26:14,992 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:26:14,992 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:26:33,389 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:26:33,652 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_102633.png
+2026-04-08 10:26:33,743 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:26:33,761 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:26:33,870 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:26:33,870 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:26:33,875 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:26:33,946 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:26:33,946 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:26:33,947 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:26:33,965 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:26:33,971 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:26:34,010 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:26:34,073 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:26:36,074 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:26:46,637 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:26:46,642 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:26:46,647 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:26:46,647 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:26:46,647 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:26:47,648 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:26:47,648 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:26:48,744 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:26:48,765 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:26:50,766 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:26:50,843 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:26:51,844 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:26:51,844 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:26:51,845 - web_auto_test - INFO - 📌 步骤3：点击添加部门按钮
+2026-04-08 10:26:51,845 - web_auto_test - INFO - 🔍 点击添加部门按钮...
+2026-04-08 10:26:51,846 - web_auto_test - INFO -    查找所有包含'添加部门'的按钮...
+2026-04-08 10:26:52,912 - web_auto_test - INFO - ✅ 已点击添加部门按钮
+2026-04-08 10:26:52,912 - web_auto_test - INFO - 📌 步骤4：验证上级部门默认值
+2026-04-08 10:26:52,913 - web_auto_test - INFO - 🔍 检查上级部门默认值是否为【测试部门-自动化】...
+2026-04-08 10:26:52,924 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//span[contains(@class, 'ant-select-selection-item')]")
+2026-04-08 10:26:52,930 - web_auto_test - INFO -    上级部门当前值: 福建金塑宝供应链有限公司
+2026-04-08 10:26:52,931 - web_auto_test - INFO - 📌 步骤5：输入部门名称：测试部门-自动化
+2026-04-08 10:26:52,931 - web_auto_test - INFO - 🔍 输入部门名称: 测试部门-自动化
+2026-04-08 10:26:52,938 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:26:52,953 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:26:53,487 - web_auto_test - INFO - 📌 步骤6：选择部门负责人：修改个人信息2
+2026-04-08 10:26:53,487 - web_auto_test - INFO - 🔍 选择部门负责人: 修改个人信息2
+2026-04-08 10:26:53,487 - web_auto_test - INFO -    找到所有搜索输入框...
+2026-04-08 10:26:53,494 - web_auto_test - INFO - ✅ 成功找到2个元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@type='search' and @class='ant-select-selection-search-input' and @role='combobox']")
+2026-04-08 10:26:53,495 - web_auto_test - INFO -    找到 2 个搜索输入框
+2026-04-08 10:26:53,495 - web_auto_test - INFO -    使用第二个搜索输入框（部门负责人）...
+2026-04-08 10:26:53,495 - web_auto_test - INFO -    点击负责人输入框...
+2026-04-08 10:26:54,055 - web_auto_test - INFO -    输入负责人名称: 修改个人信息2
+2026-04-08 10:26:55,094 - web_auto_test - INFO -    查找负责人选项...
+2026-04-08 10:26:55,107 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select-item') and contains(., '修改个人信息2')]")
+2026-04-08 10:26:55,646 - web_auto_test - INFO - 📌 步骤7：点击确认按钮
+2026-04-08 10:26:55,646 - web_auto_test - INFO - 🔍 点击添加部门确认按钮...
+2026-04-08 10:26:55,699 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]")
+2026-04-08 10:27:00,700 - web_auto_test - INFO - ✅ 已点击添加部门确认按钮
+2026-04-08 10:27:00,700 - web_auto_test - INFO - ✅ 已添加部门：测试部门-自动化，负责人：修改个人信息2
+2026-04-08 10:27:00,700 - web_auto_test - INFO - 📌 步骤8：验证部门是否添加成功
+2026-04-08 10:27:00,700 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:27:00,700 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:27:11,241 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:27:11,321 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_102711.png
+2026-04-08 10:27:11,322 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:27:21,873 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-自动化']")
+2026-04-08 10:27:21,949 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-自动化']_20260408_102721.png
+2026-04-08 10:27:21,957 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']")
+2026-04-08 10:27:21,957 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（文本匹配）
+2026-04-08 10:27:21,957 - web_auto_test - INFO - ✅ 用例1测试通过，部门：测试部门-自动化 已成功添加
+2026-04-08 10:27:24,356 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:27:25,121 - web_auto_test - INFO - ==================================================
+2026-04-08 10:27:25,121 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:27:25,121 - web_auto_test - INFO - ==================================================
+2026-04-08 10:27:25,122 - web_auto_test - INFO - ==================================================
+2026-04-08 10:27:25,122 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:27:25,122 - web_auto_test - INFO - ==================================================
+2026-04-08 10:27:25,826 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:27:25,826 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:27:25,827 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:27:25,827 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:27:27,264 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 32193f5f21bbde55d85175f77e9084e0
+2026-04-08 10:27:27,303 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:27:27,305 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:27:27,305 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:27:27,305 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:27:27,306 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:27:27,307 - web_auto_test - INFO - ============================================================
+2026-04-08 10:27:27,307 - web_auto_test - INFO - 开始测试：手动添加子部门验证
+2026-04-08 10:27:27,307 - web_auto_test - INFO - ============================================================
+2026-04-08 10:27:27,308 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:27:27,308 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:27:47,022 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:27:47,268 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_102747.png
+2026-04-08 10:27:47,340 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:27:47,359 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:27:47,456 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:27:47,456 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:27:47,462 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:27:47,532 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:27:47,532 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:27:47,532 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:27:47,546 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:27:47,553 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:27:47,593 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:27:47,652 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:27:49,653 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:28:00,193 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:28:00,198 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:28:00,201 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:28:00,202 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:28:00,202 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:28:01,202 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:28:01,202 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:28:02,246 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:28:02,290 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:28:04,290 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:28:04,370 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:28:05,371 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:28:05,371 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:28:05,371 - web_auto_test - INFO - 📌 步骤3：鼠标移入部门【测试部门-自动化】并点击+图标
+2026-04-08 10:28:05,371 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-自动化】并点击+图标...
+2026-04-08 10:28:05,371 - web_auto_test - INFO -    通过部门名称查找对应的部门元素...
+2026-04-08 10:28:05,386 - web_auto_test - INFO -    找到部门【测试部门-自动化】的元素
+2026-04-08 10:28:09,710 - web_auto_test - INFO - ✅ 已点击+图标
+2026-04-08 10:28:09,710 - web_auto_test - INFO - 📌 步骤4：验证上级部门默认值为【测试部门-自动化】
+2026-04-08 10:28:09,710 - web_auto_test - INFO - 🔍 检查上级部门默认值是否为【测试部门-自动化】...
+2026-04-08 10:28:09,723 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//span[contains(@class, 'ant-select-selection-item')]")
+2026-04-08 10:28:09,735 - web_auto_test - INFO -    上级部门当前值: 测试部门-自动化
+2026-04-08 10:28:09,735 - web_auto_test - INFO - 📌 步骤5：输入子部门名称：测试子部门-自动化
+2026-04-08 10:28:09,736 - web_auto_test - INFO - 🔍 输入部门名称: 测试子部门-自动化
+2026-04-08 10:28:09,747 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:28:09,762 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:28:10,304 - web_auto_test - INFO - 📌 步骤6：点击确认按钮
+2026-04-08 10:28:10,304 - web_auto_test - INFO - 🔍 点击添加部门确认按钮...
+2026-04-08 10:28:10,370 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]")
+2026-04-08 10:28:15,371 - web_auto_test - INFO - ✅ 已点击添加部门确认按钮
+2026-04-08 10:28:15,371 - web_auto_test - INFO - ✅ 已在部门 测试部门-自动化 下添加子部门：测试子部门-自动化
+2026-04-08 10:28:15,371 - web_auto_test - INFO - 📌 步骤7：切换到部门标签页验证子部门
+2026-04-08 10:28:15,371 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:28:15,466 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:28:16,468 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:28:18,469 - web_auto_test - INFO -    已切换到部门标签页
+2026-04-08 10:28:18,469 - web_auto_test - INFO -    尝试展开父部门...
+2026-04-08 10:28:18,509 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and contains(., '测试部门-自动化')]//span[contains(@class, 'anticon-right')]")
+2026-04-08 10:28:20,525 - web_auto_test - INFO -    已展开父部门
+2026-04-08 10:28:20,525 - web_auto_test - INFO - 📌 步骤8：验证子部门是否添加成功
+2026-04-08 10:28:20,525 - web_auto_test - INFO - 🔍 检查部门【测试子部门-自动化】是否存在...
+2026-04-08 10:28:20,525 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:28:20,534 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试子部门-自动化')]]")
+2026-04-08 10:28:20,534 - web_auto_test - INFO - ✅ 部门【测试子部门-自动化】存在（表格结构）
+2026-04-08 10:28:20,534 - web_auto_test - INFO - ✅ 用例2测试通过，子部门：测试子部门-自动化 已成功添加
+2026-04-08 10:28:22,778 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:28:23,554 - web_auto_test - INFO - ==================================================
+2026-04-08 10:28:23,554 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:28:23,554 - web_auto_test - INFO - ==================================================
+2026-04-08 10:28:23,555 - web_auto_test - INFO - ==================================================
+2026-04-08 10:28:23,555 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:28:23,555 - web_auto_test - INFO - ==================================================
+2026-04-08 10:28:24,307 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:28:24,307 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:28:24,307 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:28:24,308 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:28:25,691 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: ba411bf38dd46ff528efa40828c6ed98
+2026-04-08 10:28:25,723 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:28:25,724 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:28:25,725 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:28:25,725 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:28:25,725 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:28:25,725 - web_auto_test - INFO - ============================================================
+2026-04-08 10:28:25,725 - web_auto_test - INFO - 开始测试：部门编辑验证
+2026-04-08 10:28:25,725 - web_auto_test - INFO - ============================================================
+2026-04-08 10:28:25,725 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:28:25,725 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:28:43,760 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:28:44,025 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_102843.png
+2026-04-08 10:28:44,098 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:28:44,119 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:28:44,234 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:28:44,235 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:28:44,253 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:28:44,336 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:28:44,336 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:28:44,337 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:28:44,355 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:28:44,374 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:28:44,545 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:28:44,658 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:28:46,659 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:28:57,188 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:28:57,191 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:28:57,197 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:28:57,197 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:28:57,198 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:28:58,198 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:28:58,198 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:28:59,253 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:28:59,271 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:29:01,273 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:29:01,342 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:29:02,342 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:29:02,342 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:29:02,342 - web_auto_test - INFO - 📌 步骤3：鼠标移入部门【测试部门-自动化】并点击操作图标
+2026-04-08 10:29:02,342 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-自动化】并点击操作图标...
+2026-04-08 10:29:02,351 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']/ancestor::div[contains(@class, 'flex')]")
+2026-04-08 10:29:02,351 - web_auto_test - INFO -    找到部门【测试部门-自动化】的容器元素
+2026-04-08 10:29:02,358 - web_auto_test - INFO -    找到操作图标
+2026-04-08 10:29:04,633 - web_auto_test - INFO -    鼠标已悬浮到操作图标上
+2026-04-08 10:29:04,633 - web_auto_test - INFO - 📌 步骤4：点击编辑部门选项
+2026-04-08 10:29:04,633 - web_auto_test - INFO - 🔍 点击编辑部门选项...
+2026-04-08 10:29:04,633 - web_auto_test - INFO -    查找包含'编辑部门'的下拉菜单项...
+2026-04-08 10:29:04,647 - web_auto_test - INFO -    使用JavaScript点击编辑部门选项...
+2026-04-08 10:29:06,697 - web_auto_test - INFO - ✅ 已点击编辑部门选项
+2026-04-08 10:29:06,697 - web_auto_test - INFO - 📌 步骤5：修改部门名称为：测试部门-自动化
+2026-04-08 10:29:06,699 - web_auto_test - INFO - 🔍 修改部门名称为: 测试部门-自动化
+2026-04-08 10:29:08,707 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_name' or @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:29:09,261 - web_auto_test - INFO - 📌 步骤6：点击编辑部门确认按钮
+2026-04-08 10:29:09,261 - web_auto_test - INFO - 🔍 点击编辑部门确认按钮...
+2026-04-08 10:29:09,261 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:29:09,450 - web_auto_test - INFO - ✅ 已点击编辑部门确认按钮
+2026-04-08 10:29:11,451 - web_auto_test - INFO - ✅ 已将部门 测试部门-自动化 重命名为：测试部门-自动化
+2026-04-08 10:29:11,451 - web_auto_test - INFO - 📌 步骤7：验证部门是否编辑成功
+2026-04-08 10:29:11,452 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:29:11,452 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:29:21,976 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:29:22,049 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_102921.png
+2026-04-08 10:29:22,049 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:29:32,555 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-自动化']")
+2026-04-08 10:29:32,635 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-自动化']_20260408_102932.png
+2026-04-08 10:29:32,643 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']")
+2026-04-08 10:29:32,643 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（文本匹配）
+2026-04-08 10:29:32,643 - web_auto_test - INFO - ✅ 用例3测试通过，部门已成功重命名为：测试部门-自动化
+2026-04-08 10:29:32,643 - web_auto_test - INFO - 📌 步骤8：恢复部门名称为：测试部门-自动化
+2026-04-08 10:29:32,643 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:29:33,714 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:29:33,718 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:29:35,719 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:29:35,767 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:29:36,768 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:29:38,769 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-自动化】并点击操作图标...
+2026-04-08 10:29:38,777 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']/ancestor::div[contains(@class, 'flex')]")
+2026-04-08 10:29:38,777 - web_auto_test - INFO -    找到部门【测试部门-自动化】的容器元素
+2026-04-08 10:29:38,785 - web_auto_test - INFO -    找到操作图标
+2026-04-08 10:29:41,046 - web_auto_test - INFO -    鼠标已悬浮到操作图标上
+2026-04-08 10:29:41,046 - web_auto_test - INFO - 🔍 点击编辑部门选项...
+2026-04-08 10:29:41,046 - web_auto_test - INFO -    查找包含'编辑部门'的下拉菜单项...
+2026-04-08 10:29:41,060 - web_auto_test - INFO -    使用JavaScript点击编辑部门选项...
+2026-04-08 10:29:43,116 - web_auto_test - INFO - ✅ 已点击编辑部门选项
+2026-04-08 10:29:43,116 - web_auto_test - INFO - 🔍 修改部门名称为: 测试部门-自动化
+2026-04-08 10:29:45,135 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_name' or @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:29:45,689 - web_auto_test - INFO - 🔍 点击编辑部门确认按钮...
+2026-04-08 10:29:45,689 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:29:45,934 - web_auto_test - INFO - ✅ 已点击编辑部门确认按钮
+2026-04-08 10:29:49,936 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:29:49,936 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:30:00,521 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:30:00,678 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_103000.png
+2026-04-08 10:30:00,679 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:30:11,233 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-自动化']")
+2026-04-08 10:30:11,319 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-自动化']_20260408_103011.png
+2026-04-08 10:30:11,325 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']")
+2026-04-08 10:30:11,326 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（文本匹配）
+2026-04-08 10:30:11,326 - web_auto_test - INFO - ✅ 已将部门 测试部门-自动化 恢复为：测试部门-自动化
+2026-04-08 10:30:13,626 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:30:14,360 - web_auto_test - INFO - ==================================================
+2026-04-08 10:30:14,361 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:30:14,361 - web_auto_test - INFO - ==================================================
+2026-04-08 10:30:14,364 - web_auto_test - INFO - ==================================================
+2026-04-08 10:30:14,364 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:30:14,364 - web_auto_test - INFO - ==================================================
+2026-04-08 10:30:15,079 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:30:15,080 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:30:15,081 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:30:15,082 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:30:16,471 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 3c1201ff68ecdbf17adbd5c3402f3a58
+2026-04-08 10:30:16,492 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:30:16,493 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:30:16,493 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:30:16,494 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:30:16,494 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:30:16,494 - web_auto_test - INFO - ============================================================
+2026-04-08 10:30:16,494 - web_auto_test - INFO - 开始测试：部门删除验证
+2026-04-08 10:30:16,494 - web_auto_test - INFO - ============================================================
+2026-04-08 10:30:16,494 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:30:16,494 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:30:31,136 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:30:31,387 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_103031.png
+2026-04-08 10:30:31,454 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:30:31,480 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:30:31,571 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:30:31,572 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:30:31,577 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:30:31,641 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:30:31,642 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:30:31,642 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:30:31,654 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:30:31,658 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:30:31,702 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:30:31,758 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:30:33,759 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:30:44,272 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:30:44,275 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:30:44,281 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:30:44,282 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:30:44,282 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:30:45,283 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:30:45,283 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:30:46,347 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:30:46,370 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:30:48,372 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:30:48,442 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:30:49,443 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:30:49,443 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:30:49,443 - web_auto_test - INFO - 📌 步骤3：执行删除部门流程（先移除成员再删除部门）
+2026-04-08 10:30:49,443 - web_auto_test - INFO - 🔍 开始删除部门【测试部门-自动化】的流程...
+2026-04-08 10:30:49,443 - web_auto_test - INFO - 📌 先检查成员列表是否为空...
+2026-04-08 10:30:49,443 - web_auto_test - INFO - 🔍 点击部门【测试部门-自动化】查看成员...
+2026-04-08 10:30:49,451 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']")
+2026-04-08 10:30:51,464 - web_auto_test - INFO - ✅ 已点击部门【测试部门-自动化】
+2026-04-08 10:30:52,465 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:30:52,476 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:30:52,476 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:30:52,482 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:30:52,483 - web_auto_test - INFO - 📌 成员列表不为空，先移除部门的所有成员...
+2026-04-08 10:30:52,483 - web_auto_test - INFO - 🔄 第 1 次尝试移除部门成员...
+2026-04-08 10:30:52,483 - web_auto_test - INFO - 🔍 点击部门【测试部门-自动化】查看成员...
+2026-04-08 10:30:52,487 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']")
+2026-04-08 10:30:54,491 - web_auto_test - INFO - ✅ 已点击部门【测试部门-自动化】
+2026-04-08 10:30:54,491 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:30:54,498 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:30:54,498 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:30:54,501 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:30:54,501 - web_auto_test - INFO - 🔍 点击变更部门按钮...
+2026-04-08 10:30:54,507 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+2026-04-08 10:30:56,546 - web_auto_test - INFO - ✅ 已点击变更部门按钮
+2026-04-08 10:30:56,546 - web_auto_test - INFO - 🔍 从部门选择中移除【测试部门-自动化】...
+2026-04-08 10:30:56,553 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']//span[contains(@class, 'ant-select-selection-item-remove')]")
+2026-04-08 10:30:57,563 - web_auto_test - INFO - ✅ 已移除部门【测试部门-自动化】
+2026-04-08 10:30:58,564 - web_auto_test - INFO - 🔍 检查数据交接人是否为空...
+2026-04-08 10:30:58,564 - web_auto_test - INFO -    查找数据交接人选择框(id为form_item_dataUserId)...
+2026-04-08 10:30:58,570 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_dataUserId']]")
+2026-04-08 10:30:58,570 - web_auto_test - INFO -    找到数据交接人选择框
+2026-04-08 10:30:58,570 - web_auto_test - INFO -    检查数据交接人是否已选择...
+2026-04-08 10:30:58,582 - web_auto_test - INFO -    数据交接人已存在: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动、测试部门-自动化）
+2026-04-08 10:30:58,583 - web_auto_test - INFO - 🔍 点击确认按钮...
+2026-04-08 10:30:58,589 - web_auto_test - INFO -    找到 13 个按钮
+2026-04-08 10:30:58,597 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:30:58,600 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:30:58,606 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:30:58,610 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:30:58,614 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:30:58,618 - web_auto_test - INFO -    按钮: text='变更负责人'
+2026-04-08 10:30:58,621 - web_auto_test - INFO -    按钮: text='添加成员'
+2026-04-08 10:30:58,625 - web_auto_test - INFO -    按钮: text='邀请新成员'
+2026-04-08 10:30:58,629 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:30:58,634 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:30:58,638 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:30:58,642 - web_auto_test - INFO -    按钮: text='取 消'
+2026-04-08 10:30:58,645 - web_auto_test - INFO -    按钮: text='确 定'
+2026-04-08 10:30:58,666 - web_auto_test - INFO -    已点击确认按钮，等待成员移除完成...
+2026-04-08 10:31:13,667 - web_auto_test - INFO -    检查成员列表是否为空...
+2026-04-08 10:31:13,667 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:31:24,201 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:31:24,259 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\elements_not_found_xpath_//tr[contains(@class, 'ant-table-row') and not(con_20260408_103124.png
+2026-04-08 10:31:24,259 - web_auto_test - INFO -    未找到成员数据行（这是正常的，说明列表为空）
+2026-04-08 10:31:24,259 - web_auto_test - INFO -    成员数据行数: 0, 是否为空: True
+2026-04-08 10:31:24,259 - web_auto_test - INFO - ✅ 成员已全部移除，准备删除部门
+2026-04-08 10:31:24,260 - web_auto_test - INFO - 📌 执行删除部门操作...
+2026-04-08 10:31:24,260 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-自动化】并点击操作图标...
+2026-04-08 10:31:24,267 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']/ancestor::div[contains(@class, 'flex')]")
+2026-04-08 10:31:24,267 - web_auto_test - INFO -    找到部门【测试部门-自动化】的容器元素
+2026-04-08 10:31:24,274 - web_auto_test - INFO -    找到操作图标
+2026-04-08 10:31:26,550 - web_auto_test - INFO -    鼠标已悬浮到操作图标上
+2026-04-08 10:31:26,551 - web_auto_test - INFO - 🔍 点击删除部门选项...
+2026-04-08 10:31:26,551 - web_auto_test - INFO -    查找包含'删除'的下拉菜单项...
+2026-04-08 10:31:26,565 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[contains(@class, 'ant-dropdown-menu-title-content') and contains(., '删除')]")
+2026-04-08 10:31:27,589 - web_auto_test - INFO - ✅ 已点击删除部门选项
+2026-04-08 10:31:27,589 - web_auto_test - INFO - 🔍 点击确认删除按钮...
+2026-04-08 10:31:27,589 - web_auto_test - INFO -    查找所有包含'确 认'的按钮...
+2026-04-08 10:31:27,665 - web_auto_test - INFO - ✅ 已点击确认删除按钮
+2026-04-08 10:31:35,666 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:31:35,667 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:31:46,247 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:31:46,314 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_103146.png
+2026-04-08 10:31:46,314 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:31:56,817 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-自动化']")
+2026-04-08 10:31:56,906 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-自动化']_20260408_103156.png
+2026-04-08 10:32:07,469 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[text()='测试部门-自动化']")
+2026-04-08 10:32:07,577 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[text()='测试部门-自动化']_20260408_103207.png
+2026-04-08 10:32:07,578 - web_auto_test - INFO - ❌ 部门【测试部门-自动化】不存在: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:32:07,578 - web_auto_test - INFO - 📌 步骤4：验证部门是否删除成功
+2026-04-08 10:32:08,579 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:32:08,579 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:32:19,113 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:32:19,200 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_103219.png
+2026-04-08 10:32:19,201 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:32:29,731 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-自动化']")
+2026-04-08 10:32:29,821 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-自动化']_20260408_103229.png
+2026-04-08 10:32:40,351 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[text()='测试部门-自动化']")
+2026-04-08 10:32:40,445 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[text()='测试部门-自动化']_20260408_103240.png
+2026-04-08 10:32:40,445 - web_auto_test - INFO - ❌ 部门【测试部门-自动化】不存在: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:32:40,445 - web_auto_test - INFO - ✅ 用例4测试通过，部门：测试部门-自动化 已成功删除
+2026-04-08 10:32:42,695 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:32:43,410 - web_auto_test - INFO - ==================================================
+2026-04-08 10:32:43,410 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:32:43,410 - web_auto_test - INFO - ==================================================
+2026-04-08 10:32:43,414 - web_auto_test - INFO - ==================================================
+2026-04-08 10:32:43,414 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:32:43,414 - web_auto_test - INFO - ==================================================
+2026-04-08 10:32:44,122 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:32:44,122 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:32:44,123 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:32:44,123 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:32:45,510 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 0c85b79375b1f1aec0803056eef0a57c
+2026-04-08 10:32:45,549 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:32:45,551 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:32:45,552 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:32:45,552 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:32:45,552 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:32:45,552 - web_auto_test - INFO - ============================================================
+2026-04-08 10:32:45,552 - web_auto_test - INFO - 开始测试：部门上移/下移验证
+2026-04-08 10:32:45,552 - web_auto_test - INFO - ============================================================
+2026-04-08 10:32:45,552 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:32:45,553 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:33:04,918 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:33:05,174 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_103304.png
+2026-04-08 10:33:05,308 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:33:05,334 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:33:05,442 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:33:05,442 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:33:05,448 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:33:05,552 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:33:05,552 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:33:05,552 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:33:05,576 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:33:05,587 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:33:05,638 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:33:05,700 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:33:07,702 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:33:18,239 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:33:18,243 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:33:18,250 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:33:18,250 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:33:18,250 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:33:19,251 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:33:19,251 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:33:20,298 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:33:20,319 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:33:22,320 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:33:22,394 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:33:23,394 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:33:23,394 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:33:23,394 - web_auto_test - INFO - 📌 步骤3：检查测试部门【测试部门-移动】是否存在
+2026-04-08 10:33:23,395 - web_auto_test - INFO - 🔍 检查部门【测试部门-移动】是否存在...
+2026-04-08 10:33:23,395 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:33:33,908 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-移动')]]")
+2026-04-08 10:33:33,987 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_103333.png
+2026-04-08 10:33:33,988 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:33:44,533 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-移动']")
+2026-04-08 10:33:44,668 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-移动']_20260408_103344.png
+2026-04-08 10:33:44,675 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-移动']")
+2026-04-08 10:33:44,675 - web_auto_test - INFO - ✅ 部门【测试部门-移动】存在（文本匹配）
+2026-04-08 10:33:44,675 - web_auto_test - INFO - 📌 步骤4：鼠标移入部门【测试部门-移动】并点击操作图标
+2026-04-08 10:33:44,675 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-移动】并点击操作图标...
+2026-04-08 10:33:44,682 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-移动']/ancestor::div[contains(@class, 'flex')]")
+2026-04-08 10:33:44,682 - web_auto_test - INFO -    找到部门【测试部门-移动】的容器元素
+2026-04-08 10:33:44,690 - web_auto_test - INFO -    找到操作图标
+2026-04-08 10:33:46,964 - web_auto_test - INFO -    鼠标已悬浮到操作图标上
+2026-04-08 10:33:46,964 - web_auto_test - INFO - 📌 步骤5：先检查是否有上移选项，如果有就先点击上移
+2026-04-08 10:33:46,964 - web_auto_test - INFO -    尝试点击上移选项...
+2026-04-08 10:33:46,964 - web_auto_test - INFO - 🔍 点击上移选项...
+2026-04-08 10:33:46,964 - web_auto_test - INFO -    查找包含'上移'的下拉菜单项...
+2026-04-08 10:33:46,971 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//li[contains(@class, 'ant-dropdown-menu-item') and @data-menu-id='up']")
+2026-04-08 10:33:47,976 - web_auto_test - INFO - ✅ 已点击上移选项
+2026-04-08 10:33:47,976 - web_auto_test - INFO - ✅ 已执行部门上移操作：测试部门-移动
+2026-04-08 10:33:49,977 - web_auto_test - INFO -    重新鼠标移入部门【测试部门-移动】并点击操作图标
+2026-04-08 10:33:49,977 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-移动】并点击操作图标...
+2026-04-08 10:33:50,003 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-移动']/ancestor::div[contains(@class, 'flex')]")
+2026-04-08 10:33:50,004 - web_auto_test - INFO -    找到部门【测试部门-移动】的容器元素
+2026-04-08 10:33:50,006 - web_auto_test - INFO -    找到操作图标
+2026-04-08 10:33:52,276 - web_auto_test - INFO -    鼠标已悬浮到操作图标上
+2026-04-08 10:33:52,276 - web_auto_test - INFO - 📌 步骤6：点击下移选项
+2026-04-08 10:33:52,276 - web_auto_test - INFO - 🔍 点击下移选项...
+2026-04-08 10:33:52,276 - web_auto_test - INFO -    查找包含'下移'的下拉菜单项...
+2026-04-08 10:33:52,284 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//li[contains(@class, 'ant-dropdown-menu-item') and @data-menu-id='down']")
+2026-04-08 10:33:53,302 - web_auto_test - INFO - ✅ 已点击下移选项
+2026-04-08 10:33:53,303 - web_auto_test - INFO - ✅ 已执行部门下移操作：测试部门-移动
+2026-04-08 10:33:53,303 - web_auto_test - INFO - 📌 步骤7：等待页面更新
+2026-04-08 10:33:55,304 - web_auto_test - INFO - 📌 步骤8：验证部门仍然存在
+2026-04-08 10:33:55,304 - web_auto_test - INFO - 🔍 检查部门【测试部门-移动】是否存在...
+2026-04-08 10:33:55,304 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:34:05,837 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-移动')]]")
+2026-04-08 10:34:05,915 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_103405.png
+2026-04-08 10:34:05,915 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:34:16,434 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-移动']")
+2026-04-08 10:34:16,519 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-移动']_20260408_103416.png
+2026-04-08 10:34:16,523 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-移动']")
+2026-04-08 10:34:16,524 - web_auto_test - INFO - ✅ 部门【测试部门-移动】存在（文本匹配）
+2026-04-08 10:34:16,524 - web_auto_test - INFO - ✅ 用例5测试通过，部门：测试部门-移动 移动操作成功
+2026-04-08 10:34:18,780 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:34:19,479 - web_auto_test - INFO - ==================================================
+2026-04-08 10:34:19,479 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:34:19,480 - web_auto_test - INFO - ==================================================
+2026-04-08 10:34:19,482 - web_auto_test - INFO - ==================================================
+2026-04-08 10:34:19,482 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:34:19,482 - web_auto_test - INFO - ==================================================
+2026-04-08 10:34:20,178 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:34:20,178 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:34:20,179 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:34:20,180 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:34:21,557 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 41dbbc17c0324b5b3025eec3567a5b15
+2026-04-08 10:34:21,592 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:34:21,593 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:34:21,593 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:34:21,593 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:34:21,594 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:34:21,595 - web_auto_test - INFO - ============================================================
+2026-04-08 10:34:21,595 - web_auto_test - INFO - 开始测试：部门负责人设置验证
+2026-04-08 10:34:21,595 - web_auto_test - INFO - ============================================================
+2026-04-08 10:34:21,596 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:34:21,596 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:34:39,487 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:34:39,742 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_103439.png
+2026-04-08 10:34:39,810 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:34:39,830 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:34:39,932 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:34:39,933 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:34:39,942 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:34:40,008 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:34:40,008 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:34:40,008 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:34:40,022 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:34:40,027 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:34:40,071 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:34:40,133 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:34:42,134 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:34:52,658 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:34:52,661 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:34:52,667 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:34:52,667 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:34:52,667 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:34:53,668 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:34:53,668 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:34:54,756 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:34:54,777 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:34:56,777 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:34:56,859 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:34:57,860 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:34:57,861 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:34:57,862 - web_auto_test - INFO - 📌 步骤3：检查测试部门【测试部门-负责人】是否存在
+2026-04-08 10:34:57,863 - web_auto_test - INFO - 🔍 检查部门【测试部门-负责人】是否存在...
+2026-04-08 10:34:57,863 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:35:08,402 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-负责人')]]")
+2026-04-08 10:35:08,494 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_103508.png
+2026-04-08 10:35:08,495 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:35:19,047 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-负责人']")
+2026-04-08 10:35:19,139 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-负责人']_20260408_103519.png
+2026-04-08 10:35:19,146 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-负责人']")
+2026-04-08 10:35:19,146 - web_auto_test - INFO - ✅ 部门【测试部门-负责人】存在（文本匹配）
+2026-04-08 10:35:19,146 - web_auto_test - INFO - 📌 步骤4：点击部门【测试部门-负责人】
+2026-04-08 10:35:19,146 - web_auto_test - INFO - 🔍 点击部门【测试部门-负责人】查看成员...
+2026-04-08 10:35:19,153 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+2026-04-08 10:35:21,165 - web_auto_test - INFO - ✅ 已点击部门【测试部门-负责人】
+2026-04-08 10:35:21,165 - web_auto_test - INFO - 📌 步骤5：点击设置负责人按钮
+2026-04-08 10:35:21,165 - web_auto_test - INFO - 🔍 点击设置负责人按钮...
+2026-04-08 10:35:21,165 - web_auto_test - INFO -    查找包含'设置负责人'或'变更负责人'的按钮...
+2026-04-08 10:35:21,175 - web_auto_test - INFO -    找到 8 个按钮
+2026-04-08 10:35:21,182 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:35:21,188 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:35:21,193 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:35:21,197 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:35:21,201 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:35:21,205 - web_auto_test - INFO -    按钮: text='设置负责人'
+2026-04-08 10:35:21,205 - web_auto_test - INFO -    找到按钮: 设置负责人
+2026-04-08 10:35:24,233 - web_auto_test - INFO - ✅ 已点击设置负责人按钮
+2026-04-08 10:35:24,234 - web_auto_test - INFO - 📌 步骤6：选择负责人：修改个人信息2
+2026-04-08 10:35:24,234 - web_auto_test - INFO - 🔍 选择负责人: 修改个人信息2
+2026-04-08 10:35:24,235 - web_auto_test - INFO -    查找负责人选择框...
+2026-04-08 10:35:24,248 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and (.//div[contains(text(), '设置负责人')] or .//div[contains(text(), '变更负责人')])]//div[contains(@class, 'ant-select-selector')]")
+2026-04-08 10:35:24,249 - web_auto_test - INFO -    点击负责人选择框...
+2026-04-08 10:35:34,287 - web_auto_test - WARNING -    未找到ant-select-selector，尝试直接点击leader_select...
+2026-04-08 10:35:36,291 - web_auto_test - INFO -    查找搜索输入框...
+2026-04-08 10:35:36,312 - web_auto_test - INFO -    在leader_select下找到搜索输入框
+2026-04-08 10:35:36,312 - web_auto_test - INFO -    先点击搜索输入框...
+2026-04-08 10:35:37,320 - web_auto_test - INFO -    输入负责人名称: 修改个人信息2
+2026-04-08 10:35:37,398 - web_auto_test - INFO -    等待下拉选项加载...
+2026-04-08 10:35:40,399 - web_auto_test - INFO -    获取下拉选项中的内容...
+2026-04-08 10:35:40,407 - web_auto_test - INFO -    找到 2 个选项
+2026-04-08 10:35:40,413 - web_auto_test - INFO -    选项[0]: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动）
+2026-04-08 10:35:40,417 - web_auto_test - INFO -    选项[1]: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动）
+2026-04-08 10:35:40,423 - web_auto_test - INFO -    找到负责人选项: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动）
+2026-04-08 10:35:41,441 - web_auto_test - INFO -    已选择负责人: 修改个人信息2
+2026-04-08 10:35:41,441 - web_auto_test - INFO - 📌 步骤7：点击设置负责人确认按钮
+2026-04-08 10:35:41,441 - web_auto_test - INFO - 🔍 点击设置负责人确认按钮...
+2026-04-08 10:35:41,442 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:35:41,518 - web_auto_test - INFO - ✅ 已点击设置负责人确认按钮
+2026-04-08 10:35:43,520 - web_auto_test - INFO - ✅ 已设置部门 测试部门-负责人 的负责人为：修改个人信息2
+2026-04-08 10:35:43,520 - web_auto_test - INFO - 📌 步骤8：验证负责人是否设置成功
+2026-04-08 10:35:43,533 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//td[contains(., '修改个人信息2')]//div[contains(text(), '部门负责人')]")
+2026-04-08 10:35:43,533 - web_auto_test - INFO - ✅ 用例6测试通过，部门 测试部门-负责人 的负责人已设置为：修改个人信息2
+2026-04-08 10:35:45,775 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:35:46,483 - web_auto_test - INFO - ==================================================
+2026-04-08 10:35:46,483 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:35:46,483 - web_auto_test - INFO - ==================================================
+2026-04-08 10:35:46,484 - web_auto_test - INFO - ==================================================
+2026-04-08 10:35:46,484 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:35:46,484 - web_auto_test - INFO - ==================================================
+2026-04-08 10:35:47,188 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:35:47,188 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:35:47,189 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:35:47,189 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:35:48,590 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 86e9ba5b2c31e96c8769b7dcf7ee0e22
+2026-04-08 10:35:48,625 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:35:48,626 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:35:48,626 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:35:48,627 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:35:48,627 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:35:48,627 - web_auto_test - INFO - ============================================================
+2026-04-08 10:35:48,628 - web_auto_test - INFO - 开始测试：部门负责人变更验证
+2026-04-08 10:35:48,628 - web_auto_test - INFO - ============================================================
+2026-04-08 10:35:48,628 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:35:48,629 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:36:06,066 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:36:06,319 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_103606.png
+2026-04-08 10:36:06,386 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:36:06,407 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:36:06,505 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:36:06,505 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:36:06,511 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:36:06,581 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:36:06,581 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:36:06,582 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:36:06,598 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:36:06,604 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:36:06,650 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:36:06,706 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:36:08,707 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:36:19,246 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:36:19,253 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:36:19,256 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:36:19,256 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:36:19,256 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:36:20,258 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:36:20,258 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:36:21,350 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:36:21,374 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:36:23,376 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:36:23,448 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:36:24,450 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:36:24,450 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:36:24,450 - web_auto_test - INFO - 📌 步骤3：点击部门【测试部门-负责人】
+2026-04-08 10:36:24,450 - web_auto_test - INFO - 🔍 点击部门【测试部门-负责人】查看成员...
+2026-04-08 10:36:24,460 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+2026-04-08 10:36:26,476 - web_auto_test - INFO - ✅ 已点击部门【测试部门-负责人】
+2026-04-08 10:36:26,476 - web_auto_test - INFO - 📌 步骤4：点击设置负责人按钮
+2026-04-08 10:36:26,477 - web_auto_test - INFO - 🔍 点击设置负责人按钮...
+2026-04-08 10:36:26,478 - web_auto_test - INFO -    查找包含'设置负责人'或'变更负责人'的按钮...
+2026-04-08 10:36:26,492 - web_auto_test - INFO -    找到 10 个按钮
+2026-04-08 10:36:26,498 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:36:26,503 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:36:26,507 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:36:26,512 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:36:26,516 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:36:26,520 - web_auto_test - INFO -    按钮: text='变更负责人'
+2026-04-08 10:36:26,520 - web_auto_test - INFO -    找到按钮: 变更负责人
+2026-04-08 10:36:29,542 - web_auto_test - INFO - ✅ 已点击变更负责人按钮
+2026-04-08 10:36:29,542 - web_auto_test - INFO - 📌 步骤5：选择新负责人：测试
+2026-04-08 10:36:29,542 - web_auto_test - INFO - 🔍 选择负责人: 测试
+2026-04-08 10:36:29,542 - web_auto_test - INFO -    查找负责人选择框...
+2026-04-08 10:36:29,553 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and (.//div[contains(text(), '设置负责人')] or .//div[contains(text(), '变更负责人')])]//div[contains(@class, 'ant-select-selector')]")
+2026-04-08 10:36:29,554 - web_auto_test - INFO -    点击负责人选择框...
+2026-04-08 10:36:39,612 - web_auto_test - WARNING -    未找到ant-select-selector，尝试直接点击leader_select...
+2026-04-08 10:36:41,618 - web_auto_test - INFO -    查找搜索输入框...
+2026-04-08 10:36:41,634 - web_auto_test - INFO -    在leader_select下找到搜索输入框
+2026-04-08 10:36:41,634 - web_auto_test - INFO -    先点击搜索输入框...
+2026-04-08 10:36:42,636 - web_auto_test - INFO -    输入负责人名称: 测试
+2026-04-08 10:36:42,686 - web_auto_test - INFO -    等待下拉选项加载...
+2026-04-08 10:36:45,687 - web_auto_test - INFO -    获取下拉选项中的内容...
+2026-04-08 10:36:45,696 - web_auto_test - INFO -    找到 4 个选项
+2026-04-08 10:36:45,701 - web_auto_test - INFO -    选项[0]: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:36:45,706 - web_auto_test - INFO -    选项[1]: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:36:45,711 - web_auto_test - INFO -    选项[2]: 测试223（福建金塑宝供应链有限公司、7-7、7-9）
+2026-04-08 10:36:45,716 - web_auto_test - INFO -    选项[3]: 测试223（福建金塑宝供应链有限公司、7-7、7-9）
+2026-04-08 10:36:45,721 - web_auto_test - INFO -    找到负责人选项: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:36:46,739 - web_auto_test - INFO -    已选择负责人: 测试
+2026-04-08 10:36:46,740 - web_auto_test - INFO - 📌 步骤6：点击设置负责人确认按钮
+2026-04-08 10:36:46,740 - web_auto_test - INFO - 🔍 点击设置负责人确认按钮...
+2026-04-08 10:36:46,741 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:36:46,826 - web_auto_test - INFO - ✅ 已点击设置负责人确认按钮
+2026-04-08 10:36:48,827 - web_auto_test - INFO - ✅ 已将部门 测试部门-负责人 的负责人变更为：测试
+2026-04-08 10:36:48,827 - web_auto_test - INFO - 📌 步骤7：验证负责人是否变更成功
+2026-04-08 10:36:48,846 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//td[contains(., '测试')]//div[contains(text(), '部门负责人')]")
+2026-04-08 10:36:48,846 - web_auto_test - INFO - ✅ 用例7测试通过，部门 测试部门-负责人 的负责人已变更为：测试
+2026-04-08 10:36:48,846 - web_auto_test - INFO - 📌 恢复测试环境：移除部门全部成员
+2026-04-08 10:36:48,846 - web_auto_test - INFO - 🔄 第 1 次尝试移除部门成员...
+2026-04-08 10:36:48,846 - web_auto_test - INFO - 🔍 点击部门【测试部门-负责人】查看成员...
+2026-04-08 10:36:48,851 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+2026-04-08 10:36:50,856 - web_auto_test - INFO - ✅ 已点击部门【测试部门-负责人】
+2026-04-08 10:36:50,856 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:36:50,866 - web_auto_test - INFO - ✅ 成功找到2个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:36:50,867 - web_auto_test - INFO -    找到 2 个成员数据行
+2026-04-08 10:36:50,877 - web_auto_test - INFO -    成员数据行数: 2, 是否为空: False
+2026-04-08 10:36:50,878 - web_auto_test - INFO - 🔍 点击变更部门按钮...
+2026-04-08 10:36:50,885 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+2026-04-08 10:36:52,925 - web_auto_test - INFO - ✅ 已点击变更部门按钮
+2026-04-08 10:36:52,925 - web_auto_test - INFO - 🔍 从部门选择中移除【测试部门-负责人】...
+2026-04-08 10:36:52,941 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']//span[contains(@class, 'ant-select-selection-item-remove')]")
+2026-04-08 10:36:53,953 - web_auto_test - INFO - ✅ 已移除部门【测试部门-负责人】
+2026-04-08 10:36:54,954 - web_auto_test - INFO - 🔍 检查数据交接人是否为空...
+2026-04-08 10:36:54,954 - web_auto_test - INFO -    查找数据交接人选择框(id为form_item_dataUserId)...
+2026-04-08 10:36:54,960 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_dataUserId']]")
+2026-04-08 10:36:54,961 - web_auto_test - INFO -    找到数据交接人选择框
+2026-04-08 10:36:54,961 - web_auto_test - INFO -    检查数据交接人是否已选择...
+2026-04-08 10:36:54,971 - web_auto_test - INFO -    数据交接人已存在: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7、测试部门-负责人）
+2026-04-08 10:36:54,972 - web_auto_test - INFO - 🔍 点击确认按钮...
+2026-04-08 10:36:54,975 - web_auto_test - INFO -    找到 15 个按钮
+2026-04-08 10:36:54,979 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:36:54,985 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:36:54,989 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:36:54,993 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:36:54,998 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:36:55,002 - web_auto_test - INFO -    按钮: text='变更负责人'
+2026-04-08 10:36:55,006 - web_auto_test - INFO -    按钮: text='添加成员'
+2026-04-08 10:36:55,009 - web_auto_test - INFO -    按钮: text='邀请新成员'
+2026-04-08 10:36:55,015 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:36:55,019 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:36:55,022 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:36:55,027 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:36:55,032 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:36:55,035 - web_auto_test - INFO -    按钮: text='取 消'
+2026-04-08 10:36:55,039 - web_auto_test - INFO -    按钮: text='确 定'
+2026-04-08 10:36:55,056 - web_auto_test - INFO -    已点击确认按钮，等待成员移除完成...
+2026-04-08 10:37:10,058 - web_auto_test - INFO -    检查成员列表是否为空...
+2026-04-08 10:37:10,058 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:37:10,070 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:37:10,070 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:37:10,073 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:37:10,074 - web_auto_test - WARNING -    成员列表仍不为空，准备进行第 2 次尝试...
+2026-04-08 10:37:15,075 - web_auto_test - INFO - 🔄 第 2 次尝试移除部门成员...
+2026-04-08 10:37:15,075 - web_auto_test - INFO - 🔍 点击部门【测试部门-负责人】查看成员...
+2026-04-08 10:37:15,085 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+2026-04-08 10:37:17,091 - web_auto_test - INFO - ✅ 已点击部门【测试部门-负责人】
+2026-04-08 10:37:17,091 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:37:17,101 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:37:17,102 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:37:17,107 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:37:17,107 - web_auto_test - INFO - 🔍 点击变更部门按钮...
+2026-04-08 10:37:17,112 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+2026-04-08 10:37:19,141 - web_auto_test - INFO - ✅ 已点击变更部门按钮
+2026-04-08 10:37:19,141 - web_auto_test - INFO - 🔍 从部门选择中移除【测试部门-负责人】...
+2026-04-08 10:37:19,147 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']//span[contains(@class, 'ant-select-selection-item-remove')]")
+2026-04-08 10:37:20,156 - web_auto_test - INFO - ✅ 已移除部门【测试部门-负责人】
+2026-04-08 10:37:21,157 - web_auto_test - INFO - 🔍 检查数据交接人是否为空...
+2026-04-08 10:37:21,157 - web_auto_test - INFO -    查找数据交接人选择框(id为form_item_dataUserId)...
+2026-04-08 10:37:21,164 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_dataUserId']]")
+2026-04-08 10:37:21,164 - web_auto_test - INFO -    找到数据交接人选择框
+2026-04-08 10:37:21,164 - web_auto_test - INFO -    检查数据交接人是否已选择...
+2026-04-08 10:37:31,192 - web_auto_test - INFO -    数据交接人为空，需要选择交接人...
+2026-04-08 10:37:31,192 - web_auto_test - INFO -    点击数据交接人选择框...
+2026-04-08 10:37:32,200 - web_auto_test - INFO -    在搜索框中输入交接人名称...
+2026-04-08 10:37:34,262 - web_auto_test - INFO -    查找并选择交接人...
+2026-04-08 10:37:34,262 - web_auto_test - INFO -    查找包含'测试部门交接23'的ant-select-item...
+2026-04-08 10:37:34,267 - web_auto_test - INFO -    找到 2 个选项
+2026-04-08 10:37:34,271 - web_auto_test - INFO -    找到交接人选项: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:37:35,312 - web_auto_test - INFO -    已选择交接人: 测试部门交接23
+2026-04-08 10:37:35,312 - web_auto_test - INFO - 🔍 点击确认按钮...
+2026-04-08 10:37:35,316 - web_auto_test - INFO -    找到 13 个按钮
+2026-04-08 10:37:35,320 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:37:35,324 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:37:35,329 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:37:35,334 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:37:35,338 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:37:35,342 - web_auto_test - INFO -    按钮: text='设置负责人'
+2026-04-08 10:37:35,347 - web_auto_test - INFO -    按钮: text='添加成员'
+2026-04-08 10:37:35,351 - web_auto_test - INFO -    按钮: text='邀请新成员'
+2026-04-08 10:37:35,354 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:37:35,357 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:37:35,362 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:37:35,368 - web_auto_test - INFO -    按钮: text='取 消'
+2026-04-08 10:37:35,371 - web_auto_test - INFO -    按钮: text='确 定'
+2026-04-08 10:37:35,389 - web_auto_test - INFO -    已点击确认按钮，等待成员移除完成...
+2026-04-08 10:37:50,390 - web_auto_test - INFO -    检查成员列表是否为空...
+2026-04-08 10:37:50,390 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:38:00,940 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:38:01,030 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\elements_not_found_xpath_//tr[contains(@class, 'ant-table-row') and not(con_20260408_103800.png
+2026-04-08 10:38:01,031 - web_auto_test - INFO -    未找到成员数据行（这是正常的，说明列表为空）
+2026-04-08 10:38:01,031 - web_auto_test - INFO -    成员数据行数: 0, 是否为空: True
+2026-04-08 10:38:01,031 - web_auto_test - INFO - ✅ 已成功移除全部成员，测试环境已恢复
+2026-04-08 10:38:03,294 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:38:04,014 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:04,014 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:38:04,014 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:04,015 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:04,016 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:38:04,016 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:04,731 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:38:04,731 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:38:04,731 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:38:04,732 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:38:06,167 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: cdf094e915b4db18089cbc3295ac1561
+2026-04-08 10:38:06,192 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:38:06,194 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:38:06,196 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:38:06,196 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:38:06,196 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:38:06,196 - web_auto_test - INFO - ============================================================
+2026-04-08 10:38:06,196 - web_auto_test - INFO - 开始测试：邀请新成员弹窗验证
+2026-04-08 10:38:06,197 - web_auto_test - INFO - ============================================================
+2026-04-08 10:38:06,197 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:38:06,197 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:38:25,267 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:38:25,530 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_103825.png
+2026-04-08 10:38:25,602 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:38:25,622 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:38:25,720 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:38:25,720 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:38:25,732 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:38:25,802 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:38:25,803 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:38:25,803 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:38:25,817 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:38:25,822 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:38:25,869 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:38:25,931 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:38:27,932 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:38:38,459 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:38:38,466 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:38:38,474 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:38:38,474 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:38:38,475 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:38:39,476 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:38:39,476 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:38:40,525 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:38:40,542 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:38:42,543 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:38:42,623 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:38:43,624 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:38:43,624 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:38:43,624 - web_auto_test - INFO - 📌 步骤3：点击邀请新成员按钮
+2026-04-08 10:38:43,624 - web_auto_test - INFO - 🔍 点击邀请新成员按钮...
+2026-04-08 10:38:43,676 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-background-ghost') and .//span/text()='邀请新成员']")
+2026-04-08 10:38:45,678 - web_auto_test - INFO - ✅ 已点击邀请新成员按钮
+2026-04-08 10:38:45,678 - web_auto_test - INFO - 📌 步骤4：验证弹窗标题
+2026-04-08 10:38:45,678 - web_auto_test - INFO - 🔍 检查邀请弹窗标题...
+2026-04-08 10:38:45,689 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[@id='vcDialogTitle0']//span[text()='邀请新成员']")
+2026-04-08 10:38:45,689 - web_auto_test - INFO - ✅ 邀请弹窗标题正确
+2026-04-08 10:38:45,689 - web_auto_test - INFO - 📌 步骤5：点击复制邀请链接
+2026-04-08 10:38:45,689 - web_auto_test - INFO - 🔍 点击复制邀请链接按钮...
+2026-04-08 10:38:45,739 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and .//span/text()='复制邀请链接']")
+2026-04-08 10:38:46,740 - web_auto_test - INFO - ✅ 已点击复制邀请链接按钮
+2026-04-08 10:38:46,740 - web_auto_test - INFO - 📌 步骤6：点击关闭按钮
+2026-04-08 10:38:46,741 - web_auto_test - INFO - 🔍 点击邀请弹窗关闭按钮...
+2026-04-08 10:38:46,793 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[contains(@class, 'ant-modal-close-icon')]")
+2026-04-08 10:38:48,794 - web_auto_test - INFO - ✅ 已点击邀请弹窗关闭按钮
+2026-04-08 10:38:48,794 - web_auto_test - INFO - ✅ 用例8测试通过，邀请新成员功能验证成功
+2026-04-08 10:38:51,065 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:38:51,777 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:51,778 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:38:51,779 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:51,782 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:51,782 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:38:51,782 - web_auto_test - INFO - ==================================================
+2026-04-08 10:38:52,524 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:38:52,525 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:38:52,526 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:38:52,526 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:38:53,916 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 7a1c68f74bd80be50b55b032126f05f3
+2026-04-08 10:38:53,939 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:38:53,940 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:38:53,940 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:38:53,940 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:38:53,940 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:38:53,941 - web_auto_test - INFO - ============================================================
+2026-04-08 10:38:53,941 - web_auto_test - INFO - 开始测试：成员姓名修改验证
+2026-04-08 10:38:53,941 - web_auto_test - INFO - ============================================================
+2026-04-08 10:38:53,941 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:38:53,941 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:39:14,192 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:39:14,493 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_103914.png
+2026-04-08 10:39:14,610 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:39:14,647 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:39:14,868 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:39:14,868 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:39:14,875 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:39:14,950 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:39:14,950 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:39:14,950 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:39:14,963 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:39:14,969 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:39:15,013 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:39:15,079 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:39:17,079 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:39:27,621 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:39:27,630 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:39:27,641 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:39:27,641 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:39:27,642 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:39:28,642 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:39:28,642 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:39:29,699 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:39:29,730 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:39:31,775 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:39:32,110 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:39:33,111 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:39:33,111 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:39:33,111 - web_auto_test - INFO - 📌 步骤3：搜索成员【测试223】
+2026-04-08 10:39:33,111 - web_auto_test - INFO - 🔍 搜索成员: 测试223
+2026-04-08 10:39:33,123 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入关键字' and @label='姓名']")
+2026-04-08 10:39:33,732 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span/text()='查 询']")
+2026-04-08 10:39:35,734 - web_auto_test - INFO - ✅ 已搜索成员: 测试223
+2026-04-08 10:39:35,734 - web_auto_test - INFO - 📌 步骤4：检查成员【测试223】是否存在
+2026-04-08 10:39:35,734 - web_auto_test - INFO - 🔍 检查成员【测试223】是否存在...
+2026-04-08 10:39:35,743 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试223')]]")
+2026-04-08 10:39:35,744 - web_auto_test - INFO - ✅ 成员【测试223】存在
+2026-04-08 10:39:35,744 - web_auto_test - INFO - 📌 步骤5：点击成员【测试223】的编辑按钮
+2026-04-08 10:39:35,744 - web_auto_test - INFO - 🔍 点击成员编辑按钮...
+2026-04-08 10:39:35,849 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and .//span/text()='编辑']")
+2026-04-08 10:39:37,851 - web_auto_test - INFO - ✅ 已点击成员编辑按钮
+2026-04-08 10:39:37,851 - web_auto_test - INFO - 📌 步骤6：验证编辑弹窗标题
+2026-04-08 10:39:37,851 - web_auto_test - INFO - 🔍 检查编辑成员弹窗标题...
+2026-04-08 10:39:37,860 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[@class='mb-5' and text()='编辑']")
+2026-04-08 10:39:37,860 - web_auto_test - INFO - ✅ 编辑成员弹窗标题正确
+2026-04-08 10:39:37,860 - web_auto_test - INFO - 📌 步骤7：修改成员姓名为【测试223-编辑】
+2026-04-08 10:39:37,860 - web_auto_test - INFO - 🔍 修改成员姓名为: 测试223-编辑
+2026-04-08 10:39:37,866 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_nickname']")
+2026-04-08 10:39:38,417 - web_auto_test - INFO - ✅ 已输入新姓名
+2026-04-08 10:39:38,417 - web_auto_test - INFO - 📌 步骤8：点击确定按钮
+2026-04-08 10:39:38,417 - web_auto_test - INFO - 🔍 点击编辑成员确认按钮...
+2026-04-08 10:39:38,498 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span/text()='确 定']")
+2026-04-08 10:39:40,500 - web_auto_test - INFO - ✅ 已点击编辑成员确认按钮
+2026-04-08 10:39:40,500 - web_auto_test - INFO - 📌 步骤9：验证成员姓名是否更新为【测试223-编辑】
+2026-04-08 10:39:40,500 - web_auto_test - INFO - 🔍 检查成员【测试223-编辑】是否存在...
+2026-04-08 10:39:40,508 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试223-编辑')]]")
+2026-04-08 10:39:40,508 - web_auto_test - INFO - ✅ 成员【测试223-编辑】存在
+2026-04-08 10:39:40,508 - web_auto_test - INFO - 📌 步骤10：恢复成员姓名
+2026-04-08 10:39:40,508 - web_auto_test - INFO - 🔍 搜索成员: 测试223-编辑
+2026-04-08 10:39:40,512 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入关键字' and @label='姓名']")
+2026-04-08 10:39:41,094 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span/text()='查 询']")
+2026-04-08 10:39:43,095 - web_auto_test - INFO - ✅ 已搜索成员: 测试223-编辑
+2026-04-08 10:39:43,095 - web_auto_test - INFO - 🔍 点击成员编辑按钮...
+2026-04-08 10:39:43,187 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and .//span/text()='编辑']")
+2026-04-08 10:39:45,188 - web_auto_test - INFO - ✅ 已点击成员编辑按钮
+2026-04-08 10:39:45,188 - web_auto_test - INFO - 🔍 修改成员姓名为: 测试223
+2026-04-08 10:39:45,195 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_nickname']")
+2026-04-08 10:39:45,736 - web_auto_test - INFO - ✅ 已输入新姓名
+2026-04-08 10:39:45,736 - web_auto_test - INFO - 🔍 点击编辑成员确认按钮...
+2026-04-08 10:39:45,796 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span/text()='确 定']")
+2026-04-08 10:39:47,797 - web_auto_test - INFO - ✅ 已点击编辑成员确认按钮
+2026-04-08 10:39:47,797 - web_auto_test - INFO - ✅ 用例9测试通过，成员姓名修改验证成功
+2026-04-08 10:39:50,068 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:39:50,781 - web_auto_test - INFO - ==================================================
+2026-04-08 10:39:50,781 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:39:50,782 - web_auto_test - INFO - ==================================================
+2026-04-08 10:39:50,785 - web_auto_test - INFO - ==================================================
+2026-04-08 10:39:50,785 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:39:50,786 - web_auto_test - INFO - ==================================================
+2026-04-08 10:39:51,500 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:39:51,501 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:39:51,501 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:39:51,502 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:39:52,940 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: fb7e10cc6770c48c7633c3e8c4ee96ae
+2026-04-08 10:39:52,995 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:39:52,996 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:39:52,996 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:39:52,997 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:39:52,997 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:39:52,997 - web_auto_test - INFO - ============================================================
+2026-04-08 10:39:52,997 - web_auto_test - INFO - 开始测试：成员头像上传验证
+2026-04-08 10:39:52,997 - web_auto_test - INFO - ============================================================
+2026-04-08 10:39:52,998 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:39:52,998 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:40:11,149 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:40:11,388 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104011.png
+2026-04-08 10:40:11,460 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:40:11,492 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:40:11,635 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:40:11,635 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:40:11,647 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:40:11,724 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:40:11,724 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:40:11,724 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:40:11,737 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:40:11,743 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:40:11,790 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:40:11,844 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:40:13,845 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:40:24,367 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:40:24,370 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:40:24,374 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:40:24,375 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:40:24,375 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:40:25,375 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:40:25,375 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:40:26,455 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:40:26,484 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:40:28,485 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:40:28,552 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:40:29,552 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:40:29,552 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:40:29,552 - web_auto_test - INFO - 📌 步骤3：搜索成员【eg修改个人信息2】
+2026-04-08 10:40:29,552 - web_auto_test - INFO - 🔍 搜索成员: eg修改个人信息2
+2026-04-08 10:40:29,560 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入关键字' and @label='姓名']")
+2026-04-08 10:40:30,188 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span/text()='查 询']")
+2026-04-08 10:40:32,189 - web_auto_test - INFO - ✅ 已搜索成员: eg修改个人信息2
+2026-04-08 10:40:32,189 - web_auto_test - INFO - 📌 步骤4：检查成员【eg修改个人信息2】是否存在
+2026-04-08 10:40:32,189 - web_auto_test - INFO - 🔍 检查成员【eg修改个人信息2】是否存在...
+2026-04-08 10:40:32,200 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), 'eg修改个人信息2')]]")
+2026-04-08 10:40:32,200 - web_auto_test - INFO - ✅ 成员【eg修改个人信息2】存在
+2026-04-08 10:40:32,200 - web_auto_test - INFO - 📌 步骤5：点击成员【eg修改个人信息2】的编辑按钮
+2026-04-08 10:40:32,201 - web_auto_test - INFO - 🔍 点击成员编辑按钮...
+2026-04-08 10:40:32,314 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and .//span/text()='编辑']")
+2026-04-08 10:40:34,315 - web_auto_test - INFO - ✅ 已点击成员编辑按钮
+2026-04-08 10:40:34,315 - web_auto_test - INFO - 📌 步骤6：验证编辑弹窗标题
+2026-04-08 10:40:34,315 - web_auto_test - INFO - 🔍 检查编辑成员弹窗标题...
+2026-04-08 10:40:34,323 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[@class='mb-5' and text()='编辑']")
+2026-04-08 10:40:34,323 - web_auto_test - INFO - ✅ 编辑成员弹窗标题正确
+2026-04-08 10:40:34,323 - web_auto_test - INFO - 📌 步骤7：上传头像文件【test_up.png】
+2026-04-08 10:40:34,323 - web_auto_test - INFO - 🔍 上传头像文件: test_up.png
+2026-04-08 10:40:34,329 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-08 10:40:34,352 - web_auto_test - INFO - ✅ 头像上传成功：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_up.png
+2026-04-08 10:40:36,353 - web_auto_test - INFO - 📌 步骤8：检查头像是否上传成功
+2026-04-08 10:40:36,353 - web_auto_test - INFO - 🔍 检查头像是否上传成功...
+2026-04-08 10:40:37,354 - web_auto_test - INFO - ✅ 头像上传成功（等待完成）
+2026-04-08 10:40:37,354 - web_auto_test - INFO - 📌 步骤9：点击确定按钮
+2026-04-08 10:40:37,354 - web_auto_test - INFO - 🔍 点击编辑成员确认按钮...
+2026-04-08 10:40:37,421 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span/text()='确 定']")
+2026-04-08 10:40:39,422 - web_auto_test - INFO - ✅ 已点击编辑成员确认按钮
+2026-04-08 10:40:39,422 - web_auto_test - INFO - ✅ 用例10测试通过，成员头像上传验证成功
+2026-04-08 10:40:41,709 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:40:42,436 - web_auto_test - INFO - ==================================================
+2026-04-08 10:40:42,436 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:40:42,436 - web_auto_test - INFO - ==================================================
+2026-04-08 10:40:42,437 - web_auto_test - INFO - ==================================================
+2026-04-08 10:40:42,437 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:40:42,437 - web_auto_test - INFO - ==================================================
+2026-04-08 10:40:43,150 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:40:43,151 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:40:43,153 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:40:43,154 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:40:44,526 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 92b247556f32d86edf8cd03554589a43
+2026-04-08 10:40:44,552 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:40:44,553 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:40:44,554 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:40:44,554 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:40:44,554 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:40:44,554 - web_auto_test - INFO - ============================================================
+2026-04-08 10:40:44,554 - web_auto_test - INFO - 开始测试：手动添加部门（添加部门按钮）验证（部门列表页）
+2026-04-08 10:40:44,555 - web_auto_test - INFO - ============================================================
+2026-04-08 10:40:44,555 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:40:44,555 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:41:04,097 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:41:04,384 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104104.png
+2026-04-08 10:41:04,460 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:41:04,489 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:41:04,603 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:41:04,603 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:41:04,607 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:41:04,694 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:41:04,695 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:41:04,696 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:41:04,764 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:41:04,772 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:41:04,819 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:41:04,874 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:41:06,876 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:41:17,435 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:41:17,437 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:41:17,442 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:41:17,443 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:41:17,443 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:41:18,443 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:41:18,443 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:41:19,531 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:41:19,556 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:41:21,558 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:41:21,636 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:41:22,637 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:41:22,637 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:41:22,637 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:41:22,637 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:41:22,913 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:41:23,914 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:41:23,914 - web_auto_test - INFO - 📌 步骤4：点击添加部门按钮
+2026-04-08 10:41:23,914 - web_auto_test - INFO - 🔍 点击添加部门按钮...
+2026-04-08 10:41:23,914 - web_auto_test - INFO -    查找所有包含'添加部门'的按钮...
+2026-04-08 10:41:25,023 - web_auto_test - INFO - ✅ 已点击添加部门按钮
+2026-04-08 10:41:25,023 - web_auto_test - INFO - 📌 步骤5：验证上级部门默认值
+2026-04-08 10:41:25,023 - web_auto_test - INFO - 🔍 检查上级部门默认值是否为【测试部门-自动化】...
+2026-04-08 10:41:25,039 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//span[contains(@class, 'ant-select-selection-item')]")
+2026-04-08 10:41:25,042 - web_auto_test - INFO -    上级部门当前值: 福建金塑宝供应链有限公司
+2026-04-08 10:41:25,042 - web_auto_test - INFO - 📌 步骤6：输入部门名称：测试部门-自动化
+2026-04-08 10:41:25,042 - web_auto_test - INFO - 🔍 输入部门名称: 测试部门-自动化
+2026-04-08 10:41:25,052 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:41:25,069 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:41:25,607 - web_auto_test - INFO - 📌 步骤7：选择部门负责人：修改个人信息2
+2026-04-08 10:41:25,607 - web_auto_test - INFO - 🔍 选择部门负责人: 修改个人信息2
+2026-04-08 10:41:25,607 - web_auto_test - INFO -    找到所有搜索输入框...
+2026-04-08 10:41:25,623 - web_auto_test - INFO - ✅ 成功找到2个元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@type='search' and @class='ant-select-selection-search-input' and @role='combobox']")
+2026-04-08 10:41:25,623 - web_auto_test - INFO -    找到 2 个搜索输入框
+2026-04-08 10:41:25,623 - web_auto_test - INFO -    使用第二个搜索输入框（部门负责人）...
+2026-04-08 10:41:25,623 - web_auto_test - INFO -    点击负责人输入框...
+2026-04-08 10:41:26,179 - web_auto_test - INFO -    输入负责人名称: 修改个人信息2
+2026-04-08 10:41:27,231 - web_auto_test - INFO -    查找负责人选项...
+2026-04-08 10:41:27,241 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select-item') and contains(., '修改个人信息2')]")
+2026-04-08 10:41:27,788 - web_auto_test - INFO - 📌 步骤8：点击确认按钮
+2026-04-08 10:41:27,788 - web_auto_test - INFO - 🔍 点击添加部门确认按钮...
+2026-04-08 10:41:27,851 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]")
+2026-04-08 10:41:32,853 - web_auto_test - INFO - ✅ 已点击添加部门确认按钮
+2026-04-08 10:41:32,854 - web_auto_test - INFO - ✅ 已添加部门：测试部门-自动化，负责人：修改个人信息2
+2026-04-08 10:41:32,854 - web_auto_test - INFO - 📌 步骤9：验证部门是否添加成功
+2026-04-08 10:41:32,854 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:41:32,855 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:41:32,934 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:41:32,935 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（表格结构）
+2026-04-08 10:41:32,935 - web_auto_test - INFO - ✅ 用例11测试通过，部门：测试部门-自动化 已成功添加
+2026-04-08 10:41:35,222 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:41:35,977 - web_auto_test - INFO - ==================================================
+2026-04-08 10:41:35,977 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:41:35,978 - web_auto_test - INFO - ==================================================
+2026-04-08 10:41:35,981 - web_auto_test - INFO - ==================================================
+2026-04-08 10:41:35,981 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:41:35,981 - web_auto_test - INFO - ==================================================
+2026-04-08 10:41:36,702 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:41:36,703 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:41:36,705 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:41:36,706 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:41:38,358 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 399191cd694cddee21658e58ec0a3bbf
+2026-04-08 10:41:38,382 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:41:38,383 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:41:38,383 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:41:38,383 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:41:38,383 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:41:38,384 - web_auto_test - INFO - ============================================================
+2026-04-08 10:41:38,384 - web_auto_test - INFO - 开始测试：手动添加子部门验证（部门列表页）
+2026-04-08 10:41:38,384 - web_auto_test - INFO - ============================================================
+2026-04-08 10:41:38,384 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:41:38,384 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:41:58,996 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:41:59,268 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104159.png
+2026-04-08 10:41:59,338 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:41:59,358 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:41:59,510 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:41:59,511 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:41:59,539 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:41:59,662 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:41:59,665 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:41:59,665 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:41:59,684 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:41:59,690 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:41:59,733 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:41:59,798 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:42:01,799 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:42:12,373 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:42:12,379 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:42:12,390 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:42:12,390 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:42:12,391 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:42:13,392 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:42:13,392 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:42:14,501 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:42:14,520 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:42:16,521 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:42:16,597 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:42:17,598 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:42:17,598 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:42:17,598 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:42:17,598 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:42:17,685 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:42:18,687 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:42:18,687 - web_auto_test - INFO - 📌 步骤4：在父部门【测试部门-自动化】上点击添加子部门按钮
+2026-04-08 10:42:18,687 - web_auto_test - INFO - 🔍 查找部门【测试部门-自动化】并点击添加子部门按钮...
+2026-04-08 10:42:18,687 - web_auto_test - INFO -    在部门列表页中查找包含部门名称的行...
+2026-04-08 10:42:18,719 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and contains(., '测试部门-自动化')]")
+2026-04-08 10:42:18,719 - web_auto_test - INFO -    找到包含部门名称【测试部门-自动化】的表格行
+2026-04-08 10:42:18,720 - web_auto_test - INFO -    在目标行中查找添加子部门按钮...
+2026-04-08 10:42:20,772 - web_auto_test - INFO - ✅ 已点击添加子部门按钮
+2026-04-08 10:42:20,772 - web_auto_test - INFO - 📌 步骤5：验证上级部门默认值为【测试部门-自动化】
+2026-04-08 10:42:20,772 - web_auto_test - INFO - 🔍 检查上级部门默认值是否为【测试部门-自动化】...
+2026-04-08 10:42:20,805 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//span[contains(@class, 'ant-select-selection-item')]")
+2026-04-08 10:42:20,851 - web_auto_test - INFO -    上级部门当前值: 测试部门-自动化
+2026-04-08 10:42:20,851 - web_auto_test - INFO - 📌 步骤6：输入子部门名称：测试子部门-自动化
+2026-04-08 10:42:20,851 - web_auto_test - INFO - 🔍 输入部门名称: 测试子部门-自动化
+2026-04-08 10:42:20,877 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:42:20,929 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//input[@id='form_item_name' and @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:42:21,475 - web_auto_test - INFO - 📌 步骤7：点击确认按钮
+2026-04-08 10:42:21,475 - web_auto_test - INFO - 🔍 点击添加部门确认按钮...
+2026-04-08 10:42:21,538 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and .//div[contains(text(), '添加部门') or contains(text(), '添加子部门')]]//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]")
+2026-04-08 10:42:26,539 - web_auto_test - INFO - ✅ 已点击添加部门确认按钮
+2026-04-08 10:42:26,539 - web_auto_test - INFO - ✅ 已添加子部门：测试子部门-自动化
+2026-04-08 10:42:26,539 - web_auto_test - INFO - 📌 步骤8：点击上级部门【测试部门-自动化】旁边的展开按钮
+2026-04-08 10:42:26,635 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and contains(., '测试部门-自动化')]//span[contains(@class, 'anticon-right')]")
+2026-04-08 10:42:28,652 - web_auto_test - INFO - ✅ 已点击展开按钮
+2026-04-08 10:42:28,652 - web_auto_test - INFO - 📌 步骤9：验证子部门是否添加成功
+2026-04-08 10:42:28,652 - web_auto_test - INFO - 🔍 检查部门【测试子部门-自动化】是否存在...
+2026-04-08 10:42:28,653 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:42:28,679 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试子部门-自动化')]]")
+2026-04-08 10:42:28,679 - web_auto_test - INFO - ✅ 部门【测试子部门-自动化】存在（表格结构）
+2026-04-08 10:42:28,679 - web_auto_test - INFO - ✅ 用例12测试通过，子部门：测试子部门-自动化 已成功添加
+2026-04-08 10:42:31,122 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:42:31,851 - web_auto_test - INFO - ==================================================
+2026-04-08 10:42:31,851 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:42:31,851 - web_auto_test - INFO - ==================================================
+2026-04-08 10:42:31,852 - web_auto_test - INFO - ==================================================
+2026-04-08 10:42:31,852 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:42:31,852 - web_auto_test - INFO - ==================================================
+2026-04-08 10:42:32,809 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:42:32,809 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:42:32,810 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:42:32,810 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:42:34,542 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: d7c0c52a77f25c7b65a6039135c6f03e
+2026-04-08 10:42:34,756 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:42:34,757 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:42:34,757 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:42:34,757 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:42:34,757 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:42:34,758 - web_auto_test - INFO - ============================================================
+2026-04-08 10:42:34,758 - web_auto_test - INFO - 开始测试：部门编辑验证（部门列表页）
+2026-04-08 10:42:34,758 - web_auto_test - INFO - ============================================================
+2026-04-08 10:42:34,758 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:42:34,758 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:42:54,114 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:42:54,516 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104254.png
+2026-04-08 10:42:54,653 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:42:54,762 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:42:55,125 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:42:55,126 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:42:55,230 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:42:55,382 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:42:55,382 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:42:55,382 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:42:55,397 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:42:55,404 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:42:55,455 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:42:55,520 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:42:57,521 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:43:08,089 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:43:08,092 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:43:08,096 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:43:08,096 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:43:08,096 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:43:09,097 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:43:09,097 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:43:10,208 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:43:10,228 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:43:12,229 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:43:12,570 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:43:13,571 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:43:13,571 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:43:13,571 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:43:13,571 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:43:13,760 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:43:14,761 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:43:14,761 - web_auto_test - INFO - 📌 步骤4：检查测试部门【测试部门-自动化】是否存在
+2026-04-08 10:43:14,761 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:43:14,761 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:43:14,846 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:43:14,846 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（表格结构）
+2026-04-08 10:43:14,846 - web_auto_test - INFO - 📌 步骤5：在部门【测试部门-自动化】上点击编辑按钮
+2026-04-08 10:43:14,941 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and contains(., '测试部门-自动化')]")
+2026-04-08 10:43:17,055 - web_auto_test - INFO - ✅ 已点击部门【测试部门-自动化】的编辑按钮
+2026-04-08 10:43:17,055 - web_auto_test - INFO - 📌 步骤6：修改部门名称为：测试部门-自动化
+2026-04-08 10:43:17,055 - web_auto_test - INFO - 🔍 修改部门名称为: 测试部门-自动化
+2026-04-08 10:43:19,064 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_name' or @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:43:19,686 - web_auto_test - INFO - 📌 步骤7：点击编辑部门确认按钮
+2026-04-08 10:43:19,686 - web_auto_test - INFO - 🔍 点击编辑部门确认按钮...
+2026-04-08 10:43:19,686 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:43:20,639 - web_auto_test - INFO - ✅ 已点击编辑部门确认按钮
+2026-04-08 10:43:22,640 - web_auto_test - INFO - ✅ 已将部门 测试部门-自动化 重命名为：测试部门-自动化
+2026-04-08 10:43:22,640 - web_auto_test - INFO - 📌 步骤8：验证部门是否编辑成功
+2026-04-08 10:43:22,640 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:43:22,640 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:43:22,740 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:43:22,740 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（表格结构）
+2026-04-08 10:43:22,741 - web_auto_test - INFO - ✅ 用例13测试通过，部门已成功重命名为：测试部门-自动化
+2026-04-08 10:43:22,741 - web_auto_test - INFO - 📌 步骤9：恢复部门名称为：{old_dept_name}
+2026-04-08 10:43:22,787 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and contains(., '测试部门-自动化')]")
+2026-04-08 10:43:25,029 - web_auto_test - INFO - 🔍 修改部门名称为: 测试部门-自动化
+2026-04-08 10:43:27,057 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_name' or @placeholder='请输入部门名称（不超过20字）']")
+2026-04-08 10:43:27,902 - web_auto_test - INFO - 🔍 点击编辑部门确认按钮...
+2026-04-08 10:43:27,902 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:43:28,102 - web_auto_test - INFO - ✅ 已点击编辑部门确认按钮
+2026-04-08 10:43:32,104 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:43:32,104 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:43:32,221 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:43:32,221 - web_auto_test - INFO - ✅ 部门【测试部门-自动化】存在（表格结构）
+2026-04-08 10:43:32,221 - web_auto_test - INFO - ✅ 已将部门 测试部门-自动化 恢复为：测试部门-自动化
+2026-04-08 10:43:34,829 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:43:36,412 - web_auto_test - INFO - ==================================================
+2026-04-08 10:43:36,413 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:43:36,413 - web_auto_test - INFO - ==================================================
+2026-04-08 10:43:36,417 - web_auto_test - INFO - ==================================================
+2026-04-08 10:43:36,417 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:43:36,417 - web_auto_test - INFO - ==================================================
+2026-04-08 10:43:37,986 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:43:37,986 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:43:37,987 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:43:37,987 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:43:39,622 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 4c8b3dbb819a1606da11eb81fd031057
+2026-04-08 10:43:39,704 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:43:39,705 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:43:39,705 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:43:39,705 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:43:39,705 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:43:39,706 - web_auto_test - INFO - ============================================================
+2026-04-08 10:43:39,706 - web_auto_test - INFO - 开始测试：部门删除验证（部门列表页）
+2026-04-08 10:43:39,706 - web_auto_test - INFO - ============================================================
+2026-04-08 10:43:39,706 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:43:39,706 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:44:00,907 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:44:01,734 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104400.png
+2026-04-08 10:44:02,758 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:44:02,806 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:44:02,974 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:44:02,974 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:44:02,990 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:44:03,083 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:44:03,083 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:44:03,083 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:44:03,099 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:44:03,105 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:44:03,157 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:44:03,228 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:44:05,229 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:44:17,173 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:44:17,179 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:44:17,184 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:44:17,185 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:44:17,185 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:44:18,186 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:44:18,186 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:44:19,639 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:44:19,872 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:44:21,873 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:44:22,482 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:44:23,483 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:44:23,483 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:44:23,483 - web_auto_test - INFO - 📌 步骤3：先在成员列表移除全部成员
+2026-04-08 10:44:23,483 - web_auto_test - INFO - 🔍 点击部门【测试部门-自动化】查看成员...
+2026-04-08 10:44:23,649 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']")
+2026-04-08 10:44:25,882 - web_auto_test - INFO - ✅ 已点击部门【测试部门-自动化】
+2026-04-08 10:44:26,882 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:44:26,999 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:44:26,999 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:44:27,186 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:44:27,186 - web_auto_test - INFO -    成员列表不为空，移除部门的所有成员...
+2026-04-08 10:44:27,186 - web_auto_test - INFO - 🔄 第 1 次尝试移除部门成员...
+2026-04-08 10:44:27,186 - web_auto_test - INFO - 🔍 点击部门【测试部门-自动化】查看成员...
+2026-04-08 10:44:27,350 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']")
+2026-04-08 10:44:29,558 - web_auto_test - INFO - ✅ 已点击部门【测试部门-自动化】
+2026-04-08 10:44:29,558 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:44:29,565 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:44:29,565 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:44:29,570 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:44:29,571 - web_auto_test - INFO - 🔍 点击变更部门按钮...
+2026-04-08 10:44:29,584 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+2026-04-08 10:44:31,656 - web_auto_test - INFO - ✅ 已点击变更部门按钮
+2026-04-08 10:44:31,656 - web_auto_test - INFO - 🔍 从部门选择中移除【测试部门-自动化】...
+2026-04-08 10:44:31,792 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']//span[contains(@class, 'ant-select-selection-item-remove')]")
+2026-04-08 10:44:32,975 - web_auto_test - INFO - ✅ 已移除部门【测试部门-自动化】
+2026-04-08 10:44:33,976 - web_auto_test - INFO - 🔍 检查数据交接人是否为空...
+2026-04-08 10:44:33,976 - web_auto_test - INFO -    查找数据交接人选择框(id为form_item_dataUserId)...
+2026-04-08 10:44:34,042 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_dataUserId']]")
+2026-04-08 10:44:34,042 - web_auto_test - INFO -    找到数据交接人选择框
+2026-04-08 10:44:34,043 - web_auto_test - INFO -    检查数据交接人是否已选择...
+2026-04-08 10:44:34,273 - web_auto_test - INFO -    数据交接人已存在: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动、测试部门-自动化）
+2026-04-08 10:44:34,273 - web_auto_test - INFO - 🔍 点击确认按钮...
+2026-04-08 10:44:34,366 - web_auto_test - INFO -    找到 13 个按钮
+2026-04-08 10:44:34,487 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:44:34,635 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:44:34,683 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:44:34,687 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:44:34,694 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:44:34,700 - web_auto_test - INFO -    按钮: text='变更负责人'
+2026-04-08 10:44:34,704 - web_auto_test - INFO -    按钮: text='添加成员'
+2026-04-08 10:44:34,710 - web_auto_test - INFO -    按钮: text='邀请新成员'
+2026-04-08 10:44:34,716 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:44:34,721 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:44:34,727 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:44:34,733 - web_auto_test - INFO -    按钮: text='取 消'
+2026-04-08 10:44:34,738 - web_auto_test - INFO -    按钮: text='确 定'
+2026-04-08 10:44:34,764 - web_auto_test - INFO -    已点击确认按钮，等待成员移除完成...
+2026-04-08 10:44:49,765 - web_auto_test - INFO -    检查成员列表是否为空...
+2026-04-08 10:44:49,789 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:45:00,380 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:45:01,350 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\elements_not_found_xpath_//tr[contains(@class, 'ant-table-row') and not(con_20260408_104500.png
+2026-04-08 10:45:01,351 - web_auto_test - INFO -    未找到成员数据行（这是正常的，说明列表为空）
+2026-04-08 10:45:01,351 - web_auto_test - INFO -    成员数据行数: 0, 是否为空: True
+2026-04-08 10:45:01,351 - web_auto_test - INFO - 📌 步骤4：使用成员列表页的删除方法删除部门
+2026-04-08 10:45:01,351 - web_auto_test - INFO - 🔍 开始删除部门【测试部门-自动化】的流程...
+2026-04-08 10:45:01,351 - web_auto_test - INFO - 📌 先检查成员列表是否为空...
+2026-04-08 10:45:01,352 - web_auto_test - INFO - 🔍 点击部门【测试部门-自动化】查看成员...
+2026-04-08 10:45:01,359 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-自动化']")
+2026-04-08 10:45:03,369 - web_auto_test - INFO - ✅ 已点击部门【测试部门-自动化】
+2026-04-08 10:45:04,370 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:45:14,893 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:45:14,971 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\elements_not_found_xpath_//tr[contains(@class, 'ant-table-row') and not(con_20260408_104514.png
+2026-04-08 10:45:14,971 - web_auto_test - INFO -    未找到成员数据行（这是正常的，说明列表为空）
+2026-04-08 10:45:14,972 - web_auto_test - INFO -    成员数据行数: 0, 是否为空: True
+2026-04-08 10:45:14,972 - web_auto_test - INFO - ✅ 成员列表为空，准备直接删除部门
+2026-04-08 10:45:14,972 - web_auto_test - INFO - 📌 执行删除部门操作...
+2026-04-08 10:45:14,972 - web_auto_test - INFO - 🔍 鼠标移入部门【测试部门-自动化】并点击操作图标...
+2026-04-08 10:45:15,003 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[text()='测试部门-自动化']/ancestor::div[contains(@class, 'flex')]")
+2026-04-08 10:45:15,004 - web_auto_test - INFO -    找到部门【测试部门-自动化】的容器元素
+2026-04-08 10:45:15,087 - web_auto_test - INFO -    找到操作图标
+2026-04-08 10:45:17,374 - web_auto_test - INFO -    鼠标已悬浮到操作图标上
+2026-04-08 10:45:17,374 - web_auto_test - INFO - 🔍 点击删除部门选项...
+2026-04-08 10:45:17,374 - web_auto_test - INFO -    查找包含'删除'的下拉菜单项...
+2026-04-08 10:45:17,613 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[contains(@class, 'ant-dropdown-menu-title-content') and contains(., '删除')]")
+2026-04-08 10:45:19,034 - web_auto_test - INFO - ✅ 已点击删除部门选项
+2026-04-08 10:45:19,034 - web_auto_test - INFO - 🔍 点击确认删除按钮...
+2026-04-08 10:45:19,034 - web_auto_test - INFO -    查找所有包含'确 认'的按钮...
+2026-04-08 10:45:19,760 - web_auto_test - INFO - ✅ 已点击确认删除按钮
+2026-04-08 10:45:27,761 - web_auto_test - INFO - 🔍 检查部门【测试部门-自动化】是否存在...
+2026-04-08 10:45:27,761 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:45:38,307 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-自动化')]]")
+2026-04-08 10:45:38,380 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and .//div[_20260408_104538.png
+2026-04-08 10:45:38,380 - web_auto_test - INFO -    表格中未找到部门，尝试在成员标签页中查找...
+2026-04-08 10:45:49,248 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[title='测试部门-自动化']")
+2026-04-08 10:45:49,315 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[title='测试部门-自动化']_20260408_104549.png
+2026-04-08 10:45:59,865 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//span[text()='测试部门-自动化']")
+2026-04-08 10:45:59,948 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//span[text()='测试部门-自动化']_20260408_104559.png
+2026-04-08 10:45:59,949 - web_auto_test - INFO - ❌ 部门【测试部门-自动化】不存在: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:45:59,949 - web_auto_test - INFO - 📌 步骤5：验证部门是否删除成功（等待页面更新）
+2026-04-08 10:46:04,951 - web_auto_test - INFO -    尝试在部门标签页查找部门...
+2026-04-08 10:46:15,457 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and contains(., '测试部门-自动化')]")
+2026-04-08 10:46:15,530 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//tr[contains(@class, 'ant-table-row') and contain_20260408_104615.png
+2026-04-08 10:46:15,531 - web_auto_test - INFO -    在部门标签页未找到部门【测试部门-自动化】
+2026-04-08 10:46:15,531 - web_auto_test - INFO - ✅ 用例14测试通过，部门：测试部门-自动化 已成功删除
+2026-04-08 10:46:17,844 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:46:18,556 - web_auto_test - INFO - ==================================================
+2026-04-08 10:46:18,557 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:46:18,557 - web_auto_test - INFO - ==================================================
+2026-04-08 10:46:18,563 - web_auto_test - INFO - ==================================================
+2026-04-08 10:46:18,563 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:46:18,564 - web_auto_test - INFO - ==================================================
+2026-04-08 10:46:19,275 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:46:19,275 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:46:19,275 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:46:19,276 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:46:20,743 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 6667a147bfb8f9a5e4d177f34af3e2a5
+2026-04-08 10:46:20,775 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:46:20,777 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:46:20,778 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:46:20,778 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:46:20,778 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:46:20,779 - web_auto_test - INFO - ============================================================
+2026-04-08 10:46:20,779 - web_auto_test - INFO - 开始测试：部门上移/下移验证（部门列表页）
+2026-04-08 10:46:20,780 - web_auto_test - INFO - ============================================================
+2026-04-08 10:46:20,780 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:46:20,780 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:46:38,465 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:46:38,718 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104638.png
+2026-04-08 10:46:38,780 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:46:38,799 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:46:38,890 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:46:38,890 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:46:38,896 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:46:38,961 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:46:38,961 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:46:38,961 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:46:38,980 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:46:38,986 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:46:39,024 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:46:39,081 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:46:41,082 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:46:51,642 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:46:51,646 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:46:51,650 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:46:51,650 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:46:51,650 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:46:52,651 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:46:52,651 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:46:53,695 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:46:53,717 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:46:55,718 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:46:55,794 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:46:56,795 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:46:56,795 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:46:56,795 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:46:56,795 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:46:56,873 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:46:57,874 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:46:57,874 - web_auto_test - INFO - 📌 步骤4：检查测试部门【测试部门-移动】是否存在
+2026-04-08 10:46:57,874 - web_auto_test - INFO - 🔍 检查部门【测试部门-移动】是否存在...
+2026-04-08 10:46:57,874 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:46:57,911 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-移动')]]")
+2026-04-08 10:46:57,911 - web_auto_test - INFO - ✅ 部门【测试部门-移动】存在（表格结构）
+2026-04-08 10:46:57,911 - web_auto_test - INFO - 📌 步骤5：查找部门【测试部门-移动】并悬浮到更多按钮上
+2026-04-08 10:46:57,911 - web_auto_test - INFO - 🔍 查找部门【测试部门-移动】并悬浮到更多按钮上...
+2026-04-08 10:46:57,911 - web_auto_test - INFO -    在表格中查找包含部门名称的行...
+2026-04-08 10:46:57,915 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-移动')]]")
+2026-04-08 10:46:57,915 - web_auto_test - INFO -    找到包含部门名称【测试部门-移动】的表格行
+2026-04-08 10:46:57,915 - web_auto_test - INFO -    在目标行中查找操作列的ant-dropdown-trigger...
+2026-04-08 10:46:57,923 - web_auto_test - INFO -    鼠标悬浮到更多按钮上...
+2026-04-08 10:47:00,199 - web_auto_test - INFO -    悬浮完成
+2026-04-08 10:47:00,200 - web_auto_test - INFO - 📌 步骤6：先检查是否有上移选项，如果有就先点击上移
+2026-04-08 10:47:00,201 - web_auto_test - INFO -    尝试点击上移选项...
+2026-04-08 10:47:00,202 - web_auto_test - INFO - 🔍 点击上移选项...
+2026-04-08 10:47:00,202 - web_auto_test - INFO -    查找包含'上移'的下拉菜单项...
+2026-04-08 10:47:10,741 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//li[contains(@class, 'ant-dropdown-menu-item') and @data-menu-id='up']")
+2026-04-08 10:47:10,849 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//li[contains(@class, 'ant-dropdown-menu-item') an_20260408_104710.png
+2026-04-08 10:47:10,849 - web_auto_test - ERROR - ❌ 点击上移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:47:10,850 - web_auto_test - WARNING -    点击上移失败（可能部门在第一个位置）：点击上移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:47:10,850 - web_auto_test - INFO - 📌 步骤7：点击下移选项
+2026-04-08 10:47:10,850 - web_auto_test - INFO - 🔍 点击下移选项...
+2026-04-08 10:47:10,850 - web_auto_test - INFO -    查找包含'下移'的下拉菜单项...
+2026-04-08 10:47:21,384 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//li[contains(@class, 'ant-dropdown-menu-item') and @data-menu-id='down']")
+2026-04-08 10:47:21,493 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//li[contains(@class, 'ant-dropdown-menu-item') an_20260408_104721.png
+2026-04-08 10:47:21,493 - web_auto_test - ERROR - ❌ 点击下移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:47:21,566 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\move_dept_failure_测试部门-移动_20260408_104721.png
+2026-04-08 10:47:21,567 - web_auto_test - ERROR - ❌ 用例15测试失败（部门：测试部门-移动）：点击下移选项失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 10:47:23,992 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:47:24,693 - web_auto_test - INFO - ==================================================
+2026-04-08 10:47:24,693 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:47:24,693 - web_auto_test - INFO - ==================================================
+2026-04-08 10:47:24,694 - web_auto_test - INFO - ==================================================
+2026-04-08 10:47:24,694 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:47:24,694 - web_auto_test - INFO - ==================================================
+2026-04-08 10:47:25,390 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:47:25,390 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:47:25,393 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:47:25,394 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:47:27,322 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: a5c9c22eb802b79bad3a08e4b1746a1b
+2026-04-08 10:47:27,368 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:47:27,369 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:47:27,369 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:47:27,369 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:47:27,369 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:47:27,370 - web_auto_test - INFO - ============================================================
+2026-04-08 10:47:27,370 - web_auto_test - INFO - 开始测试：部门负责人设置验证（部门列表页）
+2026-04-08 10:47:27,370 - web_auto_test - INFO - ============================================================
+2026-04-08 10:47:27,370 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:47:27,370 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:47:49,737 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:47:49,999 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104749.png
+2026-04-08 10:47:50,068 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:47:50,091 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:47:50,195 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:47:50,195 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:47:50,202 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:47:50,269 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:47:50,269 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:47:50,270 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:47:50,285 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:47:50,291 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:47:50,335 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:47:50,397 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:47:52,399 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:48:02,918 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:48:02,922 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:48:02,930 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:48:02,931 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:48:02,931 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:48:03,932 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:48:03,932 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:48:05,017 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:48:05,035 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:48:07,036 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:48:07,105 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:48:08,107 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:48:08,107 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:48:08,107 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:48:08,107 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:48:08,209 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:48:09,211 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:48:09,211 - web_auto_test - INFO - 📌 步骤4：检查测试部门【测试部门-负责人】是否存在
+2026-04-08 10:48:09,211 - web_auto_test - INFO - 🔍 检查部门【测试部门-负责人】是否存在...
+2026-04-08 10:48:09,211 - web_auto_test - INFO -    在表格中查找部门...
+2026-04-08 10:48:09,249 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-负责人')]]")
+2026-04-08 10:48:09,249 - web_auto_test - INFO - ✅ 部门【测试部门-负责人】存在（表格结构）
+2026-04-08 10:48:09,250 - web_auto_test - INFO - 📌 步骤5：查找部门【测试部门-负责人】并悬浮到更多按钮上
+2026-04-08 10:48:09,250 - web_auto_test - INFO - 🔍 查找部门【测试部门-负责人】并悬浮到更多按钮上...
+2026-04-08 10:48:09,250 - web_auto_test - INFO -    在表格中查找包含部门名称的行...
+2026-04-08 10:48:09,255 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-负责人')]]")
+2026-04-08 10:48:09,256 - web_auto_test - INFO -    找到包含部门名称【测试部门-负责人】的表格行
+2026-04-08 10:48:09,256 - web_auto_test - INFO -    在目标行中查找操作列的ant-dropdown-trigger...
+2026-04-08 10:48:09,264 - web_auto_test - INFO -    鼠标悬浮到更多按钮上...
+2026-04-08 10:48:11,544 - web_auto_test - INFO -    悬浮完成
+2026-04-08 10:48:11,544 - web_auto_test - INFO - 📌 步骤6：点击设置负责人选项
+2026-04-08 10:48:11,544 - web_auto_test - INFO - 🔍 点击设置负责人选项...
+2026-04-08 10:48:11,545 - web_auto_test - INFO -    查找包含'设置负责人'的下拉菜单项...
+2026-04-08 10:48:12,596 - web_auto_test - INFO - ✅ 已点击设置负责人选项
+2026-04-08 10:48:12,596 - web_auto_test - INFO - 📌 步骤7：选择负责人：修改个人信息2
+2026-04-08 10:48:12,597 - web_auto_test - INFO - 🔍 选择负责人: 修改个人信息2
+2026-04-08 10:48:12,597 - web_auto_test - INFO -    查找负责人选择框...
+2026-04-08 10:48:12,617 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and (.//div[contains(text(), '设置负责人')] or .//div[contains(text(), '变更负责人')])]//div[contains(@class, 'ant-select-selector')]")
+2026-04-08 10:48:12,617 - web_auto_test - INFO -    点击负责人选择框...
+2026-04-08 10:48:22,649 - web_auto_test - WARNING -    未找到ant-select-selector，尝试直接点击leader_select...
+2026-04-08 10:48:24,653 - web_auto_test - INFO -    查找搜索输入框...
+2026-04-08 10:48:24,658 - web_auto_test - INFO -    在leader_select下找到搜索输入框
+2026-04-08 10:48:24,658 - web_auto_test - INFO -    先点击搜索输入框...
+2026-04-08 10:48:25,662 - web_auto_test - INFO -    输入负责人名称: 修改个人信息2
+2026-04-08 10:48:25,731 - web_auto_test - INFO -    等待下拉选项加载...
+2026-04-08 10:48:28,733 - web_auto_test - INFO -    获取下拉选项中的内容...
+2026-04-08 10:48:28,747 - web_auto_test - INFO -    找到 2 个选项
+2026-04-08 10:48:28,752 - web_auto_test - INFO -    选项[0]: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动）
+2026-04-08 10:48:28,757 - web_auto_test - INFO -    选项[1]: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动）
+2026-04-08 10:48:28,761 - web_auto_test - INFO -    找到负责人选项: eg修改个人信息2（福建金塑宝供应链有限公司、测试部门-移动）
+2026-04-08 10:48:29,780 - web_auto_test - INFO -    已选择负责人: 修改个人信息2
+2026-04-08 10:48:29,780 - web_auto_test - INFO - 📌 步骤8：点击设置负责人确认按钮
+2026-04-08 10:48:29,780 - web_auto_test - INFO - 🔍 点击设置负责人确认按钮...
+2026-04-08 10:48:29,780 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:48:29,957 - web_auto_test - INFO - ✅ 已点击设置负责人确认按钮
+2026-04-08 10:48:31,958 - web_auto_test - INFO - ✅ 已设置部门 测试部门-负责人 的负责人为：修改个人信息2
+2026-04-08 10:48:31,958 - web_auto_test - INFO - 📌 步骤9：验证负责人是否设置成功
+2026-04-08 10:48:31,958 - web_auto_test - INFO - 🔍 获取部门【测试部门-负责人】的负责人...
+2026-04-08 10:48:31,958 - web_auto_test - INFO -    在部门列表表格中查找包含部门名称的行...
+2026-04-08 10:48:32,026 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-负责人')]]")
+2026-04-08 10:48:32,026 - web_auto_test - INFO -    找到包含部门名称【测试部门-负责人】的表格行
+2026-04-08 10:48:32,026 - web_auto_test - INFO -    在目标行中查找部门负责人单元格...
+2026-04-08 10:48:32,035 - web_auto_test - INFO -    ✅ 找到部门负责人: eg修改个人信息2
+2026-04-08 10:48:32,037 - web_auto_test - INFO - ✅ 用例16测试通过，部门 测试部门-负责人 的负责人已设置为：eg修改个人信息2
+2026-04-08 10:48:34,302 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:48:35,010 - web_auto_test - INFO - ==================================================
+2026-04-08 10:48:35,010 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:48:35,010 - web_auto_test - INFO - ==================================================
+2026-04-08 10:48:35,011 - web_auto_test - INFO - ==================================================
+2026-04-08 10:48:35,011 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 10:48:35,011 - web_auto_test - INFO - ==================================================
+2026-04-08 10:48:35,710 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 10:48:35,710 - web_auto_test - INFO - 无头模式: False
+2026-04-08 10:48:35,711 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 10:48:35,712 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 10:48:37,088 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: c3599a45767e23c4e79962c295aae75b
+2026-04-08 10:48:37,115 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 10:48:37,115 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 10:48:37,116 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 10:48:37,116 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 10:48:37,116 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 10:48:37,116 - web_auto_test - INFO - ============================================================
+2026-04-08 10:48:37,116 - web_auto_test - INFO - 开始测试：部门负责人变更验证（部门列表页）
+2026-04-08 10:48:37,116 - web_auto_test - INFO - ============================================================
+2026-04-08 10:48:37,116 - web_auto_test - INFO - 📌 步骤1：登录系统
+2026-04-08 10:48:37,116 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 10:48:58,057 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:48:58,329 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_104858.png
+2026-04-08 10:48:58,433 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 10:48:58,469 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 10:48:58,667 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 10:48:58,667 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 10:48:58,672 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 10:48:58,763 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 10:48:58,764 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 10:48:58,765 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 10:48:58,786 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 10:48:58,792 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 10:48:58,890 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 10:48:58,971 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 10:49:00,972 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 10:49:11,541 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 10:49:11,546 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 10:49:11,550 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 10:49:11,551 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 10:49:11,551 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 10:49:12,552 - web_auto_test - INFO - 📌 步骤2：进入成员与部门模块
+2026-04-08 10:49:12,552 - web_auto_test - INFO - 🔍 开始进入成员与部门模块...
+2026-04-08 10:49:13,604 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:49:13,623 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='成员与部门']")
+2026-04-08 10:49:15,625 - web_auto_test - INFO - 🔍 切换到成员列表页...
+2026-04-08 10:49:15,690 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:49:16,691 - web_auto_test - INFO - ✅ 已进入成员与部门模块（成员列表页）
+2026-04-08 10:49:16,691 - web_auto_test - INFO - ✅ 已进入成员与部门页面
+2026-04-08 10:49:16,691 - web_auto_test - INFO - 📌 步骤3：切换到部门标签页
+2026-04-08 10:49:16,691 - web_auto_test - INFO - 🔍 切换到部门管理标签页...
+2026-04-08 10:49:16,772 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[2]")
+2026-04-08 10:49:17,773 - web_auto_test - INFO - ✅ 已切换到部门管理标签页
+2026-04-08 10:49:17,773 - web_auto_test - INFO - 📌 步骤4：查找部门【测试部门-负责人】并悬浮到更多按钮上
+2026-04-08 10:49:17,773 - web_auto_test - INFO - 🔍 查找部门【测试部门-负责人】并悬浮到更多按钮上...
+2026-04-08 10:49:17,773 - web_auto_test - INFO -    在表格中查找包含部门名称的行...
+2026-04-08 10:49:17,806 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-负责人')]]")
+2026-04-08 10:49:17,806 - web_auto_test - INFO -    找到包含部门名称【测试部门-负责人】的表格行
+2026-04-08 10:49:17,806 - web_auto_test - INFO -    在目标行中查找操作列的ant-dropdown-trigger...
+2026-04-08 10:49:17,811 - web_auto_test - INFO -    鼠标悬浮到更多按钮上...
+2026-04-08 10:49:20,099 - web_auto_test - INFO -    悬浮完成
+2026-04-08 10:49:20,099 - web_auto_test - INFO - 📌 步骤5：点击变更负责人选项
+2026-04-08 10:49:20,099 - web_auto_test - INFO - 🔍 点击变更负责人选项...
+2026-04-08 10:49:20,099 - web_auto_test - INFO -    查找包含'变更负责人'的下拉菜单项...
+2026-04-08 10:49:21,144 - web_auto_test - INFO - ✅ 已点击变更负责人选项
+2026-04-08 10:49:21,145 - web_auto_test - INFO - 📌 步骤6：选择新负责人：测试
+2026-04-08 10:49:21,145 - web_auto_test - INFO - 🔍 选择负责人: 测试
+2026-04-08 10:49:21,145 - web_auto_test - INFO -    查找负责人选择框...
+2026-04-08 10:49:21,167 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal-content') and (.//div[contains(text(), '设置负责人')] or .//div[contains(text(), '变更负责人')])]//div[contains(@class, 'ant-select-selector')]")
+2026-04-08 10:49:21,167 - web_auto_test - INFO -    点击负责人选择框...
+2026-04-08 10:49:31,186 - web_auto_test - WARNING -    未找到ant-select-selector，尝试直接点击leader_select...
+2026-04-08 10:49:33,203 - web_auto_test - INFO -    查找搜索输入框...
+2026-04-08 10:49:33,216 - web_auto_test - INFO -    在leader_select下找到搜索输入框
+2026-04-08 10:49:33,217 - web_auto_test - INFO -    先点击搜索输入框...
+2026-04-08 10:49:34,220 - web_auto_test - INFO -    输入负责人名称: 测试
+2026-04-08 10:49:34,266 - web_auto_test - INFO -    等待下拉选项加载...
+2026-04-08 10:49:37,266 - web_auto_test - INFO -    获取下拉选项中的内容...
+2026-04-08 10:49:37,299 - web_auto_test - INFO -    找到 4 个选项
+2026-04-08 10:49:37,305 - web_auto_test - INFO -    选项[0]: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:49:37,355 - web_auto_test - INFO -    选项[1]: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:49:37,361 - web_auto_test - INFO -    选项[2]: 测试223（福建金塑宝供应链有限公司、7-7、7-9）
+2026-04-08 10:49:37,365 - web_auto_test - INFO -    选项[3]: 测试223（福建金塑宝供应链有限公司、7-7、7-9）
+2026-04-08 10:49:37,370 - web_auto_test - INFO -    找到负责人选项: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:49:38,388 - web_auto_test - INFO -    已选择负责人: 测试
+2026-04-08 10:49:38,388 - web_auto_test - INFO - 📌 步骤7：点击设置负责人确认按钮
+2026-04-08 10:49:38,388 - web_auto_test - INFO - 🔍 点击设置负责人确认按钮...
+2026-04-08 10:49:38,388 - web_auto_test - INFO -    查找所有包含'确 认'或'确 定'的按钮...
+2026-04-08 10:49:38,814 - web_auto_test - INFO - ✅ 已点击设置负责人确认按钮
+2026-04-08 10:49:40,815 - web_auto_test - INFO - ✅ 已将部门 测试部门-负责人 的负责人变更为：测试
+2026-04-08 10:49:40,815 - web_auto_test - INFO - 📌 步骤8：验证负责人是否变更成功
+2026-04-08 10:49:40,815 - web_auto_test - INFO - 🔍 获取部门【测试部门-负责人】的负责人...
+2026-04-08 10:49:40,815 - web_auto_test - INFO -    在部门列表表格中查找包含部门名称的行...
+2026-04-08 10:49:40,883 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and .//div[contains(text(), '测试部门-负责人')]]")
+2026-04-08 10:49:40,884 - web_auto_test - INFO -    找到包含部门名称【测试部门-负责人】的表格行
+2026-04-08 10:49:40,884 - web_auto_test - INFO -    在目标行中查找部门负责人单元格...
+2026-04-08 10:49:40,894 - web_auto_test - INFO -    ✅ 找到部门负责人: 测试部门交接23
+2026-04-08 10:49:40,894 - web_auto_test - INFO - ✅ 用例17测试通过，部门 测试部门-负责人 的负责人已变更为：测试部门交接23
+2026-04-08 10:49:40,894 - web_auto_test - INFO - 📌 恢复测试环境：移除部门全部成员
+2026-04-08 10:49:40,894 - web_auto_test - INFO - 🔍 切换到成员标签页...
+2026-04-08 10:49:41,025 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//*[@id='tabs-view-content']/div[1]/div[1]/div/div[1]/div/div/ul/li[1]")
+2026-04-08 10:49:42,026 - web_auto_test - INFO - ✅ 已切换到成员标签页
+2026-04-08 10:49:42,026 - web_auto_test - INFO - ✅ 已切换到成员标签页
+2026-04-08 10:49:42,068 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span/text()='添加成员']")
+2026-04-08 10:49:42,069 - web_auto_test - INFO - ✅ 已确认切换到成员列表页
+2026-04-08 10:49:42,069 - web_auto_test - INFO - 🔄 第 1 次尝试移除部门成员...
+2026-04-08 10:49:42,069 - web_auto_test - INFO - 🔍 点击部门【测试部门-负责人】查看成员...
+2026-04-08 10:49:42,076 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+2026-04-08 10:49:44,092 - web_auto_test - INFO - ✅ 已点击部门【测试部门-负责人】
+2026-04-08 10:49:44,092 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:49:44,102 - web_auto_test - INFO - ✅ 成功找到2个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:49:44,102 - web_auto_test - INFO -    找到 2 个成员数据行
+2026-04-08 10:49:44,113 - web_auto_test - INFO -    成员数据行数: 2, 是否为空: False
+2026-04-08 10:49:44,113 - web_auto_test - INFO - 🔍 点击变更部门按钮...
+2026-04-08 10:49:44,119 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+2026-04-08 10:49:46,163 - web_auto_test - INFO - ✅ 已点击变更部门按钮
+2026-04-08 10:49:46,163 - web_auto_test - INFO - 🔍 从部门选择中移除【测试部门-负责人】...
+2026-04-08 10:49:46,170 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']//span[contains(@class, 'ant-select-selection-item-remove')]")
+2026-04-08 10:49:47,182 - web_auto_test - INFO - ✅ 已移除部门【测试部门-负责人】
+2026-04-08 10:49:48,182 - web_auto_test - INFO - 🔍 检查数据交接人是否为空...
+2026-04-08 10:49:48,182 - web_auto_test - INFO -    查找数据交接人选择框(id为form_item_dataUserId)...
+2026-04-08 10:49:48,188 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_dataUserId']]")
+2026-04-08 10:49:48,188 - web_auto_test - INFO -    找到数据交接人选择框
+2026-04-08 10:49:48,188 - web_auto_test - INFO -    检查数据交接人是否已选择...
+2026-04-08 10:49:48,199 - web_auto_test - INFO -    数据交接人已存在: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7、测试部门-负责人）
+2026-04-08 10:49:48,200 - web_auto_test - INFO - 🔍 点击确认按钮...
+2026-04-08 10:49:48,204 - web_auto_test - INFO -    找到 15 个按钮
+2026-04-08 10:49:48,208 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:49:48,214 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:49:48,219 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:49:48,223 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:49:48,229 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:49:48,233 - web_auto_test - INFO -    按钮: text='变更负责人'
+2026-04-08 10:49:48,237 - web_auto_test - INFO -    按钮: text='添加成员'
+2026-04-08 10:49:48,241 - web_auto_test - INFO -    按钮: text='邀请新成员'
+2026-04-08 10:49:48,247 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:49:48,252 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:49:48,258 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:49:48,263 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:49:48,267 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:49:48,272 - web_auto_test - INFO -    按钮: text='取 消'
+2026-04-08 10:49:48,275 - web_auto_test - INFO -    按钮: text='确 定'
+2026-04-08 10:49:48,291 - web_auto_test - INFO -    已点击确认按钮，等待成员移除完成...
+2026-04-08 10:50:03,292 - web_auto_test - INFO -    检查成员列表是否为空...
+2026-04-08 10:50:03,292 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:50:03,301 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:50:03,301 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:50:03,305 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:50:03,306 - web_auto_test - WARNING -    成员列表仍不为空，准备进行第 2 次尝试...
+2026-04-08 10:50:08,307 - web_auto_test - INFO - 🔄 第 2 次尝试移除部门成员...
+2026-04-08 10:50:08,307 - web_auto_test - INFO - 🔍 点击部门【测试部门-负责人】查看成员...
+2026-04-08 10:50:08,313 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']")
+2026-04-08 10:50:10,317 - web_auto_test - INFO - ✅ 已点击部门【测试部门-负责人】
+2026-04-08 10:50:10,317 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:50:10,322 - web_auto_test - INFO - ✅ 成功找到1个元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:50:10,322 - web_auto_test - INFO -    找到 1 个成员数据行
+2026-04-08 10:50:10,326 - web_auto_test - INFO -    成员数据行数: 1, 是否为空: False
+2026-04-08 10:50:10,326 - web_auto_test - INFO - 🔍 点击变更部门按钮...
+2026-04-08 10:50:10,330 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[.//span/text()='变更部门']")
+2026-04-08 10:50:12,358 - web_auto_test - INFO - ✅ 已点击变更部门按钮
+2026-04-08 10:50:12,358 - web_auto_test - INFO - 🔍 从部门选择中移除【测试部门-负责人】...
+2026-04-08 10:50:12,363 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//span[@title='测试部门-负责人']//span[contains(@class, 'ant-select-selection-item-remove')]")
+2026-04-08 10:50:13,372 - web_auto_test - INFO - ✅ 已移除部门【测试部门-负责人】
+2026-04-08 10:50:14,372 - web_auto_test - INFO - 🔍 检查数据交接人是否为空...
+2026-04-08 10:50:14,372 - web_auto_test - INFO -    查找数据交接人选择框(id为form_item_dataUserId)...
+2026-04-08 10:50:14,379 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_dataUserId']]")
+2026-04-08 10:50:14,379 - web_auto_test - INFO -    找到数据交接人选择框
+2026-04-08 10:50:14,379 - web_auto_test - INFO -    检查数据交接人是否已选择...
+2026-04-08 10:50:24,451 - web_auto_test - INFO -    数据交接人为空，需要选择交接人...
+2026-04-08 10:50:24,451 - web_auto_test - INFO -    点击数据交接人选择框...
+2026-04-08 10:50:25,490 - web_auto_test - INFO -    在搜索框中输入交接人名称...
+2026-04-08 10:50:27,544 - web_auto_test - INFO -    查找并选择交接人...
+2026-04-08 10:50:27,544 - web_auto_test - INFO -    查找包含'测试部门交接23'的ant-select-item...
+2026-04-08 10:50:27,568 - web_auto_test - INFO -    找到 2 个选项
+2026-04-08 10:50:27,573 - web_auto_test - INFO -    找到交接人选项: 测试部门交接23（福建金塑宝供应链有限公司、测试32、7-7）
+2026-04-08 10:50:28,619 - web_auto_test - INFO -    已选择交接人: 测试部门交接23
+2026-04-08 10:50:28,619 - web_auto_test - INFO - 🔍 点击确认按钮...
+2026-04-08 10:50:28,636 - web_auto_test - INFO -    找到 13 个按钮
+2026-04-08 10:50:28,644 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:50:28,662 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:50:28,677 - web_auto_test - INFO -    按钮: text='添加部门'
+2026-04-08 10:50:28,702 - web_auto_test - INFO -    按钮: text='查 询'
+2026-04-08 10:50:28,730 - web_auto_test - INFO -    按钮: text='重 置'
+2026-04-08 10:50:28,764 - web_auto_test - INFO -    按钮: text='设置负责人'
+2026-04-08 10:50:28,784 - web_auto_test - INFO -    按钮: text='添加成员'
+2026-04-08 10:50:28,791 - web_auto_test - INFO -    按钮: text='邀请新成员'
+2026-04-08 10:50:28,822 - web_auto_test - INFO -    按钮: text='编辑'
+2026-04-08 10:50:28,858 - web_auto_test - INFO -    按钮: text='变更部门'
+2026-04-08 10:50:28,924 - web_auto_test - INFO -    按钮: text=''
+2026-04-08 10:50:29,033 - web_auto_test - INFO -    按钮: text='取 消'
+2026-04-08 10:50:29,132 - web_auto_test - INFO -    按钮: text='确 定'
+2026-04-08 10:50:29,159 - web_auto_test - INFO -    已点击确认按钮，等待成员移除完成...
+2026-04-08 10:50:44,160 - web_auto_test - INFO -    检查成员列表是否为空...
+2026-04-08 10:50:44,160 - web_auto_test - INFO - 🔍 检查成员列表是否为空...
+2026-04-08 10:50:54,731 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//tr[contains(@class, 'ant-table-row') and not(contains(@class, 'ant-table-measure-row'))]")
+2026-04-08 10:50:55,289 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\elements_not_found_xpath_//tr[contains(@class, 'ant-table-row') and not(con_20260408_105054.png
+2026-04-08 10:50:55,290 - web_auto_test - INFO -    未找到成员数据行（这是正常的，说明列表为空）
+2026-04-08 10:50:55,290 - web_auto_test - INFO -    成员数据行数: 0, 是否为空: True
+2026-04-08 10:50:55,290 - web_auto_test - INFO - ✅ 已成功移除全部成员，测试环境已恢复
+2026-04-08 10:50:57,636 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 10:50:58,348 - web_auto_test - INFO - ==================================================
+2026-04-08 10:50:58,348 - web_auto_test - INFO - 测试函数结束
+2026-04-08 10:50:58,348 - web_auto_test - INFO - ==================================================

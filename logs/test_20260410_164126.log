@@ -1,0 +1,5 @@
+2026-04-10 16:41:26,038 - web_auto_test - ERROR - 读取配置文件失败: while scanning a double-quoted scalar
+  in "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\utils\../config/config.yaml", line 216, column 35
+expected escape sequence of 8 hexadecimal numbers, but found 's'
+  in "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\utils\../config/config.yaml", line 216, column 40
+2026-04-10 16:41:26,282 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本

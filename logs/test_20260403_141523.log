@@ -1,0 +1,155 @@
+2026-04-03 14:15:23,300 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 14:15:23,410 - web_auto_test - INFO - ============================================================
+2026-04-03 14:15:23,410 - web_auto_test - INFO - 测试环境：staging
+2026-04-03 14:15:23,410 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-03 14:15:23,410 - web_auto_test - INFO - ============================================================
+2026-04-03 14:15:23,623 - web_auto_test - INFO - ==================================================
+2026-04-03 14:15:23,625 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-03 14:15:23,625 - web_auto_test - INFO - ==================================================
+2026-04-03 14:15:24,325 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-03 14:15:24,325 - web_auto_test - INFO - 无头模式: False
+2026-04-03 14:15:24,326 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-03 14:15:24,326 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-03 14:15:25,726 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: c9be06b310c8e7e0b06192180c277149
+2026-04-03 14:15:25,762 - web_auto_test - INFO - 浏览器已最大化
+2026-04-03 14:15:25,764 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-03 14:15:25,765 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-03 14:15:25,765 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-03 14:15:25,765 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-03 14:15:25,765 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-03 14:15:25,766 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-03 14:15:33,776 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-03 14:15:44,326 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 14:15:44,589 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260403_141544.png
+2026-04-03 14:15:44,652 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-03 14:15:44,665 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-03 14:15:44,670 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-03 14:15:44,763 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-03 14:15:44,764 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-03 14:15:44,772 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-03 14:15:44,835 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-03 14:15:44,836 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-03 14:15:44,836 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-03 14:15:44,849 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-03 14:15:44,854 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-03 14:15:44,892 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-03 14:15:44,946 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-03 14:15:46,947 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-03 14:15:57,515 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-03 14:15:57,524 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 14:15:57,529 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 14:15:57,529 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-03 14:15:58,530 - web_auto_test - INFO - ✅ 登录成功
+2026-04-03 14:15:58,530 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-03 14:15:58,581 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-03 14:15:58,581 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-03 14:16:01,616 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 14:16:01,619 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-03 14:16:01,620 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-03 14:16:01,620 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-03 14:16:03,622 - web_auto_test - INFO - ============================================================
+2026-04-03 14:16:03,623 - web_auto_test - INFO - 开始测试：企业联系人 - 是否默认单选互斥验证
+2026-04-03 14:16:03,623 - web_auto_test - INFO - ============================================================
+2026-04-03 14:16:03,623 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-03 14:16:04,901 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-03 14:16:07,402 - web_auto_test - INFO - 点击【人工建档】选项
+2026-04-03 14:16:07,465 - web_auto_test - INFO - ✅ 点击人工建档成功
+2026-04-03 14:16:09,466 - web_auto_test - INFO - 📌 点击第1次新增按钮
+2026-04-03 14:16:09,466 - web_auto_test - INFO - 🔍 点击企业联系人下的新增按钮...
+2026-04-03 14:16:09,532 - web_auto_test - INFO - ✅ 点击企业联系人下的新增按钮成功
+2026-04-03 14:16:10,534 - web_auto_test - INFO - 📌 点击第2次新增按钮
+2026-04-03 14:16:10,534 - web_auto_test - INFO - 🔍 点击企业联系人下的新增按钮...
+2026-04-03 14:16:11,583 - web_auto_test - WARNING - ⚠️ 点击企业联系人下的新增按钮失败: Message: element click intercepted: Element <button data-v-86ea7354="" class="css-1s5lla0 ant-btn ant-btn-link text-#1063FF hover:text-#1063FF!" type="button">...</button> is not clickable at point (310, 901). Other element would receive the click: <div class="sticky bottom-16px flex justify-end p-[14px_20px] bg-white rounded-10px" style="box-shadow: rgba(0, 0, 0, 0.06) 0px -3px 6px 1px;">...</div>
+  (Session info: chrome=146.0.7680.167)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7aa2e29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff7aa00a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff7a9d6db2d]
+	chromedriver!(No symbol) [0x7ff7a9dcf0e5]
+	chromedriver!(No symbol) [0x7ff7a9dcc7fa]
+	chromedriver!(No symbol) [0x7ff7a9dc9685]
+	chromedriver!(No symbol) [0x7ff7a9dc8537]
+	chromedriver!(No symbol) [0x7ff7a9dbb186]
+	chromedriver!(No symbol) [0x7ff7a9deff8a]
+	chromedriver!(No symbol) [0x7ff7a9dbaa06]
+	chromedriver!(No symbol) [0x7ff7a9e13b9b]
+	chromedriver!(No symbol) [0x7ff7a9db9298]
+	chromedriver!(No symbol) [0x7ff7a9dba183]
+	chromedriver!GetHandleVerifier [0x7ff7aa30de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff7aa308588+313348]
+	chromedriver!GetHandleVerifier [0x7ff7aa329d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff7aa026785+31545]
+	chromedriver!GetHandleVerifier [0x7ff7aa02facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff7aa013634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff7aa0137e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff7a9ff7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-03 14:16:11,585 - web_auto_test - INFO - 📌 点击联系人1的是否默认开关
+2026-04-03 14:16:11,585 - web_auto_test - INFO - 🔍 点击联系人 0 的默认开关...
+2026-04-03 14:16:11,596 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@id, 'contactList_0_defaultFlag')]")
+2026-04-03 14:16:11,596 - web_auto_test - INFO - ✅ 找到联系人 0 的默认开关
+2026-04-03 14:16:12,624 - web_auto_test - INFO - ✅ 点击联系人 0 的默认开关成功
+2026-04-03 14:16:12,631 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//button[contains(@id, 'contactList_0_defaultFlag')]")
+2026-04-03 14:16:12,631 - web_auto_test - INFO - ✅ 找到联系人 0 的默认开关
+2026-04-03 14:16:12,639 - web_auto_test - INFO - 联系人 0 的默认开关状态: True (aria-checked: 1)
+2026-04-03 14:16:12,639 - web_auto_test - INFO - ✅ 联系人1的默认开关已开启
+2026-04-03 14:16:12,639 - web_auto_test - INFO - 📌 点击联系人2的是否默认开关
+2026-04-03 14:16:12,639 - web_auto_test - INFO - 🔍 点击联系人 1 的默认开关...
+2026-04-03 14:16:23,176 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//button[contains(@id, 'contactList_1_defaultFlag')]")
+2026-04-03 14:16:23,247 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//button[contains(@id, 'contactList_1_defaultFlag'_20260403_141623.png
+2026-04-03 14:16:23,247 - web_auto_test - WARNING - ⚠️ 未找到联系人 1 的默认开关: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7aa2e29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff7aa00a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff7a9d6db2d]
+	chromedriver!(No symbol) [0x7ff7a9dc6b9e]
+	chromedriver!(No symbol) [0x7ff7a9dc6eac]
+	chromedriver!(No symbol) [0x7ff7a9e16fe7]
+	chromedriver!(No symbol) [0x7ff7a9e13b9b]
+	chromedriver!(No symbol) [0x7ff7a9db9298]
+	chromedriver!(No symbol) [0x7ff7a9dba183]
+	chromedriver!GetHandleVerifier [0x7ff7aa30de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff7aa308588+313348]
+	chromedriver!GetHandleVerifier [0x7ff7aa329d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff7aa026785+31545]
+	chromedriver!GetHandleVerifier [0x7ff7aa02facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff7aa013634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff7aa0137e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff7a9ff7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-03 14:16:33,760 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//button[contains(@id, 'contactList_1_defaultFlag')]")
+2026-04-03 14:16:33,828 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//button[contains(@id, 'contactList_1_defaultFlag'_20260403_141633.png
+2026-04-03 14:16:33,828 - web_auto_test - WARNING - ⚠️ 未找到联系人 1 的默认开关: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7aa2e29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff7aa00a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff7a9d6db2d]
+	chromedriver!(No symbol) [0x7ff7a9dc6b9e]
+	chromedriver!(No symbol) [0x7ff7a9dc6eac]
+	chromedriver!(No symbol) [0x7ff7a9e16fe7]
+	chromedriver!(No symbol) [0x7ff7a9e13b9b]
+	chromedriver!(No symbol) [0x7ff7a9db9298]
+	chromedriver!(No symbol) [0x7ff7a9dba183]
+	chromedriver!GetHandleVerifier [0x7ff7aa30de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff7aa308588+313348]
+	chromedriver!GetHandleVerifier [0x7ff7aa329d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff7aa026785+31545]
+	chromedriver!GetHandleVerifier [0x7ff7aa02facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff7aa013634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff7aa0137e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff7a9ff7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-03 14:16:33,896 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\contact_person_default_radio_exclusive_failure_20260403_141633.png
+2026-04-03 14:16:33,896 - web_auto_test - ERROR - ❌ 用例9测试失败：联系人2的默认开关应该开启
+assert False
+2026-04-03 14:16:33,970 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-03 14:16:36,392 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-03 14:16:37,082 - web_auto_test - INFO - ==================================================
+2026-04-03 14:16:37,082 - web_auto_test - INFO - 测试函数结束
+2026-04-03 14:16:37,083 - web_auto_test - INFO - ==================================================

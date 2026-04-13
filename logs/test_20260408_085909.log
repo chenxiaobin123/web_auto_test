@@ -1,0 +1,594 @@
+2026-04-08 08:59:09,657 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 08:59:09,764 - web_auto_test - INFO - ============================================================
+2026-04-08 08:59:09,764 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 08:59:09,765 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 08:59:09,765 - web_auto_test - INFO - ============================================================
+2026-04-08 08:59:09,977 - web_auto_test - INFO - ==================================================
+2026-04-08 08:59:09,978 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 08:59:09,978 - web_auto_test - INFO - ==================================================
+2026-04-08 08:59:10,684 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 08:59:10,684 - web_auto_test - INFO - 无头模式: False
+2026-04-08 08:59:10,684 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 08:59:10,685 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 08:59:12,175 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: a20903c9501b89ca92e2f1b069a39f11
+2026-04-08 08:59:12,210 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 08:59:12,211 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 08:59:12,211 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 08:59:12,212 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 08:59:12,232 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-08 08:59:12,232 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-08 08:59:12,258 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 08:59:12,258 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-08 08:59:21,468 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-08 08:59:32,009 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 08:59:32,227 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_085932.png
+2026-04-08 08:59:32,295 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 08:59:32,308 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 08:59:32,314 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 08:59:32,414 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 08:59:32,415 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 08:59:32,421 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 08:59:32,487 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 08:59:32,487 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 08:59:32,487 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 08:59:32,499 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 08:59:32,507 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 08:59:32,557 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 08:59:32,614 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 08:59:34,615 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 08:59:45,151 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 08:59:45,155 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 08:59:45,159 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 08:59:45,160 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 08:59:46,160 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 08:59:46,189 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-08 08:59:46,234 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-08 08:59:47,649 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-08 08:59:58,465 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-08 08:59:58,465 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-08 09:00:00,466 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-08 09:00:00,486 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-08 09:00:01,044 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-08 09:00:01,045 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-08 09:00:04,046 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-08 09:00:04,070 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-08 09:00:04,071 - web_auto_test - INFO - ============================================================
+2026-04-08 09:00:04,071 - web_auto_test - INFO - 开始测试：业务员必填与默认值验证
+2026-04-08 09:00:04,071 - web_auto_test - INFO - ============================================================
+2026-04-08 09:00:04,071 - web_auto_test - INFO - 🔍 开始获取业务员值...
+2026-04-08 09:00:04,081 - web_auto_test - INFO - ✅ 方法1 - 找到非空业务员值: 修改个人信息
+2026-04-08 09:00:04,081 - web_auto_test - INFO - 📊 业务员默认值: 修改个人信息
+2026-04-08 09:00:04,081 - web_auto_test - INFO - ✅ 用例1测试通过
+2026-04-08 09:00:04,081 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-08 09:00:06,349 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:00:07,054 - web_auto_test - INFO - ==================================================
+2026-04-08 09:00:07,054 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:00:07,055 - web_auto_test - INFO - ==================================================
+2026-04-08 09:00:07,057 - web_auto_test - INFO - ==================================================
+2026-04-08 09:00:07,057 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 09:00:07,057 - web_auto_test - INFO - ==================================================
+2026-04-08 09:00:07,759 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 09:00:07,759 - web_auto_test - INFO - 无头模式: False
+2026-04-08 09:00:07,760 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 09:00:07,761 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 09:00:09,257 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 89185bd540eb691187146c7bdf2b9308
+2026-04-08 09:00:09,281 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 09:00:09,282 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 09:00:09,282 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 09:00:09,283 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:00:09,303 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-08 09:00:09,303 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-08 09:00:09,322 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 09:00:09,323 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-08 09:00:19,968 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:00:30,497 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:00:30,763 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_090030.png
+2026-04-08 09:00:30,826 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 09:00:30,839 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 09:00:30,844 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 09:00:30,957 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 09:00:30,957 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 09:00:30,962 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 09:00:31,025 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 09:00:31,025 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 09:00:31,025 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 09:00:31,039 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 09:00:31,045 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 09:00:31,092 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 09:00:31,147 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 09:00:33,148 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 09:00:43,991 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 09:00:43,994 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 09:00:43,998 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:00:43,998 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 09:00:44,999 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 09:00:45,024 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-08 09:00:45,067 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-08 09:00:46,418 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-08 09:00:56,965 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-08 09:00:56,965 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-08 09:00:58,965 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-08 09:00:59,000 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-08 09:00:59,574 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-08 09:00:59,574 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-08 09:01:02,575 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-08 09:01:02,598 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-08 09:01:02,598 - web_auto_test - INFO - ============================================================
+2026-04-08 09:01:02,598 - web_auto_test - INFO - 开始测试：交易方式必填、默认值与表单切换验证
+2026-04-08 09:01:02,598 - web_auto_test - INFO - ============================================================
+2026-04-08 09:01:02,598 - web_auto_test - INFO - 🔍 开始获取交易方式值...
+2026-04-08 09:01:02,622 - web_auto_test - INFO - ✅ 找到交易方式值: 期货
+2026-04-08 09:01:02,622 - web_auto_test - INFO - ✅ 交易方式默认值为: 期货
+2026-04-08 09:01:02,622 - web_auto_test - INFO - ✅ 用例2测试通过
+2026-04-08 09:01:02,623 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-08 09:01:04,765 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:01:05,547 - web_auto_test - INFO - ==================================================
+2026-04-08 09:01:05,547 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:01:05,547 - web_auto_test - INFO - ==================================================
+2026-04-08 09:01:05,548 - web_auto_test - INFO - ==================================================
+2026-04-08 09:01:05,548 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 09:01:05,548 - web_auto_test - INFO - ==================================================
+2026-04-08 09:01:06,316 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 09:01:06,316 - web_auto_test - INFO - 无头模式: False
+2026-04-08 09:01:06,317 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 09:01:06,319 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 09:01:07,882 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 7fb568d0271e8d0dbb8fbca8d09c5874
+2026-04-08 09:01:07,909 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 09:01:07,910 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 09:01:07,910 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 09:01:07,910 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:01:07,932 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-08 09:01:07,932 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-08 09:01:07,956 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 09:01:07,956 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-08 09:01:15,338 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:01:25,845 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:01:26,090 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_090125.png
+2026-04-08 09:01:26,163 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 09:01:26,177 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 09:01:26,184 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 09:01:26,281 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 09:01:26,282 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 09:01:26,287 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 09:01:26,351 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 09:01:26,351 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 09:01:26,352 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 09:01:26,371 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 09:01:26,376 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 09:01:26,418 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 09:01:26,483 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 09:01:28,484 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 09:01:39,142 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 09:01:39,144 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 09:01:39,148 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:01:39,148 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 09:01:40,148 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 09:01:40,163 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-08 09:01:40,208 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-08 09:01:41,542 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-08 09:01:52,104 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-08 09:01:52,104 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-08 09:01:54,105 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-08 09:01:54,128 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-08 09:01:54,687 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-08 09:01:54,690 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-08 09:01:57,757 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-08 09:01:58,106 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-08 09:01:58,107 - web_auto_test - INFO - ============================================================
+2026-04-08 09:01:58,107 - web_auto_test - INFO - 开始测试：客户名称必填验证
+2026-04-08 09:01:58,107 - web_auto_test - INFO - ============================================================
+2026-04-08 09:01:58,108 - web_auto_test - INFO - ℹ️ 客户名称默认为空
+2026-04-08 09:01:58,108 - web_auto_test - INFO - 🔍 开始获取业务员值...
+2026-04-08 09:01:58,127 - web_auto_test - INFO - ✅ 方法1 - 找到非空业务员值: 修改个人信息
+2026-04-08 09:01:58,127 - web_auto_test - INFO - ℹ️ 业务员已有默认值: 修改个人信息
+2026-04-08 09:01:59,313 - web_auto_test - INFO - ✅ 选择交易方式: 期货
+2026-04-08 09:02:00,314 - web_auto_test - INFO - ✅ 已选择交易方式：期货
+2026-04-08 09:02:01,315 - web_auto_test - INFO - 🖱️ 查找并点击提交按钮...
+2026-04-08 09:02:02,330 - web_auto_test - INFO - ✅ 方式1找到提交按钮（通过ant-btn-primary类）
+2026-04-08 09:02:02,330 - web_auto_test - INFO - 🖱️ 准备点击提交按钮...
+2026-04-08 09:02:03,410 - web_auto_test - INFO - ✅ 成功使用JavaScript点击提交按钮
+2026-04-08 09:02:05,411 - web_auto_test - INFO - 🔍 提交后查找错误提示...
+2026-04-08 09:02:05,421 - web_auto_test - INFO - 找到5个错误提示元素
+2026-04-08 09:02:05,429 - web_auto_test - INFO -    错误提示: 请输入
+2026-04-08 09:02:05,431 - web_auto_test - INFO - ✅ 用例3测试通过
+2026-04-08 09:02:05,431 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-08 09:02:07,566 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:02:08,266 - web_auto_test - INFO - ==================================================
+2026-04-08 09:02:08,266 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:02:08,267 - web_auto_test - INFO - ==================================================
+2026-04-08 09:02:08,271 - web_auto_test - INFO - ==================================================
+2026-04-08 09:02:08,271 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 09:02:08,271 - web_auto_test - INFO - ==================================================
+2026-04-08 09:02:08,967 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 09:02:08,967 - web_auto_test - INFO - 无头模式: False
+2026-04-08 09:02:08,969 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 09:02:08,969 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 09:02:10,462 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 35d177900b68850df92260c2f1b2c660
+2026-04-08 09:02:10,505 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 09:02:10,506 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 09:02:10,506 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 09:02:10,506 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:02:10,526 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-08 09:02:10,526 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-08 09:02:10,548 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 09:02:10,548 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-08 09:02:20,773 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:02:31,302 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:02:31,542 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_090231.png
+2026-04-08 09:02:31,611 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 09:02:31,623 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 09:02:31,631 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 09:02:31,732 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 09:02:31,732 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 09:02:31,742 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 09:02:31,821 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 09:02:31,822 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 09:02:31,822 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 09:02:31,840 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 09:02:31,847 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 09:02:31,892 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 09:02:31,951 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 09:02:33,953 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 09:02:44,505 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 09:02:44,509 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 09:02:44,512 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:02:44,513 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 09:02:45,514 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 09:02:45,533 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-08 09:02:45,581 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-08 09:02:46,935 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-08 09:02:57,470 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-08 09:02:57,470 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-08 09:02:59,471 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-08 09:02:59,490 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-08 09:03:00,065 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-08 09:03:00,067 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-08 09:03:03,070 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-08 09:03:03,093 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-08 09:03:03,094 - web_auto_test - INFO - ============================================================
+2026-04-08 09:03:03,094 - web_auto_test - INFO - 开始测试：期货销售吨数不为0验证
+2026-04-08 09:03:03,094 - web_auto_test - INFO - ============================================================
+2026-04-08 09:03:04,221 - web_auto_test - INFO - ✅ 选择交易方式: 期货
+2026-04-08 09:03:06,222 - web_auto_test - INFO - ⚖️ 设置销售吨数为0...
+2026-04-08 09:03:06,222 - web_auto_test - INFO - 🔍 开始设置销售吨数...
+2026-04-08 09:03:06,233 - web_auto_test - INFO - ✅ 方式1找到销售吨数输入框
+2026-04-08 09:03:06,282 - web_auto_test - INFO - ✅ 设置销售吨数: 0
+2026-04-08 09:03:07,784 - web_auto_test - INFO - 🔍 开始获取销售吨数的值...
+2026-04-08 09:03:07,796 - web_auto_test - INFO - ✅ 方式1找到销售吨数输入框
+2026-04-08 09:03:07,803 - web_auto_test - INFO - ✅ 获取销售吨数的值: 0.001
+2026-04-08 09:03:07,804 - web_auto_test - INFO - 📊 销售吨数实际值: 0.001
+2026-04-08 09:03:07,804 - web_auto_test - INFO - ✅ 销售吨数自动变为最小值: 0.001
+2026-04-08 09:03:07,804 - web_auto_test - INFO - 🔍 开始设置销售吨数...
+2026-04-08 09:03:07,814 - web_auto_test - INFO - ✅ 方式1找到销售吨数输入框
+2026-04-08 09:03:07,894 - web_auto_test - INFO - ✅ 设置销售吨数: 5
+2026-04-08 09:03:08,395 - web_auto_test - INFO - ✅ 用例4测试通过
+2026-04-08 09:03:08,395 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-08 09:03:10,507 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:03:11,234 - web_auto_test - INFO - ==================================================
+2026-04-08 09:03:11,234 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:03:11,234 - web_auto_test - INFO - ==================================================
+2026-04-08 09:03:11,235 - web_auto_test - INFO - ==================================================
+2026-04-08 09:03:11,235 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 09:03:11,235 - web_auto_test - INFO - ==================================================
+2026-04-08 09:03:11,930 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 09:03:11,931 - web_auto_test - INFO - 无头模式: False
+2026-04-08 09:03:11,933 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 09:03:11,934 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 09:03:13,431 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 427e11b44c59eb5e40142c691d3c3468
+2026-04-08 09:03:13,457 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 09:03:13,458 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 09:03:13,458 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 09:03:13,458 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:03:13,478 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-08 09:03:13,479 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-08 09:03:13,500 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 09:03:13,500 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-08 09:03:22,760 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:03:33,277 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:03:33,507 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_090333.png
+2026-04-08 09:03:33,579 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 09:03:33,594 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 09:03:33,599 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 09:03:33,711 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 09:03:33,711 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 09:03:33,717 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 09:03:33,789 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 09:03:33,790 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 09:03:33,790 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 09:03:33,808 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 09:03:33,813 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 09:03:33,860 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 09:03:33,924 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 09:03:35,925 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 09:03:46,478 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 09:03:46,481 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 09:03:46,484 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:03:46,484 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 09:03:47,486 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 09:03:47,500 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-08 09:03:47,549 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-08 09:03:48,869 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-08 09:03:59,415 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-08 09:03:59,415 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-08 09:04:01,416 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-08 09:04:01,432 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-08 09:04:02,009 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-08 09:04:02,009 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-08 09:04:05,010 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-08 09:04:05,041 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-08 09:04:05,041 - web_auto_test - INFO - ============================================================
+2026-04-08 09:04:05,041 - web_auto_test - INFO - 开始测试：期货定金设置必填、小数与金额校验验证
+2026-04-08 09:04:05,041 - web_auto_test - INFO - ============================================================
+2026-04-08 09:04:05,044 - web_auto_test - INFO - 🔍 JavaScript监听结果: 开始监听toast
+2026-04-08 09:04:05,046 - web_auto_test - INFO - 🔍 开始获取交易方式值...
+2026-04-08 09:04:05,067 - web_auto_test - INFO - ✅ 找到交易方式值: 期货
+2026-04-08 09:04:05,067 - web_auto_test - INFO - 📊 当前交易方式: 期货
+2026-04-08 09:04:05,067 - web_auto_test - INFO - ⚖️ 设置销售吨数为: 1
+2026-04-08 09:04:05,067 - web_auto_test - INFO - 🔍 开始设置销售吨数...
+2026-04-08 09:04:05,077 - web_auto_test - INFO - ✅ 方式1找到销售吨数输入框
+2026-04-08 09:04:05,128 - web_auto_test - INFO - ✅ 设置销售吨数: 1
+2026-04-08 09:04:06,630 - web_auto_test - INFO - 💰 设置单价为: 10000
+2026-04-08 09:04:06,630 - web_auto_test - INFO - 🔍 开始设置单价...
+2026-04-08 09:04:06,645 - web_auto_test - INFO - ✅ 方式1找到单价输入框
+2026-04-08 09:04:06,709 - web_auto_test - INFO - ✅ 设置单价: 10000
+2026-04-08 09:04:08,211 - web_auto_test - INFO - 🧹 清空定金字段...
+2026-04-08 09:04:08,211 - web_auto_test - INFO - 🔍 开始清空定金字段...
+2026-04-08 09:04:08,221 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:04:08,261 - web_auto_test - INFO - ✅ 清空定金字段成功
+2026-04-08 09:04:09,762 - web_auto_test - INFO - 🖱️ 点击页面空白处触发验证...
+2026-04-08 09:04:10,799 - web_auto_test - INFO - 🔍 开始检查错误消息: 请输入
+2026-04-08 09:04:12,799 - web_auto_test - INFO -    检查弹窗错误...
+2026-04-08 09:04:22,806 - web_auto_test - INFO -    找到 0 个弹窗错误元素
+2026-04-08 09:04:22,806 - web_auto_test - INFO -    检查表单验证错误...
+2026-04-08 09:04:32,821 - web_auto_test - INFO -    找到 0 个表单验证错误元素
+2026-04-08 09:04:32,821 - web_auto_test - INFO -    检查页面源码...
+2026-04-08 09:04:32,857 - web_auto_test - INFO - ✅ 在页面源码中找到错误提示: 请输入
+2026-04-08 09:04:32,857 - web_auto_test - INFO - ✅ 页面错误检查: 通过
+2026-04-08 09:04:32,857 - web_auto_test - INFO - 🔢 输入3位小数: 1000.123
+2026-04-08 09:04:32,857 - web_auto_test - INFO - 🔍 开始设置定金金额: 1000.123...
+2026-04-08 09:04:32,872 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:04:33,378 - web_auto_test - INFO - 🔍 前置处理：确保页面上没有其他弹窗...
+2026-04-08 09:04:35,463 - web_auto_test - INFO - ✅ 正常点击获取焦点
+2026-04-08 09:04:35,559 - web_auto_test - INFO - 🔍 验证定金金额是否设置成功...
+2026-04-08 09:04:36,580 - web_auto_test - INFO - ✅ 定金金额设置成功: 1000.12 (系统可能自动调整了超出限制的值)
+2026-04-08 09:04:39,081 - web_auto_test - INFO - 🔍 开始获取定金金额的值...
+2026-04-08 09:04:39,100 - web_auto_test - INFO - ✅ 方式1：使用预定义定位器找到定金输入框
+2026-04-08 09:04:39,606 - web_auto_test - INFO - ✅ 通过JavaScript获取定金金额的值: 1000.12
+2026-04-08 09:04:39,607 - web_auto_test - INFO - ✅ 成功获取定金金额的值: '1000.12'
+2026-04-08 09:04:39,607 - web_auto_test - INFO - 📊 定金实际值: 1000.12
+2026-04-08 09:04:39,607 - web_auto_test - INFO - 
+========================================
+2026-04-08 09:04:39,607 - web_auto_test - INFO - 💳 开始验证定金金额超限
+2026-04-08 09:04:39,607 - web_auto_test - INFO - ========================================
+2026-04-08 09:04:39,607 - web_auto_test - INFO - 
+🧪 测试: 8001 (刚好超过80%)
+2026-04-08 09:04:39,607 - web_auto_test - INFO - 🔍 开始设置定金金额: 8001...
+2026-04-08 09:04:39,619 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:04:40,128 - web_auto_test - INFO - 🔍 前置处理：确保页面上没有其他弹窗...
+2026-04-08 09:04:42,204 - web_auto_test - INFO - ✅ 正常点击获取焦点
+2026-04-08 09:04:42,295 - web_auto_test - INFO - 🔍 验证定金金额是否设置成功...
+2026-04-08 09:04:43,310 - web_auto_test - INFO - ✅ 定金金额设置成功: 8000.00 (系统可能自动调整了超出限制的值)
+2026-04-08 09:04:44,812 - web_auto_test - INFO - 🖱️ 点击空白处并立即捕获toast...
+2026-04-08 09:04:44,844 - web_auto_test - INFO - ⚡ 立即捕获toast消息，等待时间: 2秒
+2026-04-08 09:04:44,863 - web_auto_test - INFO - ⚡ 捕获到toast: 定金比例最大不可超过80%！
+2026-04-08 09:04:45,061 - web_auto_test - INFO - 📸 Toast截图已保存: screenshots\deposit_8001_toast_0_20260408_090444.png
+2026-04-08 09:04:45,191 - web_auto_test - INFO - 📸 全页面截图已保存: screenshots\deposit_8001_full_20260408_090444.png
+2026-04-08 09:04:45,191 - web_auto_test - INFO - 🔍 开始获取定金金额的值...
+2026-04-08 09:04:45,202 - web_auto_test - INFO - ✅ 方式1：使用预定义定位器找到定金输入框
+2026-04-08 09:04:45,707 - web_auto_test - INFO - ✅ 通过JavaScript获取定金金额的值: 8000.00
+2026-04-08 09:04:45,707 - web_auto_test - INFO - ✅ 成功获取定金金额的值: '8000.00'
+2026-04-08 09:04:45,708 - web_auto_test - INFO - 📊 调整后值: 8000.00
+2026-04-08 09:04:45,708 - web_auto_test - INFO - ✅ 正确触发toast: 定金比例最大不可超过80%！
+2026-04-08 09:04:45,708 - web_auto_test - INFO - 
+🧪 测试: 8500 (超过85%)
+2026-04-08 09:04:45,708 - web_auto_test - INFO - 🔍 开始设置定金金额: 8500...
+2026-04-08 09:04:45,715 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:04:46,231 - web_auto_test - INFO - 🔍 前置处理：确保页面上没有其他弹窗...
+2026-04-08 09:04:48,324 - web_auto_test - INFO - ✅ 正常点击获取焦点
+2026-04-08 09:04:48,439 - web_auto_test - INFO - 🔍 验证定金金额是否设置成功...
+2026-04-08 09:04:49,454 - web_auto_test - INFO - ✅ 定金金额设置成功: 8000.00 (系统可能自动调整了超出限制的值)
+2026-04-08 09:04:50,955 - web_auto_test - INFO - 🖱️ 点击空白处并立即捕获toast...
+2026-04-08 09:04:50,991 - web_auto_test - INFO - ⚡ 立即捕获toast消息，等待时间: 2秒
+2026-04-08 09:04:51,007 - web_auto_test - INFO - ⚡ 捕获到toast: 定金比例最大不可超过80%！
+2026-04-08 09:04:51,211 - web_auto_test - INFO - 📸 Toast截图已保存: screenshots\deposit_8500_toast_0_20260408_090451.png
+2026-04-08 09:04:51,324 - web_auto_test - INFO - 📸 全页面截图已保存: screenshots\deposit_8500_full_20260408_090451.png
+2026-04-08 09:04:51,324 - web_auto_test - INFO - 🔍 开始获取定金金额的值...
+2026-04-08 09:04:51,332 - web_auto_test - INFO - ✅ 方式1：使用预定义定位器找到定金输入框
+2026-04-08 09:04:51,843 - web_auto_test - INFO - ✅ 通过JavaScript获取定金金额的值: 8000.00
+2026-04-08 09:04:51,843 - web_auto_test - INFO - ✅ 成功获取定金金额的值: '8000.00'
+2026-04-08 09:04:51,843 - web_auto_test - INFO - 📊 调整后值: 8000.00
+2026-04-08 09:04:51,843 - web_auto_test - INFO - ✅ 正确触发toast: 定金比例最大不可超过80%！
+2026-04-08 09:04:51,843 - web_auto_test - INFO - 
+🧪 测试: 9000 (超过90%)
+2026-04-08 09:04:51,843 - web_auto_test - INFO - 🔍 开始设置定金金额: 9000...
+2026-04-08 09:04:51,853 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:04:52,357 - web_auto_test - INFO - 🔍 前置处理：确保页面上没有其他弹窗...
+2026-04-08 09:04:54,431 - web_auto_test - INFO - ✅ 正常点击获取焦点
+2026-04-08 09:04:54,528 - web_auto_test - INFO - 🔍 验证定金金额是否设置成功...
+2026-04-08 09:04:55,544 - web_auto_test - INFO - ✅ 定金金额设置成功: 8000.00 (系统可能自动调整了超出限制的值)
+2026-04-08 09:04:57,045 - web_auto_test - INFO - 🖱️ 点击空白处并立即捕获toast...
+2026-04-08 09:04:57,080 - web_auto_test - INFO - ⚡ 立即捕获toast消息，等待时间: 2秒
+2026-04-08 09:04:57,096 - web_auto_test - INFO - ⚡ 捕获到toast: 定金比例最大不可超过80%！
+2026-04-08 09:04:57,309 - web_auto_test - INFO - 📸 Toast截图已保存: screenshots\deposit_9000_toast_0_20260408_090457.png
+2026-04-08 09:04:57,447 - web_auto_test - INFO - 📸 全页面截图已保存: screenshots\deposit_9000_full_20260408_090457.png
+2026-04-08 09:04:57,447 - web_auto_test - INFO - 🔍 开始获取定金金额的值...
+2026-04-08 09:04:57,477 - web_auto_test - INFO - ✅ 方式1：使用预定义定位器找到定金输入框
+2026-04-08 09:04:58,760 - web_auto_test - INFO - ✅ 通过JavaScript获取定金金额的值: 8000.00
+2026-04-08 09:04:58,767 - web_auto_test - INFO - ✅ 成功获取定金金额的值: '8000.00'
+2026-04-08 09:04:58,770 - web_auto_test - INFO - 📊 调整后值: 8000.00
+2026-04-08 09:04:58,770 - web_auto_test - INFO - ✅ 正确触发toast: 定金比例最大不可超过80%！
+2026-04-08 09:04:58,770 - web_auto_test - INFO - 
+🧪 测试: 8000 (刚好80%)
+2026-04-08 09:04:58,770 - web_auto_test - INFO - 🔍 开始设置定金金额: 8000...
+2026-04-08 09:04:59,111 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:04:59,634 - web_auto_test - INFO - 🔍 前置处理：确保页面上没有其他弹窗...
+2026-04-08 09:05:01,749 - web_auto_test - INFO - ✅ 正常点击获取焦点
+2026-04-08 09:05:01,847 - web_auto_test - INFO - 🔍 验证定金金额是否设置成功...
+2026-04-08 09:05:02,862 - web_auto_test - INFO - ✅ 定金金额设置成功: 8000.00 (系统可能自动调整了超出限制的值)
+2026-04-08 09:05:04,364 - web_auto_test - INFO - 🖱️ 点击空白处并立即捕获toast...
+2026-04-08 09:05:04,396 - web_auto_test - INFO - ⚡ 立即捕获toast消息，等待时间: 2秒
+2026-04-08 09:06:14,595 - web_auto_test - INFO - 🔍 开始获取定金金额的值...
+2026-04-08 09:06:14,609 - web_auto_test - INFO - ✅ 方式1：使用预定义定位器找到定金输入框
+2026-04-08 09:06:15,115 - web_auto_test - INFO - ✅ 通过JavaScript获取定金金额的值: 8000.00
+2026-04-08 09:06:15,115 - web_auto_test - INFO - ✅ 成功获取定金金额的值: '8000.00'
+2026-04-08 09:06:15,115 - web_auto_test - INFO - 📊 调整后值: 8000.00
+2026-04-08 09:06:15,115 - web_auto_test - INFO - ✅ 未触发toast（符合预期）
+2026-04-08 09:06:15,115 - web_auto_test - INFO - 
+============================================================
+2026-04-08 09:06:15,115 - web_auto_test - INFO - 📊 最终测试结果：
+2026-04-08 09:06:15,116 - web_auto_test - INFO -    定金必填验证: ✅ 通过
+2026-04-08 09:06:15,116 - web_auto_test - INFO -    小数位数验证: ✅ 通过
+2026-04-08 09:06:15,116 - web_auto_test - INFO -    金额超限验证: 4/4 通过
+2026-04-08 09:06:15,116 - web_auto_test - INFO - ✅ 用例5测试通过
+2026-04-08 09:06:15,116 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-08 09:06:17,242 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:06:17,958 - web_auto_test - INFO - ==================================================
+2026-04-08 09:06:17,958 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:06:17,958 - web_auto_test - INFO - ==================================================
+2026-04-08 09:06:17,959 - web_auto_test - INFO - ==================================================
+2026-04-08 09:06:17,959 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 09:06:17,959 - web_auto_test - INFO - ==================================================
+2026-04-08 09:06:18,669 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 09:06:18,669 - web_auto_test - INFO - 无头模式: False
+2026-04-08 09:06:18,670 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 09:06:18,670 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 09:06:20,266 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: a348ffa3d89e08605652517df400c1c7
+2026-04-08 09:06:20,290 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 09:06:20,291 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 09:06:20,291 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 09:06:20,291 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:06:20,311 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-08 09:06:20,312 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-08 09:06:20,331 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 09:06:20,332 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-08 09:06:26,884 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:06:37,416 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:06:37,707 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_090637.png
+2026-04-08 09:06:37,795 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 09:06:37,813 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 09:06:37,820 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 09:06:37,919 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 09:06:37,920 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 09:06:37,925 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 09:06:37,990 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 09:06:37,990 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 09:06:37,990 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 09:06:38,004 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 09:06:38,010 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 09:06:38,049 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 09:06:38,121 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 09:06:40,122 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 09:06:50,664 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 09:06:50,667 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 09:06:50,673 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:06:50,674 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 09:06:51,675 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 09:06:51,689 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-08 09:06:51,737 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-08 09:06:53,084 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-08 09:07:03,593 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-08 09:07:03,593 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-08 09:07:05,594 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-08 09:07:05,623 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-08 09:07:06,188 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-08 09:07:06,188 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-08 09:07:09,189 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-08 09:07:09,216 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-08 09:07:09,216 - web_auto_test - INFO - ============================================================
+2026-04-08 09:07:09,216 - web_auto_test - INFO - 开始测试：新增后仅计划记录生成验证
+2026-04-08 09:07:09,216 - web_auto_test - INFO - ============================================================
+2026-04-08 09:07:09,216 - web_auto_test - INFO - 🔍 开始获取交易方式值...
+2026-04-08 09:07:09,237 - web_auto_test - INFO - ✅ 找到交易方式值: 期货
+2026-04-08 09:07:09,238 - web_auto_test - INFO - 📊 当前交易方式: 期货
+2026-04-08 09:07:09,238 - web_auto_test - INFO - 📝 开始填写必填字段...
+2026-04-08 09:07:09,238 - web_auto_test - INFO - 🔍 开始获取业务员值...
+2026-04-08 09:07:09,245 - web_auto_test - INFO - ✅ 方法1 - 找到非空业务员值: 修改个人信息
+2026-04-08 09:07:09,245 - web_auto_test - INFO - 👤 业务员: 修改个人信息
+2026-04-08 09:07:09,246 - web_auto_test - INFO - 🏷️ 输入品类: PA12
+2026-04-08 09:07:09,316 - web_auto_test - INFO - ✅ 成功输入品类名称: PA12
+2026-04-08 09:07:10,331 - web_auto_test - INFO - ⚖️ 设置销售吨数: 1
+2026-04-08 09:07:10,331 - web_auto_test - INFO - 🔍 开始设置销售吨数...
+2026-04-08 09:07:10,346 - web_auto_test - INFO - ✅ 方式1找到销售吨数输入框
+2026-04-08 09:07:10,400 - web_auto_test - INFO - ✅ 设置销售吨数: 1
+2026-04-08 09:07:11,902 - web_auto_test - INFO - 💰 设置单价: 10000
+2026-04-08 09:07:11,902 - web_auto_test - INFO - 🔍 开始设置单价...
+2026-04-08 09:07:11,932 - web_auto_test - INFO - ✅ 方式1找到单价输入框
+2026-04-08 09:07:11,995 - web_auto_test - INFO - ✅ 设置单价: 10000
+2026-04-08 09:07:13,497 - web_auto_test - INFO - 👥 设置客户名称: 通过弹窗选择客户
+2026-04-08 09:07:13,497 - web_auto_test - INFO - 🔍 检查客户名称输入框...
+2026-04-08 09:07:13,512 - web_auto_test - INFO - ✅ 找到客户名称输入框，属性: readonly=true, value=
+2026-04-08 09:07:13,584 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\before_select_customer_20260408_090713.png
+2026-04-08 09:07:13,584 - web_auto_test - INFO -    尝试第 1/3 次选择客户...
+2026-04-08 09:07:13,585 - web_auto_test - INFO - 🔍 开始通过弹窗选择客户...
+2026-04-08 09:07:14,178 - web_auto_test - INFO - ✅ 点击客户名称选择框，打开客户选择弹窗
+2026-04-08 09:07:17,179 - web_auto_test - INFO - 🔍 开始查找客户列表行...
+2026-04-08 09:07:19,180 - web_auto_test - INFO -    第 1/3 次尝试选择客户...
+2026-04-08 09:07:19,194 - web_auto_test - INFO -    找到 10 个客户行
+2026-04-08 09:07:19,194 - web_auto_test - INFO -    ✅ 找到第一个客户行
+2026-04-08 09:07:19,196 - web_auto_test - INFO -    ✅ 点击了第一个客户行
+2026-04-08 09:07:20,218 - web_auto_test - INFO -    ✅ 点击了第一个客户的单选按钮包装器
+2026-04-08 09:07:21,230 - web_auto_test - INFO -    ✅ 单选按钮已被成功选中
+2026-04-08 09:07:21,230 - web_auto_test - INFO - 🔍 尝试关闭客户选择弹窗...
+2026-04-08 09:07:21,800 - web_auto_test - INFO -    第 1/3 次点击确认按钮
+2026-04-08 09:07:22,347 - web_auto_test - INFO -    第 2/3 次点击确认按钮
+2026-04-08 09:07:22,898 - web_auto_test - INFO -    第 3/3 次点击确认按钮
+2026-04-08 09:07:23,399 - web_auto_test - INFO - ✅ 点击确认按钮关闭弹窗
+2026-04-08 09:07:38,704 - web_auto_test - INFO - ✅ 客户选择弹窗已完全关闭
+2026-04-08 09:07:38,712 - web_auto_test - INFO -    第 1/3 次检查客户名称: ''
+2026-04-08 09:07:38,712 - web_auto_test - WARNING -    ⚠️ 第 1 次检查客户名称填充失败
+2026-04-08 09:07:38,721 - web_auto_test - INFO -    ✅ 直接使用JavaScript设置客户名称为: '测试客户'
+2026-04-08 09:07:38,725 - web_auto_test - INFO -    ✅ 设置后客户名称: '测试客户'
+2026-04-08 09:07:41,738 - web_auto_test - INFO -    设置后客户名称值: 测试客户
+2026-04-08 09:07:41,738 - web_auto_test - INFO - ✅ 客户名称设置成功
+2026-04-08 09:07:41,738 - web_auto_test - INFO - 💳 设置定金金额: 5000
+2026-04-08 09:07:41,738 - web_auto_test - INFO - 🔍 开始设置定金金额: 5000...
+2026-04-08 09:07:41,749 - web_auto_test - INFO - ✅ 方式1找到定金输入框
+2026-04-08 09:07:42,255 - web_auto_test - INFO - 🔍 前置处理：确保页面上没有其他弹窗...
+2026-04-08 09:07:45,317 - web_auto_test - WARNING - ⚠️ 正常点击失败，尝试使用JavaScript点击: Message: element click intercepted: Element <input autocomplete="off" role="spinbutton" aria-valuemin="0.01" step="1" placeholder="请输入" id="form_item_handsel" class="ant-input-number-input" value=""> is not clickable at point (465, 636). Other element would receive the click: <div tabindex="-1" class="ant-modal-wrap" role="dialog" aria-labelledby="vcDialogTitle0"></div>
+  (Session info: chrome=146.0.7680.178)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e2f0e5]
+	chromedriver!(No symbol) [0x7ff6f1e2c7fa]
+	chromedriver!(No symbol) [0x7ff6f1e29685]
+	chromedriver!(No symbol) [0x7ff6f1e28537]
+	chromedriver!(No symbol) [0x7ff6f1e1b186]
+	chromedriver!(No symbol) [0x7ff6f1e4ff8a]
+	chromedriver!(No symbol) [0x7ff6f1e1aa06]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 09:07:45,323 - web_auto_test - INFO - ✅ 使用JavaScript点击获取焦点
+2026-04-08 09:07:45,379 - web_auto_test - INFO - 🔍 验证定金金额是否设置成功...
+2026-04-08 09:07:46,395 - web_auto_test - INFO - ✅ 定金金额设置成功: 5000.00 (系统可能自动调整了超出限制的值)
+2026-04-08 09:07:47,896 - web_auto_test - INFO - 📤 开始尝试提交计划...
+2026-04-08 09:07:47,896 - web_auto_test - INFO - 📤 第 1/3 次点击提交按钮...
+2026-04-08 09:07:47,896 - web_auto_test - INFO - 🔍 开始查找并点击提交按钮...
+2026-04-08 09:07:47,897 - web_auto_test - INFO -    开始清理页面弹窗...
+2026-04-08 09:08:19,470 - web_auto_test - WARNING - 方式1查找提交按钮失败
+2026-04-08 09:08:19,476 - web_auto_test - INFO - 📋 找到5个按钮元素
+2026-04-08 09:08:19,514 - web_auto_test - INFO - ✅ 方式2找到提交按钮: 提 交
+2026-04-08 09:08:20,136 - web_auto_test - INFO - ✅ 正常点击提交按钮成功
+2026-04-08 09:08:24,138 - web_auto_test - INFO - 🔍 检查页面上的验证错误...
+2026-04-08 09:08:34,192 - web_auto_test - INFO - 📋 找到 0 个验证错误元素
+2026-04-08 09:08:34,192 - web_auto_test - INFO - 🔍 验证计划是否成功创建...
+2026-04-08 09:08:44,231 - web_auto_test - INFO - ✅ 计划创建成功，仅生成计划记录
+2026-04-08 09:08:44,231 - web_auto_test - INFO - ✅ 用例6测试完成 - 验证通过
+2026-04-08 09:08:44,232 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-08 09:08:46,353 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:08:47,070 - web_auto_test - INFO - ==================================================
+2026-04-08 09:08:47,070 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:08:47,070 - web_auto_test - INFO - ==================================================

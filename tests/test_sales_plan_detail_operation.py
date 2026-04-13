@@ -47,6 +47,7 @@ TEST_DATA = {
 # 模块级变量，用于存储测试用例2生成的计划编号
 GENERATED_PLAN_NO = None
 
+@pytest.mark.nondestructive  # 加上这个
 class TestSalesPlanDetailOperation:
     """销售计划详情页操作测试类"""
     

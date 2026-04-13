@@ -1,0 +1,70 @@
+2026-04-08 14:47:30,013 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 14:47:30,130 - web_auto_test - INFO - ============================================================
+2026-04-08 14:47:30,130 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 14:47:30,130 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 14:47:30,130 - web_auto_test - INFO - ============================================================
+2026-04-08 14:47:30,330 - web_auto_test - INFO - ==================================================
+2026-04-08 14:47:30,331 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 14:47:30,332 - web_auto_test - INFO - ==================================================
+2026-04-08 14:47:31,046 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 14:47:31,046 - web_auto_test - INFO - 无头模式: False
+2026-04-08 14:47:31,048 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 14:47:31,049 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 14:47:32,530 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: b4000b7c4100d6b2f27d0cf6490dd057
+2026-04-08 14:47:32,553 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 14:47:32,554 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 14:47:32,555 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 14:47:32,555 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 14:47:32,555 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 14:47:32,555 - web_auto_test - INFO - 🔍 验证测试配置...
+2026-04-08 14:47:32,555 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 14:47:52,980 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 14:47:53,228 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_144752.png
+2026-04-08 14:47:53,298 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 14:47:53,320 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 14:47:53,425 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 14:47:53,426 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 14:47:53,441 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 14:47:53,505 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 14:47:53,505 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 14:47:53,505 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 14:47:53,518 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 14:47:53,524 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 14:47:53,577 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 14:47:53,636 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 14:47:55,636 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 14:48:06,181 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 14:48:06,185 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 14:48:06,188 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 14:48:06,189 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 14:48:06,189 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 14:48:07,190 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 14:48:07,190 - web_auto_test - INFO - 📌 导航到销售订单管理页面
+2026-04-08 14:48:07,258 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='SalesOrderTable']")
+2026-04-08 14:48:07,259 - web_auto_test - INFO - ✅ 点击销售订单菜单（定位器：('xpath', "//li[@data-menu-id='SalesOrderTable']")）
+2026-04-08 14:48:10,370 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 14:48:10,371 - web_auto_test - INFO - ✅ 成功进入销售订单管理页面
+2026-04-08 14:48:10,371 - web_auto_test - INFO - ✅ 进入销售订单管理页面成功
+2026-04-08 14:48:10,371 - web_auto_test - INFO - ============================================================
+2026-04-08 14:48:10,371 - web_auto_test - INFO - 📝 开始测试：用例6 - 快速选择 - 商品可编辑时显示验证
+2026-04-08 14:48:10,371 - web_auto_test - INFO - ============================================================
+2026-04-08 14:48:10,371 - web_auto_test - INFO - 📌 在销售订单页面输入订单号搜索：SO232603300001
+2026-04-08 14:48:10,425 - web_auto_test - INFO - ✅ 输入订单号：SO232603300001
+2026-04-08 14:48:10,538 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 14:48:10,539 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 14:48:12,577 - web_auto_test - INFO - ✅ 搜索成功，找到订单号：SO232603300001
+2026-04-08 14:48:14,577 - web_auto_test - INFO - 📌 点击编辑按钮
+2026-04-08 14:48:14,681 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-link') and contains(@class, '!text-[#ff8500]') and .//span[text()='编辑']]")
+2026-04-08 14:48:16,699 - web_auto_test - INFO - ✅ 成功进入编辑页面
+2026-04-08 14:48:19,700 - web_auto_test - INFO - 📍 验证快速选择模块是否显示
+2026-04-08 14:48:19,717 - web_auto_test - INFO - ✅ 快速选择模块显示
+2026-04-08 14:48:19,717 - web_auto_test - INFO - 📌 点击取消按钮
+2026-04-08 14:48:19,836 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span/text()='取消编辑']")
+2026-04-08 14:48:21,838 - web_auto_test - INFO - ✅ 取消按钮点击成功
+2026-04-08 14:48:23,839 - web_auto_test - INFO - ✅ 测试用例 用例6 执行成功
+2026-04-08 14:48:23,842 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-08 14:48:23,843 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-08 14:48:26,276 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 14:48:26,986 - web_auto_test - INFO - ==================================================
+2026-04-08 14:48:26,986 - web_auto_test - INFO - 测试函数结束
+2026-04-08 14:48:26,986 - web_auto_test - INFO - ==================================================

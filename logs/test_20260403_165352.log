@@ -1,0 +1,73 @@
+2026-04-03 16:53:53,115 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 16:53:53,201 - web_auto_test - INFO - ============================================================
+2026-04-03 16:53:53,202 - web_auto_test - INFO - 测试环境：staging
+2026-04-03 16:53:53,202 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-03 16:53:53,202 - web_auto_test - INFO - ============================================================
+2026-04-03 16:53:53,373 - web_auto_test - INFO - ==================================================
+2026-04-03 16:53:53,374 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-03 16:53:53,375 - web_auto_test - INFO - ==================================================
+2026-04-03 16:53:54,063 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-03 16:53:54,064 - web_auto_test - INFO - 无头模式: False
+2026-04-03 16:53:54,068 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-03 16:53:54,068 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-03 16:53:55,741 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: b28a8310628f649a01ff30f07508131d
+2026-04-03 16:53:55,774 - web_auto_test - INFO - 浏览器已最大化
+2026-04-03 16:53:55,774 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-03 16:53:55,775 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-03 16:53:55,775 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-03 16:53:55,775 - web_auto_test - INFO - 初始化客户管理页面类
+2026-04-03 16:53:55,775 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-03 16:53:55,775 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=***
+2026-04-03 16:54:02,770 - web_auto_test - INFO - ✅ 打开登录页：https://erpdm.jinsubao.cn/user/login
+2026-04-03 16:54:13,276 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 16:54:13,526 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260403_165413.png
+2026-04-03 16:54:13,591 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-03 16:54:13,603 - web_auto_test - INFO - ✅ 切换到密码登录模式成功
+2026-04-03 16:54:13,610 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-03 16:54:13,703 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-03 16:54:13,703 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-03 16:54:13,713 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-03 16:54:13,778 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-03 16:54:13,778 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-03 16:54:13,778 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-03 16:54:13,792 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-03 16:54:13,798 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-03 16:54:13,838 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-03 16:54:13,891 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-03 16:54:15,892 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-03 16:54:26,444 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-03 16:54:26,447 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 16:54:26,451 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-03 16:54:26,451 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-03 16:54:27,452 - web_auto_test - INFO - ✅ 登录成功
+2026-04-03 16:54:27,452 - web_auto_test - INFO - 导航到客户管理列表页
+2026-04-03 16:54:27,507 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='CustomerManagementTable']")
+2026-04-03 16:54:27,507 - web_auto_test - INFO - ✅ 点击客户管理菜单（定位器：('xpath', "//li[@data-menu-id='CustomerManagementTable']")）
+2026-04-03 16:54:30,536 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-03 16:54:30,540 - web_auto_test - INFO - 当前页面URL：https://erpdm.jinsubao.cn/customer-management-table
+2026-04-03 16:54:30,542 - web_auto_test - INFO - 当前页面标题：金塑E管家 - 客户管理
+2026-04-03 16:54:30,542 - web_auto_test - INFO - ✅ 已进入客户管理列表页
+2026-04-03 16:54:32,544 - web_auto_test - INFO - ============================================================
+2026-04-03 16:54:32,544 - web_auto_test - INFO - 开始测试：客户管理 - 创建并删除客户验证
+2026-04-03 16:54:32,545 - web_auto_test - INFO - ============================================================
+2026-04-03 16:54:32,546 - web_auto_test - INFO - 鼠标移入【+ 新增客户】按钮
+2026-04-03 16:54:33,836 - web_auto_test - INFO - ✅ 鼠标移入新增客户按钮成功
+2026-04-03 16:54:36,338 - web_auto_test - INFO - 点击【人工建档】选项
+2026-04-03 16:54:36,397 - web_auto_test - INFO - ✅ 点击人工建档成功
+2026-04-03 16:54:38,398 - web_auto_test - INFO - 📌 输入企业全称: 测试企业_1775206478
+2026-04-03 16:54:38,398 - web_auto_test - INFO - 输入企业全称: 测试企业_1775206478
+2026-04-03 16:54:38,997 - web_auto_test - INFO - 实际输入值: 测试企业_1775206478
+2026-04-03 16:54:38,997 - web_auto_test - INFO - 📌 选择企业类型
+2026-04-03 16:54:38,997 - web_auto_test - INFO - 选择企业类型（索引: 0）
+2026-04-03 16:54:38,998 - web_auto_test - INFO - 点击空白处，准备选择企业类型
+2026-04-03 16:54:50,098 - web_auto_test - INFO - ✅ 找到企业类型选择框（使用定位器: ('xpath', "//div[contains(@class, 'ant-select') and .//span[contains(text(), '请选择')]]")
+2026-04-03 16:54:50,100 - web_auto_test - INFO - ✅ 点击企业类型选择框成功
+2026-04-03 16:55:01,491 - web_auto_test - ERROR - ❌ 未找到企业类型选项
+2026-04-03 16:55:17,849 - web_auto_test - ERROR - ❌ 截图保存失败: HTTPConnectionPool(host='localhost', port=54347): Max retries exceeded with url: /session/b28a8310628f649a01ff30f07508131d/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001B6B3D5FBC0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+2026-04-03 16:55:17,850 - web_auto_test - ERROR - ❌ 用例11测试失败：选择企业类型失败
+assert False
+2026-04-03 16:55:17,934 - web_auto_test - INFO - 🔄 后置清理完成
+2026-04-03 16:55:38,547 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-03 16:55:39,373 - web_auto_test - INFO - ==================================================
+2026-04-03 16:55:39,373 - web_auto_test - INFO - 测试函数结束
+2026-04-03 16:55:39,373 - web_auto_test - INFO - ==================================================

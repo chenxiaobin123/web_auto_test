@@ -54,6 +54,7 @@ ADD_PLAN_TEST_DATA = {
 
 
 # ====================== 测试类定义 ======================
+@pytest.mark.nondestructive  # 加上这个
 class TestAddPlan:
     """新增计划模块测试类"""
 

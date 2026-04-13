@@ -64,6 +64,7 @@ if not (valid_user and valid_user.get('phone') and valid_user.get('password')):
 
 
 # ===================== 测试类定义（6条核心用例） =====================
+@pytest.mark.nondestructive  # 加上这个标记，避免测试被跳过
 class TestShipAuthorization:
     """发货委托书核心测试类（包含6条端到端测试用例）"""
     driver: WebDriver

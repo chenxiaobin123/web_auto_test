@@ -1,0 +1,240 @@
+2026-04-02 08:47:02,339 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-02 08:47:02,370 - web_auto_test - INFO - ============================================================
+2026-04-02 08:47:02,371 - web_auto_test - INFO - 测试环境初始化：staging
+2026-04-02 08:47:02,371 - web_auto_test - INFO - 当前使用：预发环境
+2026-04-02 08:47:02,371 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-02 08:47:02,371 - web_auto_test - INFO - ============================================================
+2026-04-02 08:47:02,397 - web_auto_test - INFO - ==================================================
+2026-04-02 08:47:02,397 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-02 08:47:02,397 - web_auto_test - INFO - ==================================================
+2026-04-02 08:47:03,091 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-02 08:47:03,092 - web_auto_test - INFO - 无头模式: False
+2026-04-02 08:47:03,093 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-02 08:47:03,094 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-02 08:47:04,559 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: d72a4eb9612086c8b3840fb335bb732d
+2026-04-02 08:47:04,589 - web_auto_test - INFO - 浏览器已最大化
+2026-04-02 08:47:04,590 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-02 08:47:04,590 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-02 08:47:04,590 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-02 08:47:04,591 - web_auto_test - INFO - ✅ 核心配置校验通过：
+2026-04-02 08:47:04,591 - web_auto_test - INFO -   - 有效账号：18016788526
+2026-04-02 08:47:04,591 - web_auto_test - INFO -   - 无效手机号：13899990000
+2026-04-02 08:47:04,591 - web_auto_test - INFO -   - 密码错误账号：18016788526
+2026-04-02 08:47:14,327 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:47:14,330 - web_auto_test - INFO - ============================================================
+2026-04-02 08:47:14,330 - web_auto_test - INFO - 开始测试: 有效用户密码登录（核心冒烟用例）
+2026-04-02 08:47:14,330 - web_auto_test - INFO - ============================================================
+2026-04-02 08:47:24,372 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:47:24,606 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_084724.png
+2026-04-02 08:47:34,624 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:47:34,840 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_084734.png
+2026-04-02 08:47:34,911 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-02 08:47:34,927 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-02 08:47:35,033 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-02 08:47:35,033 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-02 08:47:35,041 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-02 08:47:35,115 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-02 08:47:35,116 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-02 08:47:35,116 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-02 08:47:35,136 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-02 08:47:35,142 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-02 08:47:35,189 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-02 08:47:35,244 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-02 08:47:37,250 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-02 08:47:47,275 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-02 08:47:47,278 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:47:47,278 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-02 08:47:47,282 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:47:47,282 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-02 08:47:47,282 - web_auto_test - INFO - ✅ 有效账号登录测试通过！
+2026-04-02 08:47:49,445 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: d72a4eb9612086c8b3840fb335bb732d
+2026-04-02 08:47:49,446 - web_auto_test - INFO - ==================================================
+2026-04-02 08:47:49,446 - web_auto_test - INFO - 测试函数结束
+2026-04-02 08:47:49,446 - web_auto_test - INFO - ==================================================
+2026-04-02 08:47:49,453 - web_auto_test - INFO - ==================================================
+2026-04-02 08:47:49,453 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-02 08:47:49,453 - web_auto_test - INFO - ==================================================
+2026-04-02 08:47:50,134 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-02 08:47:50,135 - web_auto_test - INFO - 无头模式: False
+2026-04-02 08:47:50,136 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-02 08:47:50,138 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-02 08:47:51,519 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: e2365534948ff494f5e68e4d6efc4a57
+2026-04-02 08:47:51,540 - web_auto_test - INFO - 浏览器已最大化
+2026-04-02 08:47:51,542 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-02 08:47:51,542 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-02 08:47:51,543 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-02 08:47:51,543 - web_auto_test - INFO - ✅ 核心配置校验通过：
+2026-04-02 08:47:51,543 - web_auto_test - INFO -   - 有效账号：18016788526
+2026-04-02 08:47:51,543 - web_auto_test - INFO -   - 无效手机号：13899990000
+2026-04-02 08:47:51,543 - web_auto_test - INFO -   - 密码错误账号：18016788526
+2026-04-02 08:47:59,109 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:47:59,113 - web_auto_test - INFO - ============================================================
+2026-04-02 08:47:59,113 - web_auto_test - INFO - 开始测试: 登录成功
+2026-04-02 08:47:59,113 - web_auto_test - INFO - ============================================================
+2026-04-02 08:47:59,270 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:48:09,305 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:48:09,541 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_084809.png
+2026-04-02 08:48:19,592 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:48:19,833 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_084819.png
+2026-04-02 08:48:19,907 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-02 08:48:19,924 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-02 08:48:20,026 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-02 08:48:20,026 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-02 08:48:20,031 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-02 08:48:20,115 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-02 08:48:20,115 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-02 08:48:20,116 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-02 08:48:20,130 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-02 08:48:20,137 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-02 08:48:20,181 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-02 08:48:20,247 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-02 08:48:22,259 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-02 08:48:32,285 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-02 08:48:32,287 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:48:32,288 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-02 08:48:32,291 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:48:32,292 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-02 08:48:32,292 - web_auto_test - INFO - ✅ 登录成功：登录后正常进入系统
+2026-04-02 08:48:34,435 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: e2365534948ff494f5e68e4d6efc4a57
+2026-04-02 08:48:34,435 - web_auto_test - INFO - ==================================================
+2026-04-02 08:48:34,435 - web_auto_test - INFO - 测试函数结束
+2026-04-02 08:48:34,436 - web_auto_test - INFO - ==================================================
+2026-04-02 08:48:34,439 - web_auto_test - INFO - ==================================================
+2026-04-02 08:48:34,440 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-02 08:48:34,440 - web_auto_test - INFO - ==================================================
+2026-04-02 08:48:35,118 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-02 08:48:35,119 - web_auto_test - INFO - 无头模式: False
+2026-04-02 08:48:35,120 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-02 08:48:35,121 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-02 08:48:36,565 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 0bb52bae04c6873b2844a780ff58fd92
+2026-04-02 08:48:36,607 - web_auto_test - INFO - 浏览器已最大化
+2026-04-02 08:48:36,609 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-02 08:48:36,609 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-02 08:48:36,609 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-02 08:48:36,609 - web_auto_test - INFO - ✅ 核心配置校验通过：
+2026-04-02 08:48:36,609 - web_auto_test - INFO -   - 有效账号：18016788526
+2026-04-02 08:48:36,609 - web_auto_test - INFO -   - 无效手机号：13899990000
+2026-04-02 08:48:36,609 - web_auto_test - INFO -   - 密码错误账号：18016788526
+2026-04-02 08:48:45,953 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:48:45,957 - web_auto_test - INFO - ============================================================
+2026-04-02 08:48:45,957 - web_auto_test - INFO - 开始测试: 手机号不存在登录失败
+2026-04-02 08:48:45,957 - web_auto_test - INFO - ============================================================
+2026-04-02 08:48:46,100 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:48:56,157 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:48:56,390 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_084856.png
+2026-04-02 08:49:06,460 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:49:06,705 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_084906.png
+2026-04-02 08:49:06,765 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-02 08:49:06,781 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-02 08:49:06,882 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 13899990000
+2026-04-02 08:49:06,882 - web_auto_test - INFO - ✅ 输入手机号: 13899990000
+2026-04-02 08:49:06,888 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-02 08:49:06,944 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: 123456
+2026-04-02 08:49:06,945 - web_auto_test - INFO - ✅ 输入密码: ******
+2026-04-02 08:49:06,945 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-02 08:49:06,956 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-02 08:49:06,962 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-02 08:49:07,006 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-02 08:49:22,058 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='app']/div/div/div/div[1]/div[2]/div[1]/div[2]/div/div/div/div[3]/form/div[2]/div/button")
+2026-04-02 08:49:22,062 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-02 08:49:24,067 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-02 08:49:34,128 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-02 08:49:34,131 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:49:44,157 - web_auto_test - INFO - ✅ 手机号不存在登录失败：登录失败拦截成功（未进入工作台）
+2026-04-02 08:49:46,374 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 0bb52bae04c6873b2844a780ff58fd92
+2026-04-02 08:49:46,374 - web_auto_test - INFO - ==================================================
+2026-04-02 08:49:46,374 - web_auto_test - INFO - 测试函数结束
+2026-04-02 08:49:46,375 - web_auto_test - INFO - ==================================================
+2026-04-02 08:49:46,377 - web_auto_test - INFO - ==================================================
+2026-04-02 08:49:46,378 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-02 08:49:46,378 - web_auto_test - INFO - ==================================================
+2026-04-02 08:49:47,085 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-02 08:49:47,086 - web_auto_test - INFO - 无头模式: False
+2026-04-02 08:49:47,086 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-02 08:49:47,087 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-02 08:49:48,582 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 9c586348751fa3d807440181f9247723
+2026-04-02 08:49:48,607 - web_auto_test - INFO - 浏览器已最大化
+2026-04-02 08:49:48,608 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-02 08:49:48,608 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-02 08:49:48,609 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-02 08:49:48,609 - web_auto_test - INFO - ✅ 核心配置校验通过：
+2026-04-02 08:49:48,609 - web_auto_test - INFO -   - 有效账号：18016788526
+2026-04-02 08:49:48,610 - web_auto_test - INFO -   - 无效手机号：13899990000
+2026-04-02 08:49:48,610 - web_auto_test - INFO -   - 密码错误账号：18016788526
+2026-04-02 08:49:54,561 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:49:54,564 - web_auto_test - INFO - ============================================================
+2026-04-02 08:49:54,564 - web_auto_test - INFO - 开始测试: 密码错误登录失败
+2026-04-02 08:49:54,564 - web_auto_test - INFO - ============================================================
+2026-04-02 08:49:54,703 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:50:04,706 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:50:04,953 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_085004.png
+2026-04-02 08:50:14,986 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:50:15,236 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_085014.png
+2026-04-02 08:50:15,305 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-02 08:50:15,322 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-02 08:50:15,422 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-02 08:50:15,422 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-02 08:50:15,430 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-02 08:50:15,503 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: wrong123456
+2026-04-02 08:50:15,503 - web_auto_test - INFO - ✅ 输入密码: ***********
+2026-04-02 08:50:15,503 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-02 08:50:15,512 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-02 08:50:15,519 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-02 08:50:15,559 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-02 08:50:15,613 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-02 08:50:17,628 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-02 08:50:27,677 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-02 08:50:27,679 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:50:37,739 - web_auto_test - INFO - ✅ 密码错误登录失败：登录失败拦截成功（未进入工作台）
+2026-04-02 08:50:39,906 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 9c586348751fa3d807440181f9247723
+2026-04-02 08:50:39,906 - web_auto_test - INFO - ==================================================
+2026-04-02 08:50:39,907 - web_auto_test - INFO - 测试函数结束
+2026-04-02 08:50:39,908 - web_auto_test - INFO - ==================================================
+2026-04-02 08:50:39,913 - web_auto_test - INFO - ==================================================
+2026-04-02 08:50:39,914 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-02 08:50:39,914 - web_auto_test - INFO - ==================================================
+2026-04-02 08:50:40,603 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-02 08:50:40,603 - web_auto_test - INFO - 无头模式: False
+2026-04-02 08:50:40,605 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-02 08:50:40,606 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-02 08:50:41,982 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 534399c454c1de67ea937f6255a55614
+2026-04-02 08:50:42,011 - web_auto_test - INFO - 浏览器已最大化
+2026-04-02 08:50:42,012 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-02 08:50:42,013 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-02 08:50:42,013 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-02 08:50:42,013 - web_auto_test - INFO - ✅ 核心配置校验通过：
+2026-04-02 08:50:42,013 - web_auto_test - INFO -   - 有效账号：18016788526
+2026-04-02 08:50:42,013 - web_auto_test - INFO -   - 无效手机号：13899990000
+2026-04-02 08:50:42,013 - web_auto_test - INFO -   - 密码错误账号：18016788526
+2026-04-02 08:50:50,885 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:50:50,888 - web_auto_test - INFO - ============================================================
+2026-04-02 08:50:50,888 - web_auto_test - INFO - 开始测试: 无签章权限账号登录成功
+2026-04-02 08:50:50,888 - web_auto_test - INFO - ============================================================
+2026-04-02 08:50:51,025 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:51:01,064 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:51:01,305 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_085101.png
+2026-04-02 08:51:11,348 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:51:11,590 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260402_085111.png
+2026-04-02 08:51:11,661 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-02 08:51:11,684 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-02 08:51:11,782 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788533
+2026-04-02 08:51:11,783 - web_auto_test - INFO - ✅ 输入手机号: 18016788533
+2026-04-02 08:51:11,788 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-02 08:51:11,874 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-02 08:51:11,874 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-02 08:51:11,874 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-02 08:51:11,887 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-02 08:51:11,895 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-02 08:51:11,936 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-02 08:51:12,031 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-02 08:51:14,039 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-02 08:51:24,095 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-02 08:51:24,098 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-02 08:51:24,098 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-02 08:51:24,102 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-02 08:51:24,102 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-02 08:51:24,103 - web_auto_test - INFO - ✅ 无签章权限账号登录成功：登录后正常进入系统
+2026-04-02 08:51:26,282 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 534399c454c1de67ea937f6255a55614
+2026-04-02 08:51:26,283 - web_auto_test - INFO - ==================================================
+2026-04-02 08:51:26,283 - web_auto_test - INFO - 测试函数结束
+2026-04-02 08:51:26,284 - web_auto_test - INFO - ==================================================

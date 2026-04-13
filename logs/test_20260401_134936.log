@@ -1,0 +1,244 @@
+2026-04-01 13:49:36,521 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-04-01 13:49:36,525 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='all', env='production', browser='chrome', headless=False, test_file=None, no_email=False)
+2026-04-01 13:49:36,525 - web_auto_test - INFO - 测试环境: production
+2026-04-01 13:49:36,526 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-01 13:49:36,526 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-01 13:49:36,526 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-01 13:49:36,526 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-01 13:49:36,526 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-01 13:49:36,527 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-01 13:49:36,527 - web_auto_test - INFO - 📢 选择模式: 运行所有测试
+2026-04-01 13:49:36,527 - web_auto_test - INFO - ============================================================
+2026-04-01 13:49:36,527 - web_auto_test - INFO - 🚀 开始执行所有测试
+2026-04-01 13:49:36,527 - web_auto_test - INFO - 测试环境: production, 浏览器: chrome, 无头模式: False
+2026-04-01 13:49:36,527 - web_auto_test - INFO - ============================================================
+2026-04-01 13:49:36,527 - web_auto_test - INFO - 📝 执行命令: pytest C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests --browser=chrome --env=production --alluredir=C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -v -s --tb=short
+2026-04-01 13:49:37,160 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-01 13:49:37,249 - web_auto_test - INFO - ============================================================
+2026-04-01 13:49:37,249 - web_auto_test - INFO - 测试环境初始化：production
+2026-04-01 13:49:37,249 - web_auto_test - INFO - 当前使用：正式环境
+2026-04-01 13:49:37,249 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-01 13:49:37,249 - web_auto_test - INFO - ============================================================
+2026-04-01 13:49:37,831 - web_auto_test - INFO - ==================================================
+2026-04-01 13:49:37,831 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 13:49:37,832 - web_auto_test - INFO - ==================================================
+2026-04-01 13:49:38,515 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 13:49:38,516 - web_auto_test - INFO - 无头模式: False
+2026-04-01 13:49:38,517 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 13:49:38,518 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 13:49:39,919 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 533ead9424c175f981c462ec8e84c08a
+2026-04-01 13:49:39,955 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 13:49:39,956 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 13:49:39,957 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 13:49:39,957 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-01 13:49:39,977 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-01 13:49:39,977 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-01 13:49:40,006 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 13:49:40,007 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-01 13:49:40,966 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-01 13:49:51,516 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:49:51,763 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260401_134951.png
+2026-04-01 13:49:51,829 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 13:49:51,842 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-01 13:49:51,848 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 13:49:51,943 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-01 13:49:51,944 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-01 13:49:51,952 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-01 13:49:52,015 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-01 13:49:52,016 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-01 13:49:52,016 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-01 13:49:52,029 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-01 13:49:52,034 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-01 13:49:52,079 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-01 13:49:52,138 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-01 13:49:54,138 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-01 13:49:54,156 - web_auto_test - INFO - ✅ 检测到多企业选择弹窗
+2026-04-01 13:49:54,199 - web_auto_test - INFO - ✅ 已选择第一个企业
+2026-04-01 13:49:56,205 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-01 13:49:57,655 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:49:57,655 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-01 13:49:58,656 - web_auto_test - INFO - ✅ 登录成功
+2026-04-01 13:49:58,675 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-01 13:49:58,767 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-01 13:49:59,583 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-01 13:50:10,113 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-01 13:50:10,113 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-01 13:50:12,114 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-01 13:50:12,132 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-01 13:50:12,716 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-01 13:50:12,717 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-01 13:50:15,718 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-01 13:50:15,755 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-01 13:50:15,756 - web_auto_test - INFO - ============================================================
+2026-04-01 13:50:15,756 - web_auto_test - INFO - 开始测试：业务员必填与默认值验证
+2026-04-01 13:50:15,756 - web_auto_test - INFO - ============================================================
+2026-04-01 13:50:15,756 - web_auto_test - INFO - 🔍 开始获取业务员值...
+2026-04-01 13:50:15,765 - web_auto_test - INFO - ✅ 方法1 - 找到非空业务员值: 测试斌22
+2026-04-01 13:50:15,766 - web_auto_test - INFO - 📊 业务员默认值: 测试斌22
+2026-04-01 13:50:15,766 - web_auto_test - INFO - ✅ 用例1测试通过
+2026-04-01 13:50:15,767 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-01 13:50:18,107 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 533ead9424c175f981c462ec8e84c08a
+2026-04-01 13:50:18,107 - web_auto_test - INFO - ==================================================
+2026-04-01 13:50:18,107 - web_auto_test - INFO - 测试函数结束
+2026-04-01 13:50:18,107 - web_auto_test - INFO - ==================================================
+2026-04-01 13:50:18,111 - web_auto_test - INFO - ==================================================
+2026-04-01 13:50:18,111 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 13:50:18,111 - web_auto_test - INFO - ==================================================
+2026-04-01 13:50:18,801 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 13:50:18,802 - web_auto_test - INFO - 无头模式: False
+2026-04-01 13:50:18,802 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 13:50:18,802 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 13:50:20,196 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 9bba240cced3609b81cc4f736746b550
+2026-04-01 13:50:20,231 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 13:50:20,231 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 13:50:20,232 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 13:50:20,232 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-01 13:50:20,254 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-01 13:50:20,254 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-01 13:50:20,273 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 13:50:20,273 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-01 13:50:24,324 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-01 13:50:34,835 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:50:35,083 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260401_135034.png
+2026-04-01 13:50:35,148 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 13:50:35,161 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-01 13:50:35,166 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 13:50:35,271 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-01 13:50:35,272 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-01 13:50:35,277 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-01 13:50:35,364 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-01 13:50:35,364 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-01 13:50:35,364 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-01 13:50:35,381 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-01 13:50:35,387 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-01 13:50:35,435 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-01 13:50:35,499 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-01 13:50:37,500 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-01 13:50:37,520 - web_auto_test - INFO - ✅ 检测到多企业选择弹窗
+2026-04-01 13:50:37,556 - web_auto_test - INFO - ✅ 已选择第一个企业
+2026-04-01 13:50:39,565 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-01 13:50:39,858 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:50:39,858 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-01 13:50:40,859 - web_auto_test - INFO - ✅ 登录成功
+2026-04-01 13:50:40,883 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-01 13:50:40,930 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-01 13:50:42,373 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-01 13:50:52,889 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-01 13:50:52,889 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-01 13:50:54,889 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-01 13:50:54,911 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-01 13:50:55,503 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-01 13:50:55,503 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-01 13:50:58,505 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-01 13:50:58,537 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-01 13:50:58,538 - web_auto_test - INFO - ============================================================
+2026-04-01 13:50:58,538 - web_auto_test - INFO - 开始测试：交易方式必填、默认值与表单切换验证
+2026-04-01 13:50:58,538 - web_auto_test - INFO - ============================================================
+2026-04-01 13:50:58,538 - web_auto_test - INFO - 🔍 开始获取交易方式值...
+2026-04-01 13:50:58,559 - web_auto_test - INFO - ✅ 找到交易方式值: 期货
+2026-04-01 13:50:58,559 - web_auto_test - INFO - ✅ 交易方式默认值为: 期货
+2026-04-01 13:50:58,559 - web_auto_test - INFO - ✅ 用例2测试通过
+2026-04-01 13:50:58,560 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-01 13:51:00,773 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 9bba240cced3609b81cc4f736746b550
+2026-04-01 13:51:00,774 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:00,774 - web_auto_test - INFO - 测试函数结束
+2026-04-01 13:51:00,775 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:00,783 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:00,783 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 13:51:00,783 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:01,472 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 13:51:01,472 - web_auto_test - INFO - 无头模式: False
+2026-04-01 13:51:01,474 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 13:51:01,475 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 13:51:02,871 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 00ddc542eafc40bbd9932b7d3a50e21f
+2026-04-01 13:51:02,910 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 13:51:02,912 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 13:51:02,912 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 13:51:02,912 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-01 13:51:02,932 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-01 13:51:02,933 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-01 13:51:02,952 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 13:51:02,952 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-01 13:51:03,618 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-01 13:51:14,172 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:51:14,433 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260401_135114.png
+2026-04-01 13:51:14,497 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 13:51:14,509 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-01 13:51:14,516 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-01 13:51:14,618 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-01 13:51:14,618 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-01 13:51:14,626 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-01 13:51:14,693 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-01 13:51:14,693 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-01 13:51:14,694 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-01 13:51:14,709 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-01 13:51:14,715 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-01 13:51:14,756 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-01 13:51:14,815 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-01 13:51:16,816 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-01 13:51:16,839 - web_auto_test - INFO - ✅ 检测到多企业选择弹窗
+2026-04-01 13:51:16,878 - web_auto_test - INFO - ✅ 已选择第一个企业
+2026-04-01 13:51:18,886 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-01 13:51:19,197 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:51:19,197 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-01 13:51:20,199 - web_auto_test - INFO - ✅ 登录成功
+2026-04-01 13:51:20,226 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//span[text()='销售计划']")
+2026-04-01 13:51:20,277 - web_auto_test - INFO - 🔹 点击左侧「销售计划」按钮
+2026-04-01 13:51:21,714 - web_auto_test - INFO - ✅ 计划列表表格已加载
+2026-04-01 13:51:32,273 - web_auto_test - WARNING - 操作列加载超时，继续执行
+2026-04-01 13:51:32,273 - web_auto_test - INFO - ✅ 成功进入销售计划列表页
+2026-04-01 13:51:34,275 - web_auto_test - INFO - 🔄 打开新增计划页面...
+2026-04-01 13:51:34,289 - web_auto_test - INFO - ✅ 使用主定位符找到元素：('xpath', "//button[.//span[contains(text(), '新增计划')]]")
+2026-04-01 13:51:34,876 - web_auto_test - INFO - ✅ 使用普通点击方式成功点击元素
+2026-04-01 13:51:34,876 - web_auto_test - INFO - 🔹 点击「新增计划」按钮成功
+2026-04-01 13:51:37,877 - web_auto_test - INFO - ✅ 新增计划在当前页面打开，跳过窗口切换
+2026-04-01 13:51:37,905 - web_auto_test - INFO - ✅ 找到页面标题: 新增销售计划
+2026-04-01 13:51:37,905 - web_auto_test - INFO - ============================================================
+2026-04-01 13:51:37,905 - web_auto_test - INFO - 开始测试：客户名称必填验证
+2026-04-01 13:51:37,906 - web_auto_test - INFO - ============================================================
+2026-04-01 13:51:37,906 - web_auto_test - INFO - ℹ️ 客户名称默认为空
+2026-04-01 13:51:37,906 - web_auto_test - INFO - 🔍 开始获取业务员值...
+2026-04-01 13:51:37,916 - web_auto_test - INFO - ✅ 方法1 - 找到非空业务员值: 测试斌22
+2026-04-01 13:51:37,916 - web_auto_test - INFO - ℹ️ 业务员已有默认值: 测试斌22
+2026-04-01 13:51:39,036 - web_auto_test - INFO - ✅ 选择交易方式: 期货
+2026-04-01 13:51:40,037 - web_auto_test - INFO - ✅ 已选择交易方式：期货
+2026-04-01 13:51:41,038 - web_auto_test - INFO - 🖱️ 查找并点击提交按钮...
+2026-04-01 13:51:42,068 - web_auto_test - INFO - ✅ 方式1找到提交按钮（通过ant-btn-primary类）
+2026-04-01 13:51:42,068 - web_auto_test - INFO - 🖱️ 准备点击提交按钮...
+2026-04-01 13:51:43,143 - web_auto_test - INFO - ✅ 成功使用JavaScript点击提交按钮
+2026-04-01 13:51:45,145 - web_auto_test - INFO - 🔍 提交后查找错误提示...
+2026-04-01 13:51:45,160 - web_auto_test - INFO - 找到5个错误提示元素
+2026-04-01 13:51:45,166 - web_auto_test - INFO -    错误提示: 请输入
+2026-04-01 13:51:45,168 - web_auto_test - INFO - ✅ 用例3测试通过
+2026-04-01 13:51:45,168 - web_auto_test - INFO - 🧹 执行测试后清理...
+2026-04-01 13:51:47,372 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 00ddc542eafc40bbd9932b7d3a50e21f
+2026-04-01 13:51:47,372 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:47,373 - web_auto_test - INFO - 测试函数结束
+2026-04-01 13:51:47,374 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:47,382 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:47,382 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-01 13:51:47,383 - web_auto_test - INFO - ==================================================
+2026-04-01 13:51:48,062 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-01 13:51:48,062 - web_auto_test - INFO - 无头模式: False
+2026-04-01 13:51:48,062 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-01 13:51:48,063 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-01 13:51:49,450 - web_auto_test - INFO - chrome浏览器驱动创建成功（原生模式），会话ID: 2b1a2a02e4d799f0e29ddedf65fe9193
+2026-04-01 13:51:49,489 - web_auto_test - INFO - 浏览器已最大化
+2026-04-01 13:51:49,490 - web_auto_test - INFO - 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+2026-04-01 13:51:49,490 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-01 13:51:49,490 - web_auto_test - INFO - 登录页URL已加载：https://eom.jinsubao.cn/user/login
+2026-04-01 13:51:49,513 - web_auto_test - WARNING - 未在配置文件中设置base_url，使用默认地址：http://erp.jinsubao.test
+2026-04-01 13:51:49,513 - web_auto_test - WARNING - 请在config.yaml文件中修改base_url为你的实际系统地址
+2026-04-01 13:51:49,533 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-01 13:51:49,533 - web_auto_test - INFO - 登录用户：手机号=18016788526
+2026-04-01 13:51:52,430 - web_auto_test - INFO - ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+2026-04-01 13:52:02,983 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-01 13:52:03,228 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260401_135202.png
+2026-04-01 13:52:03,299 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-01 13:52:24,054 - web_auto_test - INFO - chrome浏览器驱动已正常关闭（原生模式），会话ID: 2b1a2a02e4d799f0e29ddedf65fe9193
+2026-04-01 13:52:24,054 - web_auto_test - INFO - ==================================================
+2026-04-01 13:52:24,054 - web_auto_test - INFO - 测试函数结束
+2026-04-01 13:52:24,054 - web_auto_test - INFO - ==================================================
+2026-04-01 13:52:32,934 - web_auto_test - INFO - ⏹️ 测试执行被用户中断
+2026-04-01 13:52:32,934 - web_auto_test - INFO - 📧 开始发送测试报告邮件
+2026-04-01 13:52:32,938 - web_auto_test - INFO - 📦 准备打包Allure报告到: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip

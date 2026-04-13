@@ -1,0 +1,15 @@
+2026-04-01 11:53:19,511 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-04-01 11:53:19,520 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='all', env='production', browser='firefox', headless=False, test_file=None, no_email=False)
+2026-04-01 11:53:19,520 - web_auto_test - INFO - 测试环境: production
+2026-04-01 11:53:19,521 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-01 11:53:19,521 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-01 11:53:19,522 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-01 11:53:19,522 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-01 11:53:19,522 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-01 11:53:19,523 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-01 11:53:19,523 - web_auto_test - INFO - 📢 选择模式: 运行所有测试
+2026-04-01 11:53:19,524 - web_auto_test - INFO - ============================================================
+2026-04-01 11:53:19,524 - web_auto_test - INFO - 🚀 开始执行所有测试
+2026-04-01 11:53:19,524 - web_auto_test - INFO - 测试环境: production, 浏览器: firefox, 无头模式: False
+2026-04-01 11:53:19,524 - web_auto_test - INFO - ============================================================
+2026-04-01 11:53:19,524 - web_auto_test - INFO - 📝 执行命令: pytest C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests --browser=firefox --env=production --alluredir=C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -v -s --tb=short

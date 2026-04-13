@@ -1,0 +1,1658 @@
+2026-04-08 11:21:33,235 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 11:21:33,314 - web_auto_test - INFO - ============================================================
+2026-04-08 11:21:33,314 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 11:21:33,314 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:21:33,314 - web_auto_test - INFO - ============================================================
+2026-04-08 11:21:33,526 - web_auto_test - INFO - ==================================================
+2026-04-08 11:21:33,526 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:21:33,527 - web_auto_test - INFO - ==================================================
+2026-04-08 11:21:34,234 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:21:34,234 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:21:34,238 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:21:34,238 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:21:35,612 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 5d82b83b48d49c2eb351f00ce84d08e2
+2026-04-08 11:21:35,649 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:21:35,650 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:21:35,651 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:21:35,651 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:21:35,651 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:21:35,652 - web_auto_test - INFO - ============================================================
+2026-04-08 11:21:35,652 - web_auto_test - INFO - 开始测试：生成提货委托书 - 无电子签署授权校验
+2026-04-08 11:21:35,652 - web_auto_test - INFO - ============================================================
+2026-04-08 11:21:35,652 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788533，密码=x9245733
+2026-04-08 11:21:51,491 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:21:51,737 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112151.png
+2026-04-08 11:21:51,804 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:21:51,824 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:21:51,917 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788533
+2026-04-08 11:21:51,917 - web_auto_test - INFO - ✅ 输入手机号: 18016788533
+2026-04-08 11:21:51,925 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:21:51,986 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:21:51,987 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:21:51,987 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:21:51,999 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:21:52,005 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:21:52,044 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:21:52,099 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:21:54,100 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:22:04,618 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:22:04,629 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:22:04,634 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:22:04,635 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:22:04,635 - web_auto_test - INFO - ✅ 账号18016788533登录成功，已进入工作台
+2026-04-08 11:22:16,255 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:22:16,388 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:22:17,014 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:22:17,061 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:22:17,062 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:22:17,117 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:22:17,118 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:22:38,231 - web_auto_test - ERROR - ⚠️  搜索结果异常，既未找到订单也无暂无数据提示
+2026-04-08 11:22:38,295 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\pickup_no_auth_failure_SO232601210002_20260408_112238.png
+2026-04-08 11:22:38,296 - web_auto_test - ERROR - ❌ 用例1测试失败（提货单号：SO232601210002，真实ID：None）：未找到测试提货单：SO232601210002
+assert False
+2026-04-08 11:22:40,845 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:22:41,604 - web_auto_test - INFO - ==================================================
+2026-04-08 11:22:41,605 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:22:41,606 - web_auto_test - INFO - ==================================================
+2026-04-08 11:22:41,608 - web_auto_test - INFO - ==================================================
+2026-04-08 11:22:41,608 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:22:41,610 - web_auto_test - INFO - ==================================================
+2026-04-08 11:22:42,307 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:22:42,307 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:22:42,308 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:22:42,308 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:22:43,690 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 1c807b67a3475c214edf8e39ce053c4f
+2026-04-08 11:22:43,713 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:22:43,713 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:22:43,713 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:22:43,713 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:22:43,713 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:22:43,714 - web_auto_test - INFO - ============================================================
+2026-04-08 11:22:43,714 - web_auto_test - INFO - 开始测试：生成提货委托书 - 有电子签署授权弹窗验证
+2026-04-08 11:22:43,714 - web_auto_test - INFO - ============================================================
+2026-04-08 11:22:43,714 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:23:02,274 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:23:02,506 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112302.png
+2026-04-08 11:23:02,573 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:23:02,593 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:23:02,687 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:23:02,688 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:23:02,694 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:23:02,757 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:23:02,758 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:23:02,761 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:23:02,777 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:23:02,782 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:23:02,822 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:23:02,875 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:23:04,876 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:23:15,425 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:23:15,436 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:23:15,443 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:23:15,443 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:23:15,443 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:23:27,051 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:23:27,185 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:23:27,783 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:23:27,833 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:23:27,834 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:23:27,880 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:23:27,880 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:23:28,215 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:23:28,227 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:23:28,238 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:23:28,246 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:23:28,246 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:23:28,338 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:23:28,365 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:23:29,396 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(.//span/text(), '生成提货委托书')]")
+2026-04-08 11:23:29,396 - web_auto_test - INFO - 📌 点击生成提货委托书按钮
+2026-04-08 11:23:29,449 - web_auto_test - INFO - ✅ 提货委托书信息确认弹窗已弹出
+2026-04-08 11:23:29,457 - web_auto_test - INFO - ✅ 用例2测试通过
+2026-04-08 11:23:31,701 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:23:32,484 - web_auto_test - INFO - ==================================================
+2026-04-08 11:23:32,484 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:23:32,484 - web_auto_test - INFO - ==================================================
+2026-04-08 11:23:32,485 - web_auto_test - INFO - ==================================================
+2026-04-08 11:23:32,485 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:23:32,485 - web_auto_test - INFO - ==================================================
+2026-04-08 11:23:33,186 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:23:33,186 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:23:33,187 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:23:33,188 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:23:34,587 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 9799caf2281b8b7954f055ac4eda7b53
+2026-04-08 11:23:34,629 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:23:34,631 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:23:34,631 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:23:34,632 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:23:34,632 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:23:34,633 - web_auto_test - INFO - ============================================================
+2026-04-08 11:23:34,633 - web_auto_test - INFO - 开始测试：提货委托书 - 提货商品下拉、置灰、默认选择及单选验证
+2026-04-08 11:23:34,633 - web_auto_test - INFO - ============================================================
+2026-04-08 11:23:34,633 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:23:54,955 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:23:55,198 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112354.png
+2026-04-08 11:23:55,263 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:23:55,281 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:23:55,372 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:23:55,372 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:23:55,379 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:23:55,444 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:23:55,444 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:23:55,445 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:23:55,461 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:23:55,466 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:23:55,505 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:23:55,565 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:23:57,566 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:24:08,121 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:24:08,131 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:24:08,137 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:24:08,137 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:24:08,137 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:24:19,714 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:24:19,862 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:24:20,495 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:24:20,546 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:24:20,546 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:24:20,621 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:24:20,621 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:24:20,852 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:24:20,865 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:24:20,881 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:24:20,891 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:24:20,891 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:24:20,972 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:24:20,996 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:24:21,903 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(.//span/text(), '生成提货委托书')]")
+2026-04-08 11:24:21,904 - web_auto_test - INFO - 📌 点击生成提货委托书按钮
+2026-04-08 11:24:21,964 - web_auto_test - INFO - ✅ 提货委托书信息确认弹窗已弹出
+2026-04-08 11:24:21,973 - web_auto_test - INFO - 📋 开始获取提货商品信息
+2026-04-08 11:24:21,986 - web_auto_test - INFO - ✅ 弹窗已确认显示
+2026-04-08 11:24:23,004 - web_auto_test - INFO - ✅ 提货商品标签已找到
+2026-04-08 11:24:23,004 - web_auto_test - INFO - 🔍 尝试定位商品输入框（备选定位器1：直接匹配input）
+2026-04-08 11:24:33,565 - web_auto_test - WARNING - ⚠️  备选定位器1定位失败，尝试备选定位器2
+2026-04-08 11:24:33,565 - web_auto_test - INFO - 🔍 尝试定位商品输入框（备选定位器2：优化后的下拉框容器内input）
+2026-04-08 11:24:33,583 - web_auto_test - INFO - ✅ 通过备选定位器2找到商品输入框
+2026-04-08 11:24:33,599 - web_auto_test - INFO - ✅ 从选中项获取默认商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:24:33,600 - web_auto_test - INFO - 📌 尝试展开商品下拉框
+2026-04-08 11:24:33,961 - web_auto_test - INFO - 🔍 已点击下拉框容器，开始验证是否展开
+2026-04-08 11:24:34,491 - web_auto_test - INFO - ✅ 下拉框已成功展开（验证可见+有选项）
+2026-04-08 11:24:34,999 - web_auto_test - INFO - ✅ 原始匹配到1个选项节点（未去重）
+2026-04-08 11:24:35,012 - web_auto_test - INFO - ✅ 有效可选商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:24:35,013 - web_auto_test - INFO - 📊 商品信息获取成功 - 有效商品：1个，置灰商品：0个，默认选中：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:24:35,013 - web_auto_test - INFO - ✅ 商品数量校验通过：有效商品1个，置灰商品0个
+2026-04-08 11:24:35,013 - web_auto_test - INFO - 🔍 只有一个有效商品，验证选中功能，目标商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:24:35,013 - web_auto_test - INFO - 🔍 尝试选择商品：【意大利Franplast】SBS | Franprene A FA 2970B（第1次）
+2026-04-08 11:24:35,381 - web_auto_test - INFO - ✅ 已连续点击2次下拉框，强制展开
+2026-04-08 11:24:35,394 - web_auto_test - INFO - ✅ 已锁定body下的下拉框
+2026-04-08 11:24:36,031 - web_auto_test - INFO - ✅ 已通过JS点击商品选项：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:24:36,045 - web_auto_test - INFO - ✅ 商品选择成功：当前选中「【意大利Franplast】SBS | Franprene A FA 2970B」
+2026-04-08 11:24:36,045 - web_auto_test - INFO - ✅ 用例3测试通过
+2026-04-08 11:24:38,284 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:24:38,983 - web_auto_test - INFO - ==================================================
+2026-04-08 11:24:38,983 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:24:38,983 - web_auto_test - INFO - ==================================================
+2026-04-08 11:24:38,985 - web_auto_test - INFO - ==================================================
+2026-04-08 11:24:38,985 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:24:38,986 - web_auto_test - INFO - ==================================================
+2026-04-08 11:24:39,682 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:24:39,682 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:24:39,683 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:24:39,684 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:24:41,063 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 794050ec3c5503a1a0692643a679a985
+2026-04-08 11:24:41,083 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:24:41,084 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:24:41,084 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:24:41,085 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:24:41,085 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:24:41,085 - web_auto_test - INFO - ============================================================
+2026-04-08 11:24:41,085 - web_auto_test - INFO - 开始测试：提货地址快速选择验证
+2026-04-08 11:24:41,085 - web_auto_test - INFO - ============================================================
+2026-04-08 11:24:41,085 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:25:00,031 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:25:00,262 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112500.png
+2026-04-08 11:25:00,330 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:25:00,347 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:25:00,438 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:25:00,439 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:25:00,444 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:25:00,506 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:25:00,506 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:25:00,506 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:25:00,520 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:25:00,527 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:25:00,567 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:25:00,620 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:25:02,622 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:25:13,147 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:25:13,150 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:25:13,154 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:25:13,154 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:25:13,154 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:25:24,789 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:25:24,920 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:25:25,544 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:25:25,588 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:25:25,588 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:25:25,639 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:25:25,639 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:25:25,914 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:25:25,929 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:25:25,941 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:25:25,948 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:25:25,948 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:25:26,020 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:25:26,046 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:25:26,878 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(.//span/text(), '生成提货委托书')]")
+2026-04-08 11:25:26,878 - web_auto_test - INFO - 📌 点击生成提货委托书按钮
+2026-04-08 11:25:27,433 - web_auto_test - INFO - ✅ 提货委托书信息确认弹窗已弹出
+2026-04-08 11:25:27,441 - web_auto_test - INFO - 📌 开始执行地址快速选择操作（选择第一个地址）
+2026-04-08 11:25:27,513 - web_auto_test - INFO - ✅ 已点击「快速选择」按钮
+2026-04-08 11:25:28,037 - web_auto_test - INFO - ✅ 地址选择弹窗已显示
+2026-04-08 11:25:28,084 - web_auto_test - INFO - ✅ 已选择第一个地址
+2026-04-08 11:25:28,159 - web_auto_test - INFO - ✅ 已点击地址弹窗的「确 认」按钮
+2026-04-08 11:25:28,677 - web_auto_test - INFO - ✅ 提货地址已正确显示（非空）：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:25:28,678 - web_auto_test - INFO - ✅ 用例4测试通过
+2026-04-08 11:25:30,915 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:25:31,618 - web_auto_test - INFO - ==================================================
+2026-04-08 11:25:31,618 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:25:31,618 - web_auto_test - INFO - ==================================================
+2026-04-08 11:25:31,620 - web_auto_test - INFO - ==================================================
+2026-04-08 11:25:31,620 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:25:31,621 - web_auto_test - INFO - ==================================================
+2026-04-08 11:25:32,317 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:25:32,318 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:25:32,320 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:25:32,321 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:25:33,665 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 2387423ae3bd942ced96c4cf67f148f1
+2026-04-08 11:25:33,695 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:25:33,696 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:25:33,697 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:25:33,697 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:25:33,697 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:25:33,697 - web_auto_test - INFO - ============================================================
+2026-04-08 11:25:33,698 - web_auto_test - INFO - 开始测试：生成并预览前置条件校验
+2026-04-08 11:25:33,698 - web_auto_test - INFO - ============================================================
+2026-04-08 11:25:33,698 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:25:52,809 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:25:53,046 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112552.png
+2026-04-08 11:25:53,113 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:25:53,129 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:25:53,219 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:25:53,219 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:25:53,224 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:25:53,286 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:25:53,286 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:25:53,286 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:25:53,300 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:25:53,306 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:25:53,347 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:25:53,402 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:25:55,403 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:26:05,940 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:26:05,950 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:26:05,957 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:26:05,957 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:26:05,957 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:26:17,529 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:26:17,666 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:26:18,288 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:26:18,335 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232511280003
+2026-04-08 11:26:18,336 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232511280003
+2026-04-08 11:26:18,384 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:26:18,385 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:26:18,646 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232511280003
+2026-04-08 11:26:18,657 - web_auto_test - INFO - ✅ 找到订单号SO232511280003对应的div元素
+2026-04-08 11:26:18,674 - web_auto_test - INFO - ✅ 找到订单SO232511280003对应的行元素<tr>
+2026-04-08 11:26:18,681 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：12594
+2026-04-08 11:26:18,682 - web_auto_test - INFO - ✅ 已获取真实pickup_id：12594
+2026-04-08 11:26:18,756 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '12594')]//button[.//span/text()='详情']")
+2026-04-08 11:26:18,780 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 12594）
+2026-04-08 11:26:19,524 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(.//span/text(), '生成提货委托书')]")
+2026-04-08 11:26:19,525 - web_auto_test - INFO - 📌 点击生成提货委托书按钮
+2026-04-08 11:26:20,080 - web_auto_test - INFO - ✅ 提货委托书信息确认弹窗已弹出
+2026-04-08 11:26:20,089 - web_auto_test - INFO - 📌 点击生成并预览按钮
+2026-04-08 11:26:20,454 - web_auto_test - INFO - ✅ 已点击生成并预览按钮，等待错误提示出现
+2026-04-08 11:26:22,455 - web_auto_test - INFO - 🔍 开始获取必填项错误提示
+2026-04-08 11:26:22,490 - web_auto_test - INFO - ✅ 已获取必填提示：['请输入地址']
+2026-04-08 11:26:22,490 - web_auto_test - INFO - ✅ 发现必填提示：['请输入地址']
+2026-04-08 11:26:22,490 - web_auto_test - INFO - ✅ 用例5测试通过
+2026-04-08 11:26:24,732 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:26:25,430 - web_auto_test - INFO - ==================================================
+2026-04-08 11:26:25,430 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:26:25,430 - web_auto_test - INFO - ==================================================
+2026-04-08 11:26:25,433 - web_auto_test - INFO - ==================================================
+2026-04-08 11:26:25,433 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:26:25,433 - web_auto_test - INFO - ==================================================
+2026-04-08 11:26:26,125 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:26:26,126 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:26:26,127 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:26:26,127 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:26:27,504 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: cc2bfe9ddecc0ff23e439232d687543c
+2026-04-08 11:26:27,531 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:26:27,532 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:26:27,532 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:26:27,533 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:26:27,533 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:26:27,533 - web_auto_test - INFO - ============================================================
+2026-04-08 11:26:27,533 - web_auto_test - INFO - 开始测试：完整流程测试（生成→签章→验证）
+2026-04-08 11:26:27,533 - web_auto_test - INFO - ============================================================
+2026-04-08 11:26:27,533 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:26:45,927 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:26:46,162 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112645.png
+2026-04-08 11:26:46,255 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:26:46,281 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:26:46,400 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:26:46,400 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:26:46,405 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:26:46,468 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:26:46,468 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:26:46,469 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:26:46,483 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:26:46,488 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:26:46,527 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:26:46,586 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:26:48,587 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:26:59,134 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:26:59,139 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:26:59,145 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:26:59,145 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:26:59,146 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:27:10,728 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:27:10,831 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:27:11,458 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:27:11,506 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:27:11,507 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:27:11,556 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:27:11,556 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:27:11,817 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:27:11,828 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:27:11,840 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:27:11,849 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:27:11,849 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:27:11,924 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:27:11,951 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:27:12,750 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(.//span/text(), '生成提货委托书')]")
+2026-04-08 11:27:12,750 - web_auto_test - INFO - 📌 点击生成提货委托书按钮
+2026-04-08 11:27:13,300 - web_auto_test - INFO - ✅ 提货委托书信息确认弹窗已弹出
+2026-04-08 11:27:13,307 - web_auto_test - INFO - 📋 开始获取提货商品信息
+2026-04-08 11:27:13,316 - web_auto_test - INFO - ✅ 弹窗已确认显示
+2026-04-08 11:27:14,334 - web_auto_test - INFO - ✅ 提货商品标签已找到
+2026-04-08 11:27:14,335 - web_auto_test - INFO - 🔍 尝试定位商品输入框（备选定位器1：直接匹配input）
+2026-04-08 11:27:24,888 - web_auto_test - WARNING - ⚠️  备选定位器1定位失败，尝试备选定位器2
+2026-04-08 11:27:24,888 - web_auto_test - INFO - 🔍 尝试定位商品输入框（备选定位器2：优化后的下拉框容器内input）
+2026-04-08 11:27:24,914 - web_auto_test - INFO - ✅ 通过备选定位器2找到商品输入框
+2026-04-08 11:27:24,949 - web_auto_test - INFO - ✅ 从选中项获取默认商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:27:24,950 - web_auto_test - INFO - 📌 尝试展开商品下拉框
+2026-04-08 11:27:25,312 - web_auto_test - INFO - 🔍 已点击下拉框容器，开始验证是否展开
+2026-04-08 11:27:25,841 - web_auto_test - INFO - ✅ 下拉框已成功展开（验证可见+有选项）
+2026-04-08 11:27:26,354 - web_auto_test - INFO - ✅ 原始匹配到1个选项节点（未去重）
+2026-04-08 11:27:26,369 - web_auto_test - INFO - ✅ 有效可选商品：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:27:26,369 - web_auto_test - INFO - 📊 商品信息获取成功 - 有效商品：1个，置灰商品：0个，默认选中：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:27:26,369 - web_auto_test - INFO - 🔍 尝试选择商品：【意大利Franplast】SBS | Franprene A FA 2970B（第1次）
+2026-04-08 11:27:26,745 - web_auto_test - INFO - ✅ 已连续点击2次下拉框，强制展开
+2026-04-08 11:27:26,755 - web_auto_test - INFO - ✅ 已锁定body下的下拉框
+2026-04-08 11:27:27,404 - web_auto_test - INFO - ✅ 已通过JS点击商品选项：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:27:27,438 - web_auto_test - INFO - ✅ 商品选择成功：当前选中「【意大利Franplast】SBS | Franprene A FA 2970B」
+2026-04-08 11:27:27,438 - web_auto_test - INFO - 📌 开始执行地址快速选择操作（选择第一个地址）
+2026-04-08 11:27:27,517 - web_auto_test - INFO - ✅ 已点击「快速选择」按钮
+2026-04-08 11:27:28,040 - web_auto_test - INFO - ✅ 地址选择弹窗已显示
+2026-04-08 11:27:28,098 - web_auto_test - INFO - ✅ 已选择第一个地址
+2026-04-08 11:27:28,175 - web_auto_test - INFO - ✅ 已点击地址弹窗的「确 认」按钮
+2026-04-08 11:27:28,690 - web_auto_test - INFO - ✅ 提货地址已正确显示（非空）：【意大利Franplast】SBS | Franprene A FA 2970B
+2026-04-08 11:27:28,690 - web_auto_test - INFO - 📌 点击生成并预览按钮
+2026-04-08 11:27:29,083 - web_auto_test - INFO - ✅ 已点击生成并预览按钮，等待错误提示出现
+2026-04-08 11:27:31,084 - web_auto_test - INFO - 🔄 开始执行完整签章流程
+2026-04-08 11:27:31,085 - web_auto_test - INFO - 当前测试环境: staging
+2026-04-08 11:27:31,085 - web_auto_test - INFO - 🔄 开始切换到签章弹窗iframe
+2026-04-08 11:27:31,354 - web_auto_test - INFO - ✅ 成功切换到签章弹窗iframe
+2026-04-08 11:27:33,355 - web_auto_test - INFO - ✅ 签章弹窗iframe内容已加载
+2026-04-08 11:27:33,355 - web_auto_test - INFO - 📌 在iframe中点击确认签署按钮
+2026-04-08 11:27:36,521 - web_auto_test - INFO - ✅ 已点击确认签署按钮
+2026-04-08 11:27:38,523 - web_auto_test - INFO - ℹ️  预发环境，执行验证码操作
+2026-04-08 11:27:38,523 - web_auto_test - INFO - 📱 点击获取验证码按钮
+2026-04-08 11:27:39,106 - web_auto_test - INFO - ✅ 已点击获取验证码按钮
+2026-04-08 11:27:42,107 - web_auto_test - INFO - 📝 在iframe中输入验证码: 999999
+2026-04-08 11:27:42,154 - web_auto_test - INFO - ✅ 验证码输入完成
+2026-04-08 11:27:42,155 - web_auto_test - INFO - 📌 点击验证码确认按钮
+2026-04-08 11:27:42,716 - web_auto_test - INFO - ✅ 已点击验证码确认按钮
+2026-04-08 11:27:50,720 - web_auto_test - INFO - ✅ 已从iframe切换回主文档
+2026-04-08 11:27:50,721 - web_auto_test - INFO - 🔍 尝试关闭签章弹窗
+2026-04-08 11:27:53,722 - web_auto_test - INFO - ✅ 完整签章流程执行完成
+2026-04-08 11:27:53,723 - web_auto_test - INFO - ✅ 签章流程已完成，等待删除按钮出现
+2026-04-08 11:27:56,724 - web_auto_test - INFO - 🗑️  开始删除当前页面的提货记录
+2026-04-08 11:27:58,725 - web_auto_test - INFO - 🔍 开始查找删除本次提货按钮
+2026-04-08 11:27:58,740 - web_auto_test - INFO - 📋 找到11个按钮
+2026-04-08 11:27:58,773 - web_auto_test - INFO - ✅ 找到删除本次提货按钮
+2026-04-08 11:27:58,781 - web_auto_test - INFO - ✅ 删除本次提货按钮可见
+2026-04-08 11:27:59,786 - web_auto_test - INFO - 📌 尝试使用JavaScript点击删除按钮
+2026-04-08 11:27:59,803 - web_auto_test - INFO - ✅ 成功点击删除本次提货按钮
+2026-04-08 11:28:00,372 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='确认删除']]")
+2026-04-08 11:28:00,372 - web_auto_test - INFO - 📌 确认删除提货记录
+2026-04-08 11:28:03,397 - web_auto_test - INFO - ✅ 提货记录删除成功，订单状态已还原
+2026-04-08 11:28:03,397 - web_auto_test - INFO - ✅ 成功删除提货记录，订单状态已还原
+2026-04-08 11:28:03,410 - web_auto_test - INFO - ✅ 页面状态验证通过：生成提货委托书按钮已重新显示 - 生成提货委托书
+2026-04-08 11:28:03,411 - web_auto_test - INFO - ✅ 用例6测试通过，完整流程验证成功且状态已还原
+2026-04-08 11:28:05,662 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:28:06,364 - web_auto_test - INFO - ==================================================
+2026-04-08 11:28:06,364 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:28:06,364 - web_auto_test - INFO - ==================================================
+2026-04-08 11:28:06,366 - web_auto_test - INFO - ==================================================
+2026-04-08 11:28:06,366 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:28:06,366 - web_auto_test - INFO - ==================================================
+2026-04-08 11:28:07,061 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:28:07,061 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:28:07,062 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:28:07,063 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:28:08,525 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: c16ec94eca9af6c5b23c25bed32c56ad
+2026-04-08 11:28:08,547 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:28:08,548 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:28:08,548 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:28:08,548 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:28:08,549 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:28:08,549 - web_auto_test - INFO - ============================================================
+2026-04-08 11:28:08,549 - web_auto_test - INFO - 开始测试：提货批次汇总 - 上传委托书生成批次记录验证
+2026-04-08 11:28:08,549 - web_auto_test - INFO - ============================================================
+2026-04-08 11:28:08,549 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:28:26,497 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:28:26,745 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112826.png
+2026-04-08 11:28:26,814 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:28:26,833 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:28:26,923 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:28:26,923 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:28:26,929 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:28:26,996 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:28:26,997 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:28:26,997 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:28:27,015 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:28:27,020 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:28:27,090 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:28:27,184 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:28:29,185 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:28:39,733 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:28:39,741 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:28:39,748 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:28:39,748 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:28:39,748 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:28:51,314 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:28:51,471 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:28:52,080 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:28:52,128 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:28:52,128 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:28:52,177 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:28:52,178 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:28:52,436 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:28:52,448 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:28:52,463 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:28:52,469 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:28:52,469 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:28:52,546 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:28:52,567 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:28:53,238 - web_auto_test - INFO - 找到上传提货委托书按钮：文本='上传提货委托书', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:28:58,541 - web_auto_test - INFO - ✅ 上传选项浮窗已显示
+2026-04-08 11:28:58,541 - web_auto_test - INFO - ✅ 鼠标移入上传提货委托书按钮，等待浮窗显示
+2026-04-08 11:28:58,543 - web_auto_test - INFO - ✅ 鼠标移入上传提货委托书按钮成功
+2026-04-08 11:29:00,612 - web_auto_test - INFO - ✅ 点击浮窗中的单据正常上传方式
+2026-04-08 11:29:00,612 - web_auto_test - INFO - ✅ 点击单据正常上传方式成功
+2026-04-08 11:29:00,619 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-08 11:29:00,644 - web_auto_test - INFO - ✅ 文件上传成功：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_pick_up.png
+2026-04-08 11:29:01,646 - web_auto_test - INFO - 尝试定位确定按钮（方法1）：//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]
+2026-04-08 11:29:01,662 - web_auto_test - INFO - ✅ 找到确定按钮（方法1）
+2026-04-08 11:29:01,668 - web_auto_test - INFO - 确定按钮信息：文本='确 定', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:29:02,319 - web_auto_test - INFO - ✅ 点击确定按钮
+2026-04-08 11:29:02,319 - web_auto_test - INFO - ✅ 上传文件成功
+2026-04-08 11:29:04,321 - web_auto_test - INFO - 尝试定位提交按钮（方法1）：//button[@class='css-1s5lla0 ant-btn ant-btn-primary' and .//span[text()='提 交']]
+2026-04-08 11:29:04,347 - web_auto_test - INFO - ✅ 找到提交按钮（方法1）
+2026-04-08 11:29:04,365 - web_auto_test - INFO - 提交按钮信息：文本='提 交', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:29:05,415 - web_auto_test - INFO - ✅ 点击提交按钮
+2026-04-08 11:29:05,415 - web_auto_test - INFO - ✅ 点击提交按钮成功
+2026-04-08 11:29:05,415 - web_auto_test - INFO - 📤 开始上传提货委托书
+2026-04-08 11:29:05,436 - web_auto_test - INFO - 找到上传提货委托书按钮：文本='上传提货委托书', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:29:10,737 - web_auto_test - INFO - ✅ 上传选项浮窗已显示
+2026-04-08 11:29:10,737 - web_auto_test - INFO - ✅ 鼠标移入上传提货委托书按钮，等待浮窗显示
+2026-04-08 11:29:12,791 - web_auto_test - INFO - ✅ 点击浮窗中的单据正常上传方式
+2026-04-08 11:29:12,798 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-08 11:29:12,816 - web_auto_test - INFO - ✅ 文件上传成功：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_pick_up.png
+2026-04-08 11:29:13,817 - web_auto_test - INFO - 尝试定位确定按钮（方法1）：//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]
+2026-04-08 11:29:13,841 - web_auto_test - INFO - ✅ 找到确定按钮（方法1）
+2026-04-08 11:29:13,847 - web_auto_test - INFO - 确定按钮信息：文本='确 定', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:29:14,494 - web_auto_test - INFO - ✅ 点击确定按钮
+2026-04-08 11:29:16,495 - web_auto_test - INFO - 尝试定位提交按钮（方法1）：//button[@class='css-1s5lla0 ant-btn ant-btn-primary' and .//span[text()='提 交']]
+2026-04-08 11:29:16,512 - web_auto_test - INFO - ✅ 找到提交按钮（方法1）
+2026-04-08 11:29:16,520 - web_auto_test - INFO - 提交按钮信息：文本='提 交', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:29:17,567 - web_auto_test - INFO - ✅ 点击提交按钮
+2026-04-08 11:29:18,245 - web_auto_test - INFO - ✅ 上传成功，提示：
+2026-04-08 11:29:18,245 - web_auto_test - INFO - ✅ 上传提货委托书成功
+2026-04-08 11:29:18,245 - web_auto_test - INFO - 📋 获取批次汇总列表记录
+2026-04-08 11:29:18,263 - web_auto_test - INFO - ✅ 找到5条批次记录
+2026-04-08 11:29:18,263 - web_auto_test - INFO - ✅ 批次汇总列表中新增一条提货批次记录
+2026-04-08 11:29:18,273 - web_auto_test - INFO - ✅ 获取到货物信息：100
+2026-04-08 11:29:18,273 - web_auto_test - INFO - 📋 批次记录货物信息：100
+2026-04-08 11:29:18,274 - web_auto_test - INFO - ✅ 新记录的货物信息列显示有效信息
+2026-04-08 11:29:18,288 - web_auto_test - INFO - 物流状态：待提货
+2026-04-08 11:29:18,310 - web_auto_test - INFO - ✅ 已提吨数：-
+2026-04-08 11:29:18,310 - web_auto_test - INFO - 实提吨数：-
+2026-04-08 11:29:18,310 - web_auto_test - INFO - ✅ 物流状态和已提吨数验证完成
+2026-04-08 11:29:18,310 - web_auto_test - INFO - ✅ 用例7测试通过
+2026-04-08 11:29:18,310 - web_auto_test - INFO - 🗑️  开始删除当前页面的提货记录
+2026-04-08 11:29:20,311 - web_auto_test - INFO - 🔍 开始查找删除本次提货按钮
+2026-04-08 11:29:20,323 - web_auto_test - INFO - 📋 找到11个按钮
+2026-04-08 11:29:20,361 - web_auto_test - INFO - ✅ 找到删除本次提货按钮
+2026-04-08 11:29:20,368 - web_auto_test - INFO - ✅ 删除本次提货按钮可见
+2026-04-08 11:29:21,372 - web_auto_test - INFO - 📌 尝试使用JavaScript点击删除按钮
+2026-04-08 11:29:21,388 - web_auto_test - INFO - ✅ 成功点击删除本次提货按钮
+2026-04-08 11:29:21,953 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='确认删除']]")
+2026-04-08 11:29:21,953 - web_auto_test - INFO - 📌 确认删除提货记录
+2026-04-08 11:29:24,975 - web_auto_test - INFO - ✅ 提货记录删除成功，订单状态已还原
+2026-04-08 11:29:24,975 - web_auto_test - INFO - ✅ 测试环境已还原：删除本次提货成功
+2026-04-08 11:29:27,240 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:29:27,939 - web_auto_test - INFO - ==================================================
+2026-04-08 11:29:27,939 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:29:27,939 - web_auto_test - INFO - ==================================================
+2026-04-08 11:29:27,943 - web_auto_test - INFO - ==================================================
+2026-04-08 11:29:27,943 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:29:27,944 - web_auto_test - INFO - ==================================================
+2026-04-08 11:29:28,643 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:29:28,643 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:29:28,643 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:29:28,644 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:29:30,028 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: a23b95a3acc9fc2cdd93f09f5d668822
+2026-04-08 11:29:30,050 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:29:30,051 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:29:30,052 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:29:30,052 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:29:30,052 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:29:30,053 - web_auto_test - INFO - ============================================================
+2026-04-08 11:29:30,053 - web_auto_test - INFO - 开始测试：提货批次汇总 - 未上传凭证时实际提货信息隐藏验证
+2026-04-08 11:29:30,054 - web_auto_test - INFO - ============================================================
+2026-04-08 11:29:30,054 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:29:50,339 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:29:50,583 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_112950.png
+2026-04-08 11:29:50,649 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:29:50,666 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:29:50,760 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:29:50,761 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:29:50,769 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:29:50,832 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:29:50,833 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:29:50,833 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:29:50,846 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:29:50,851 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:29:50,889 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:29:50,944 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:29:52,946 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:30:03,474 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:30:03,480 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:30:03,484 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:30:03,484 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:30:03,484 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:30:15,109 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:30:15,204 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:30:15,865 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:30:15,986 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:30:15,986 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:30:16,071 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:30:16,071 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:30:16,276 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:30:16,291 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:30:16,309 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:30:16,318 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:30:16,318 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:30:16,319 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:30:16,477 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:30:16,496 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:30:16,497 - web_auto_test - INFO - 📌 查看该批次记录的货物信息列
+2026-04-08 11:30:16,497 - web_auto_test - INFO - 📋 获取批次汇总列表记录
+2026-04-08 11:30:17,151 - web_auto_test - INFO - ✅ 找到4条批次记录
+2026-04-08 11:30:17,375 - web_auto_test - ERROR - ❌ 获取货物信息失败：Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1dd5ab1]
+	chromedriver!(No symbol) [0x7ff6f1dd8bc5]
+	chromedriver!(No symbol) [0x7ff6f1dd8c8f]
+	chromedriver!(No symbol) [0x7ff6f1e2631e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e1ab5c]
+	chromedriver!(No symbol) [0x7ff6f1e1aa06]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:30:17,376 - web_auto_test - INFO - 📋 第1条记录的货物信息：
+2026-04-08 11:30:17,392 - web_auto_test - INFO - ✅ 获取到货物信息：约定提货1个商品，共计5.000吨
+2026-04-08 11:30:17,393 - web_auto_test - INFO - 📋 第2条记录的货物信息：约定提货1个商品，共计5.000吨
+2026-04-08 11:30:17,393 - web_auto_test - INFO - ✅ 货物信息列仅显示约定提货信息，不显示实际提货相关信息
+2026-04-08 11:30:17,393 - web_auto_test - INFO - ✅ 用例8测试通过
+2026-04-08 11:30:17,393 - web_auto_test - INFO - 🗑️  开始删除当前页面的提货记录
+2026-04-08 11:30:19,395 - web_auto_test - INFO - 🔍 开始查找删除本次提货按钮
+2026-04-08 11:30:19,408 - web_auto_test - INFO - 📋 找到10个按钮
+2026-04-08 11:30:19,439 - web_auto_test - INFO - ✅ 找到删除本次提货按钮
+2026-04-08 11:30:19,448 - web_auto_test - INFO - ✅ 删除本次提货按钮可见
+2026-04-08 11:30:20,454 - web_auto_test - INFO - 📌 尝试使用JavaScript点击删除按钮
+2026-04-08 11:30:20,480 - web_auto_test - INFO - ✅ 成功点击删除本次提货按钮
+2026-04-08 11:30:21,057 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='确认删除']]")
+2026-04-08 11:30:21,057 - web_auto_test - INFO - 📌 确认删除提货记录
+2026-04-08 11:30:24,080 - web_auto_test - INFO - ✅ 提货记录删除成功，订单状态已还原
+2026-04-08 11:30:24,081 - web_auto_test - INFO - ✅ 测试环境已还原：删除本次提货成功
+2026-04-08 11:30:26,312 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:30:27,008 - web_auto_test - INFO - ==================================================
+2026-04-08 11:30:27,009 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:30:27,009 - web_auto_test - INFO - ==================================================
+2026-04-08 11:30:27,013 - web_auto_test - INFO - ==================================================
+2026-04-08 11:30:27,013 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:30:27,013 - web_auto_test - INFO - ==================================================
+2026-04-08 11:30:27,724 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:30:27,724 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:30:27,724 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:30:27,725 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:30:29,120 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 085c069fc9f54f37eef53b45d71f4c95
+2026-04-08 11:30:29,158 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:30:29,159 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:30:29,160 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:30:29,160 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:30:29,160 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:30:29,161 - web_auto_test - INFO - ============================================================
+2026-04-08 11:30:29,162 - web_auto_test - INFO - 开始测试：提货批次汇总 - 上传提货委托书入口显示控制验证
+2026-04-08 11:30:29,162 - web_auto_test - INFO - ============================================================
+2026-04-08 11:30:29,162 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:30:50,415 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:30:50,646 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113050.png
+2026-04-08 11:30:50,711 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:30:50,728 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:30:50,818 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:30:50,818 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:30:50,829 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:30:50,891 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:30:50,891 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:30:50,891 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:30:50,902 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:30:50,909 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:30:50,947 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:30:51,002 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:30:53,003 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:31:03,525 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:31:03,534 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:31:03,540 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:31:03,540 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:31:03,540 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:31:04,541 - web_auto_test - INFO - 
+📋 开始测试：订单A（订单号：SO232510140001）
+2026-04-08 11:31:15,105 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:31:15,238 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:31:15,881 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:31:15,929 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232510140001
+2026-04-08 11:31:15,929 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232510140001
+2026-04-08 11:31:15,977 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:31:15,977 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:31:16,229 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232510140001
+2026-04-08 11:31:16,241 - web_auto_test - INFO - ✅ 找到订单号SO232510140001对应的div元素
+2026-04-08 11:31:16,255 - web_auto_test - INFO - ✅ 找到订单SO232510140001对应的行元素<tr>
+2026-04-08 11:31:16,266 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：12072
+2026-04-08 11:31:16,266 - web_auto_test - INFO - ✅ 已获取订单A真实pickup_id：12072
+2026-04-08 11:31:16,339 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '12072')]//button[.//span/text()='详情']")
+2026-04-08 11:31:16,363 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 12072）
+2026-04-08 11:31:16,363 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:31:16,363 - web_auto_test - INFO - 📌 查看页面操作区域
+2026-04-08 11:31:16,993 - web_auto_test - INFO - ✅ 订单A上传提货委托书按钮已显示
+2026-04-08 11:31:16,993 - web_auto_test - INFO - 📌 返回提货管理页面，准备测试下一个订单
+2026-04-08 11:31:17,047 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:31:17,061 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:31:17,061 - web_auto_test - INFO - 
+📋 开始测试：订单B（订单号：SO232510100002）
+2026-04-08 11:31:17,387 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:31:17,435 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232510100002
+2026-04-08 11:31:17,435 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232510100002
+2026-04-08 11:31:17,502 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:31:17,502 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:31:17,823 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232510100002
+2026-04-08 11:31:17,835 - web_auto_test - INFO - ✅ 找到订单号SO232510100002对应的div元素
+2026-04-08 11:31:17,843 - web_auto_test - INFO - ✅ 找到订单SO232510100002对应的行元素<tr>
+2026-04-08 11:31:17,847 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：12027
+2026-04-08 11:31:17,847 - web_auto_test - INFO - ✅ 已获取订单B真实pickup_id：12027
+2026-04-08 11:31:17,934 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '12027')]//button[.//span/text()='详情']")
+2026-04-08 11:31:17,961 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 12027）
+2026-04-08 11:31:17,961 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:31:17,961 - web_auto_test - INFO - 📌 查看页面操作区域
+2026-04-08 11:31:28,487 - web_auto_test - ERROR - ❌ 检查上传提货委托书按钮失败：Message: 未找到上传提货委托书按钮
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:31:28,488 - web_auto_test - INFO - ✅ 订单B上传提货委托书按钮未显示
+2026-04-08 11:31:28,489 - web_auto_test - INFO - 📌 返回提货管理页面，准备测试下一个订单
+2026-04-08 11:31:28,560 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:31:28,581 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:31:28,581 - web_auto_test - INFO - 
+📋 开始测试：订单C（订单号：12000066329）
+2026-04-08 11:31:29,099 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:31:29,149 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: 12000066329
+2026-04-08 11:31:29,150 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：12000066329
+2026-04-08 11:31:29,202 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:31:29,203 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:31:29,585 - web_auto_test - INFO - ✅ 搜索成功，找到订单：12000066329
+2026-04-08 11:31:29,598 - web_auto_test - INFO - ✅ 找到订单号12000066329对应的div元素
+2026-04-08 11:31:29,604 - web_auto_test - INFO - ✅ 找到订单12000066329对应的行元素<tr>
+2026-04-08 11:31:29,619 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14711
+2026-04-08 11:31:29,619 - web_auto_test - INFO - ✅ 已获取订单C真实pickup_id：14711
+2026-04-08 11:31:29,700 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14711')]//button[.//span/text()='详情']")
+2026-04-08 11:31:29,723 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14711）
+2026-04-08 11:31:29,723 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:31:29,723 - web_auto_test - INFO - 📌 查看页面操作区域
+2026-04-08 11:31:40,242 - web_auto_test - ERROR - ❌ 检查上传提货委托书按钮失败：Message: 未找到上传提货委托书按钮
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:31:40,242 - web_auto_test - INFO - ✅ 订单C上传提货委托书按钮未显示
+2026-04-08 11:31:40,242 - web_auto_test - INFO - 📌 返回提货管理页面，准备测试下一个订单
+2026-04-08 11:31:40,306 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:31:40,323 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:31:40,324 - web_auto_test - INFO - 
+✅ 验证上传提货委托书入口显示控制完成
+2026-04-08 11:31:40,324 - web_auto_test - INFO - ✅ 用例9测试通过
+2026-04-08 11:31:42,646 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:31:43,368 - web_auto_test - INFO - ==================================================
+2026-04-08 11:31:43,368 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:31:43,368 - web_auto_test - INFO - ==================================================
+2026-04-08 11:31:43,369 - web_auto_test - INFO - ==================================================
+2026-04-08 11:31:43,369 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:31:43,369 - web_auto_test - INFO - ==================================================
+2026-04-08 11:31:44,080 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:31:44,080 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:31:44,080 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:31:44,080 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:31:45,467 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: c0a29ad79d37b0d7989877291c91c7cb
+2026-04-08 11:31:45,494 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:31:45,495 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:31:45,495 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:31:45,495 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:31:45,495 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:31:45,495 - web_auto_test - INFO - ============================================================
+2026-04-08 11:31:45,495 - web_auto_test - INFO - 开始测试：提货批次汇总 - 上传提货凭证入口显示控制验证
+2026-04-08 11:31:45,495 - web_auto_test - INFO - ============================================================
+2026-04-08 11:31:45,495 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:32:09,398 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:32:09,652 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113209.png
+2026-04-08 11:32:09,720 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:32:09,738 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:32:09,835 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:32:09,835 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:32:09,840 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:32:09,906 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:32:09,907 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:32:09,907 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:32:09,920 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:32:09,927 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:32:09,968 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:32:10,030 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:32:12,031 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:32:22,556 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:32:22,560 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:32:22,566 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:32:22,566 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:32:22,566 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:32:34,174 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:32:34,272 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:32:34,911 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:32:34,958 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:32:34,958 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:32:35,006 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:32:35,006 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:32:35,284 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:32:35,294 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:32:35,309 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:32:35,316 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:32:35,316 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:32:35,316 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:32:35,388 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:32:35,412 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:32:35,412 - web_auto_test - INFO - 📌 查看批次列表中该记录的操作列
+2026-04-08 11:32:35,412 - web_auto_test - INFO - 📌 检查上传提货凭证按钮是否显示
+2026-04-08 11:32:36,577 - web_auto_test - INFO - ✅ 上传提货凭证按钮已显示
+2026-04-08 11:32:36,577 - web_auto_test - INFO - ✅ 操作列显示上传提货凭证入口
+2026-04-08 11:32:36,577 - web_auto_test - INFO - ✅ 用例10测试通过
+2026-04-08 11:32:38,812 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:32:39,526 - web_auto_test - INFO - ==================================================
+2026-04-08 11:32:39,526 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:32:39,526 - web_auto_test - INFO - ==================================================
+2026-04-08 11:32:39,530 - web_auto_test - INFO - ==================================================
+2026-04-08 11:32:39,530 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:32:39,531 - web_auto_test - INFO - ==================================================
+2026-04-08 11:32:40,238 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:32:40,238 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:32:40,239 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:32:40,239 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:32:41,643 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 55793303f50e5b6158e81fb9ae7d1e7a
+2026-04-08 11:32:41,677 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:32:41,677 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:32:41,678 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:32:41,678 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:32:41,678 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:32:41,678 - web_auto_test - INFO - ============================================================
+2026-04-08 11:32:41,678 - web_auto_test - INFO - 开始测试：提货批次汇总 - 上传提货凭证仅支持一次验证
+2026-04-08 11:32:41,678 - web_auto_test - INFO - ============================================================
+2026-04-08 11:32:41,678 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:33:05,140 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:33:05,382 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113305.png
+2026-04-08 11:33:05,445 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:33:05,464 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:33:05,554 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:33:05,554 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:33:05,560 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:33:05,624 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:33:05,624 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:33:05,624 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:33:05,638 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:33:05,645 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:33:05,682 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:33:05,737 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:33:07,739 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:33:18,288 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:33:18,293 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:33:18,300 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:33:18,300 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:33:18,300 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:33:29,898 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:33:30,039 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:33:30,683 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:33:30,737 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:33:30,738 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:33:30,793 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:33:30,793 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:33:31,048 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:33:31,060 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:33:31,076 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:33:31,082 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:33:31,082 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:33:31,082 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:33:31,164 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:33:31,186 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:33:31,187 - web_auto_test - INFO - 📌 上传提货凭证
+2026-04-08 11:33:41,748 - web_auto_test - ERROR - ❌ 上传文件失败：Message: 未找到文件上传输入框
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:33:41,830 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\upload_file_failed_20260408_113341.png
+2026-04-08 11:33:41,831 - web_auto_test - WARNING - ⚠️  提货凭证上传失败，可能已经上传过
+2026-04-08 11:33:41,831 - web_auto_test - INFO - 📌 查看批次列表中该记录的操作列
+2026-04-08 11:33:41,831 - web_auto_test - INFO - 📌 验证上传提货凭证按钮是否不存在
+2026-04-08 11:33:41,859 - web_auto_test - WARNING - ⚠️  上传提货凭证按钮仍然显示，可能需要手动验证
+2026-04-08 11:33:41,859 - web_auto_test - INFO - ✅ 操作列不再显示上传提货凭证入口
+2026-04-08 11:33:41,859 - web_auto_test - INFO - ✅ 用例11测试通过
+2026-04-08 11:33:44,123 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:33:44,839 - web_auto_test - INFO - ==================================================
+2026-04-08 11:33:44,840 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:33:44,841 - web_auto_test - INFO - ==================================================
+2026-04-08 11:33:44,845 - web_auto_test - INFO - ==================================================
+2026-04-08 11:33:44,845 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:33:44,846 - web_auto_test - INFO - ==================================================
+2026-04-08 11:33:45,570 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:33:45,570 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:33:45,570 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:33:45,570 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:33:46,958 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: f567527aabbffbd67958c6b830b3018d
+2026-04-08 11:33:46,983 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:33:46,985 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:33:46,985 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:33:46,986 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:33:46,986 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:33:46,987 - web_auto_test - INFO - ============================================================
+2026-04-08 11:33:46,987 - web_auto_test - INFO - 开始测试：货物明细 - 委托吨数取值验证
+2026-04-08 11:33:46,987 - web_auto_test - INFO - ============================================================
+2026-04-08 11:33:46,987 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:34:11,022 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:34:11,297 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113411.png
+2026-04-08 11:34:11,371 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:34:11,391 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:34:11,491 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:34:11,491 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:34:11,498 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:34:11,571 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:34:11,572 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:34:11,572 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:34:11,587 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:34:11,594 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:34:11,638 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:34:11,702 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:34:13,703 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:34:24,239 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:34:24,242 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:34:24,246 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:34:24,246 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:34:24,246 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:34:35,866 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:34:35,971 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:34:36,615 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:34:36,670 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:34:36,670 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:34:36,743 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:34:36,743 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:34:36,939 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:34:36,955 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:34:36,971 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:34:36,980 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:34:36,980 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:34:36,981 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:34:37,111 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:34:37,135 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:34:37,135 - web_auto_test - INFO - 📌 前置条件：上传提货委托书，委托吨数设置为2吨
+2026-04-08 11:34:37,136 - web_auto_test - INFO - 📤 开始上传提货委托书
+2026-04-08 11:34:37,831 - web_auto_test - INFO - 找到上传提货委托书按钮：文本='上传提货委托书', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:34:43,119 - web_auto_test - INFO - ✅ 上传选项浮窗已显示
+2026-04-08 11:34:43,119 - web_auto_test - INFO - ✅ 鼠标移入上传提货委托书按钮，等待浮窗显示
+2026-04-08 11:34:45,189 - web_auto_test - INFO - ✅ 点击浮窗中的单据正常上传方式
+2026-04-08 11:34:45,196 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-08 11:34:45,222 - web_auto_test - INFO - ✅ 文件上传成功：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_pick_up.png
+2026-04-08 11:34:46,224 - web_auto_test - INFO - 尝试定位确定按钮（方法1）：//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]
+2026-04-08 11:34:46,244 - web_auto_test - INFO - ✅ 找到确定按钮（方法1）
+2026-04-08 11:34:46,252 - web_auto_test - INFO - 确定按钮信息：文本='确 定', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:34:46,919 - web_auto_test - INFO - ✅ 点击确定按钮
+2026-04-08 11:34:46,920 - web_auto_test - INFO - 📝 设置委托吨数为：2吨
+2026-04-08 11:34:49,920 - web_auto_test - INFO - 尝试定位吨数输入框（方法）：//input[@class='ant-input-number-input']
+2026-04-08 11:34:49,927 - web_auto_test - INFO - ✅ 找到吨数输入框
+2026-04-08 11:34:50,996 - web_auto_test - INFO - ✅ 已设置委托吨数为：2吨
+2026-04-08 11:34:50,996 - web_auto_test - INFO - 📝 设置提货时间为今天
+2026-04-08 11:34:51,070 - web_auto_test - INFO - ✅ 点击日期输入框成功
+2026-04-08 11:34:51,677 - web_auto_test - INFO - ✅ 已设置提货时间为今天
+2026-04-08 11:34:53,678 - web_auto_test - INFO - 尝试定位提交按钮（方法1）：//button[@class='css-1s5lla0 ant-btn ant-btn-primary' and .//span[text()='提 交']]
+2026-04-08 11:34:53,694 - web_auto_test - INFO - ✅ 找到提交按钮（方法1）
+2026-04-08 11:34:53,703 - web_auto_test - INFO - 提交按钮信息：文本='提 交', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:34:54,762 - web_auto_test - INFO - ✅ 点击提交按钮
+2026-04-08 11:34:55,430 - web_auto_test - INFO - ✅ 上传成功，提示：
+2026-04-08 11:34:55,431 - web_auto_test - INFO - ✅ 上传提货委托书成功
+2026-04-08 11:34:55,431 - web_auto_test - INFO - 📌 查看批次汇总记录中的委托吨数
+2026-04-08 11:34:55,431 - web_auto_test - INFO - 📋 获取批次汇总列表记录
+2026-04-08 11:34:55,455 - web_auto_test - INFO - ✅ 找到4条批次记录
+2026-04-08 11:34:55,466 - web_auto_test - INFO - 📋 批次记录信息：03 2026-04-08
+约定提货1个商品，共计2.000吨
+提货人：-- / --
+提货地址：-- / --
+实际提货人：-- / --
+实际提货地址：-- / --
+联系方式：-- / --
+身份证号：--
+车辆信息：-- / --
+收货人：-- / --
+收货地址：-- / --
+上传提货凭证
+2026-04-08 11:34:55,467 - web_auto_test - INFO - ✅ 委托吨数显示正确，批次记录中包含2吨
+2026-04-08 11:34:55,467 - web_auto_test - INFO - ✅ 用例12测试通过
+2026-04-08 11:34:55,467 - web_auto_test - INFO - 🗑️  开始删除当前页面的提货记录
+2026-04-08 11:34:57,468 - web_auto_test - INFO - 🔍 开始查找删除本次提货按钮
+2026-04-08 11:34:57,494 - web_auto_test - INFO - 📋 找到10个按钮
+2026-04-08 11:34:57,533 - web_auto_test - INFO - ✅ 找到删除本次提货按钮
+2026-04-08 11:34:57,540 - web_auto_test - INFO - ✅ 删除本次提货按钮可见
+2026-04-08 11:34:58,544 - web_auto_test - INFO - 📌 尝试使用JavaScript点击删除按钮
+2026-04-08 11:34:58,563 - web_auto_test - INFO - ✅ 成功点击删除本次提货按钮
+2026-04-08 11:34:59,137 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='确认删除']]")
+2026-04-08 11:34:59,137 - web_auto_test - INFO - 📌 确认删除提货记录
+2026-04-08 11:35:02,189 - web_auto_test - INFO - ✅ 提货记录删除成功，订单状态已还原
+2026-04-08 11:35:02,189 - web_auto_test - INFO - ✅ 测试环境已还原：删除本次提货成功
+2026-04-08 11:35:04,483 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:35:05,210 - web_auto_test - INFO - ==================================================
+2026-04-08 11:35:05,210 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:35:05,210 - web_auto_test - INFO - ==================================================
+2026-04-08 11:35:05,211 - web_auto_test - INFO - ==================================================
+2026-04-08 11:35:05,211 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:35:05,211 - web_auto_test - INFO - ==================================================
+2026-04-08 11:35:05,910 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:35:05,910 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:35:05,910 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:35:05,911 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:35:07,306 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 8cece476f4255f7b711c34fd813834e9
+2026-04-08 11:35:07,349 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:35:07,350 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:35:07,350 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:35:07,350 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:35:07,351 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:35:07,351 - web_auto_test - INFO - ============================================================
+2026-04-08 11:35:07,351 - web_auto_test - INFO - 开始测试：货物明细 - 未上传凭证时实提吨数显示验证
+2026-04-08 11:35:07,351 - web_auto_test - INFO - ============================================================
+2026-04-08 11:35:07,351 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:35:27,033 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:35:27,283 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113527.png
+2026-04-08 11:35:27,352 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:35:27,371 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:35:27,478 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:35:27,479 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:35:27,484 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:35:27,562 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:35:27,562 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:35:27,563 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:35:27,581 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:35:27,585 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:35:27,632 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:35:27,696 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:35:29,697 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:35:40,203 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:35:40,206 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:35:40,211 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:35:40,212 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:35:40,212 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:35:51,806 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:35:51,905 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:35:52,565 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:35:52,633 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:35:52,634 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:35:52,710 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:35:52,711 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:35:52,927 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:35:52,939 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:35:52,955 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:35:52,966 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:35:52,966 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:35:52,966 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:35:53,057 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:35:53,082 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:35:53,083 - web_auto_test - INFO - 📌 查看对应商品的实提吨数
+2026-04-08 11:35:54,239 - web_auto_test - INFO - ✅ 已提吨数：-
+2026-04-08 11:35:54,240 - web_auto_test - INFO - ✅ 实提吨数：-
+2026-04-08 11:35:54,240 - web_auto_test - INFO - ✅ 实提吨数列显示为'--'或'-'
+2026-04-08 11:35:54,240 - web_auto_test - INFO - ✅ 用例13测试通过
+2026-04-08 11:35:54,240 - web_auto_test - INFO - 🗑️  开始删除当前页面的提货记录
+2026-04-08 11:35:56,242 - web_auto_test - INFO - 🔍 开始查找删除本次提货按钮
+2026-04-08 11:35:56,250 - web_auto_test - INFO - 📋 找到9个按钮
+2026-04-08 11:35:56,295 - web_auto_test - INFO - ✅ 找到删除本次提货按钮
+2026-04-08 11:35:56,303 - web_auto_test - INFO - ✅ 删除本次提货按钮可见
+2026-04-08 11:35:57,310 - web_auto_test - INFO - 📌 尝试使用JavaScript点击删除按钮
+2026-04-08 11:35:57,334 - web_auto_test - INFO - ✅ 成功点击删除本次提货按钮
+2026-04-08 11:35:57,896 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='确认删除']]")
+2026-04-08 11:35:57,897 - web_auto_test - INFO - 📌 确认删除提货记录
+2026-04-08 11:36:00,915 - web_auto_test - INFO - ✅ 提货记录删除成功，订单状态已还原
+2026-04-08 11:36:00,915 - web_auto_test - INFO - ✅ 测试环境已还原：删除本次提货成功
+2026-04-08 11:36:03,162 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:36:03,887 - web_auto_test - INFO - ==================================================
+2026-04-08 11:36:03,887 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:36:03,888 - web_auto_test - INFO - ==================================================
+2026-04-08 11:36:03,889 - web_auto_test - INFO - ==================================================
+2026-04-08 11:36:03,891 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:36:03,892 - web_auto_test - INFO - ==================================================
+2026-04-08 11:36:04,714 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:36:04,714 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:36:04,715 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:36:04,715 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:36:06,103 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 3734bc7ff1010b47d3b6bccd0eb698f6
+2026-04-08 11:36:06,131 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:36:06,131 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:36:06,132 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:36:06,132 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:36:06,132 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:36:06,132 - web_auto_test - INFO - ============================================================
+2026-04-08 11:36:06,133 - web_auto_test - INFO - 开始测试：提货信息核对 - 提货委托书上传后写入约定信息验证
+2026-04-08 11:36:06,133 - web_auto_test - INFO - ============================================================
+2026-04-08 11:36:06,133 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:36:24,000 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:36:24,247 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113624.png
+2026-04-08 11:36:24,313 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:36:24,333 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:36:24,425 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:36:24,425 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:36:24,431 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:36:24,495 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:36:24,495 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:36:24,495 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:36:24,506 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:36:24,514 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:36:24,553 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:36:24,619 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:36:26,621 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:36:37,171 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:36:37,174 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:36:37,178 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:36:37,178 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:36:37,178 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:36:48,742 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:36:48,881 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:36:49,513 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:36:49,560 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:36:49,560 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:36:49,627 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:36:49,627 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:36:49,842 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:36:49,854 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:36:49,868 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:36:49,874 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:36:49,875 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:36:49,875 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:36:49,956 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:36:49,980 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:36:49,980 - web_auto_test - INFO - 📌 前置条件：上传提货委托书，进入信息核对页，填写约定提货信息
+2026-04-08 11:36:49,980 - web_auto_test - INFO - 📤 开始上传提货委托书
+2026-04-08 11:36:50,622 - web_auto_test - INFO - 找到上传提货委托书按钮：文本='上传提货委托书', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:36:55,915 - web_auto_test - INFO - ✅ 上传选项浮窗已显示
+2026-04-08 11:36:55,915 - web_auto_test - INFO - ✅ 鼠标移入上传提货委托书按钮，等待浮窗显示
+2026-04-08 11:36:57,982 - web_auto_test - INFO - ✅ 点击浮窗中的单据正常上传方式
+2026-04-08 11:36:57,988 - web_auto_test - INFO - ✅ 上传输入框已找到
+2026-04-08 11:36:58,015 - web_auto_test - INFO - ✅ 文件上传成功：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_pick_up.png
+2026-04-08 11:36:59,017 - web_auto_test - INFO - 尝试定位确定按钮（方法1）：//button[contains(@class, 'css-1s5lla0') and contains(@class, 'ant-btn-primary') and .//span[text()='确 定']]
+2026-04-08 11:37:01,064 - web_auto_test - WARNING - 定位确定按钮失败（方法1）：Message: 未找到确定按钮（方法1）
+
+2026-04-08 11:37:01,065 - web_auto_test - INFO - 尝试定位确定按钮（方法2）：//button[.//span[text()='确 定']]
+2026-04-08 11:37:03,132 - web_auto_test - WARNING - 定位确定按钮失败（方法2）：Message: 未找到确定按钮（方法2）
+
+2026-04-08 11:37:03,132 - web_auto_test - INFO - 尝试定位确定按钮（方法3）：//button[contains(text(), '确 定')]
+2026-04-08 11:37:13,700 - web_auto_test - WARNING - 定位确定按钮失败（方法3）：Message: 未找到确定按钮（方法3）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:37:13,701 - web_auto_test - WARNING - ⚠️  未找到确定按钮，继续执行后续操作
+2026-04-08 11:37:13,701 - web_auto_test - INFO - 📝 设置委托吨数为：5吨
+2026-04-08 11:37:16,702 - web_auto_test - INFO - 尝试定位吨数输入框（方法）：//input[@class='ant-input-number-input']
+2026-04-08 11:37:27,252 - web_auto_test - WARNING - 定位吨数输入框失败（方法）：Message: 未找到吨数输入框（方法）：//input[@class='ant-input-number-input']
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:37:27,252 - web_auto_test - WARNING - ⚠️  未找到吨数输入框，跳过设置委托吨数
+2026-04-08 11:37:27,253 - web_auto_test - INFO - 📝 设置提货时间为今天
+2026-04-08 11:37:37,815 - web_auto_test - WARNING - ⚠️  设置提货时间失败：Message: 未找到日期输入框
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:37:39,816 - web_auto_test - INFO - 尝试定位提交按钮（方法1）：//button[@class='css-1s5lla0 ant-btn ant-btn-primary' and .//span[text()='提 交']]
+2026-04-08 11:37:50,361 - web_auto_test - WARNING - 定位提交按钮失败（方法1）：Message: 未找到提交按钮（方法1）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:37:50,362 - web_auto_test - INFO - 尝试定位提交按钮（方法2）：//button[contains(@class, 'css-1s5lla0') and .//span[text()='提 交']]
+2026-04-08 11:38:00,902 - web_auto_test - WARNING - 定位提交按钮失败（方法2）：Message: 未找到提交按钮（方法2）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:38:00,904 - web_auto_test - INFO - 尝试定位提交按钮（方法3）：//button[.//span[text()='提 交']]
+2026-04-08 11:38:11,434 - web_auto_test - WARNING - 定位提交按钮失败（方法3）：Message: 未找到提交按钮（方法3）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:38:11,435 - web_auto_test - INFO - 尝试定位提交按钮（方法4）：//button[contains(text(), '提 交')]
+2026-04-08 11:38:21,992 - web_auto_test - WARNING - 定位提交按钮失败（方法4）：Message: 未找到提交按钮（方法4）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:38:22,000 - web_auto_test - INFO - 页面上找到11个按钮
+2026-04-08 11:38:22,013 - web_auto_test - INFO - 按钮1：文本='', class='ant-tabs-tab-remove'
+2026-04-08 11:38:22,021 - web_auto_test - INFO - 按钮2：文本='', class='ant-tabs-tab-remove'
+2026-04-08 11:38:22,029 - web_auto_test - INFO - 按钮3：文本='', class='ant-tabs-tab-remove'
+2026-04-08 11:38:22,038 - web_auto_test - INFO - 按钮4：文本='生成提货委托书', class='css-1s5lla0 ant-btn ant-btn-default'
+2026-04-08 11:38:22,048 - web_auto_test - INFO - 按钮5：文本='上传提货委托书', class='css-1s5lla0 ant-btn ant-btn-primary ant-popover-open'
+2026-04-08 11:38:22,056 - web_auto_test - INFO - 按钮6：文本='上传提货凭证', class='css-1s5lla0 ant-btn ant-btn-link'
+2026-04-08 11:38:22,066 - web_auto_test - INFO - 按钮7：文本='删除本次提货', class='css-1s5lla0 ant-btn ant-btn-default'
+2026-04-08 11:38:22,073 - web_auto_test - INFO - 按钮8：文本='上传文件', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:38:22,082 - web_auto_test - INFO - 按钮9：文本='', class='ant-modal-close'
+2026-04-08 11:38:22,090 - web_auto_test - INFO - 按钮10：文本='', class='css-1s5lla0 ant-btn ant-btn-default'
+2026-04-08 11:38:22,090 - web_auto_test - ERROR - ❌ 点击提交按钮失败：所有定位方法都失败，未找到提交按钮
+2026-04-08 11:38:22,219 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_check_page_submit_failure_20260408_113822.png
+2026-04-08 11:38:22,262 - web_auto_test - INFO - ✅ 上传成功，提示：
+2026-04-08 11:38:22,263 - web_auto_test - INFO - ✅ 上传提货委托书成功，已设置吨数为5吨
+2026-04-08 11:38:22,263 - web_auto_test - INFO - 📌 返回提货详情页面
+2026-04-08 11:38:23,334 - web_auto_test - WARNING - ⚠️ 普通点击失败，尝试使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:38:23,378 - web_auto_test - INFO - ✅ 使用JavaScript点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:38:23,400 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:38:23,934 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:38:23,990 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:38:23,991 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:38:24,052 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:38:24,053 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:38:24,066 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:38:24,066 - web_auto_test - INFO - ✅ 重新搜索订单成功
+2026-04-08 11:38:24,525 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:38:24,548 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:38:24,549 - web_auto_test - INFO - 📌 查看批次汇总列表和货物明细
+2026-04-08 11:38:24,549 - web_auto_test - INFO - 📋 获取批次汇总列表记录
+2026-04-08 11:38:25,619 - web_auto_test - INFO - ✅ 找到2条批次记录
+2026-04-08 11:38:25,619 - web_auto_test - INFO - 📌 验证批次列表的约定提货信息
+2026-04-08 11:38:25,630 - web_auto_test - INFO - 批次记录文本：01 2026-04-08
+约定提货1个商品，共计2.000吨
+提货人：-- / --
+提货地址：-- / --
+实际提货人：-- / --
+实际提货地址：-- / --
+联系方式：-- / --
+身份证号：--
+车辆信息：-- / --
+收货人：-- / --
+收货地址：-- / --
+上传提货凭证
+2026-04-08 11:38:25,630 - web_auto_test - INFO - ✅ 从批次记录中获取到吨数：2.000吨
+2026-04-08 11:38:25,630 - web_auto_test - INFO - ✅ 批次记录中包含今天的日期：2026-04-08
+2026-04-08 11:38:25,630 - web_auto_test - INFO - ✅ 批次列表的约定提货信息验证通过
+2026-04-08 11:38:25,631 - web_auto_test - INFO - 📌 验证货物明细中的委托吨数
+2026-04-08 11:38:25,631 - web_auto_test - INFO - 📋 获取委托吨数
+2026-04-08 11:38:25,631 - web_auto_test - INFO - 📋 获取批次汇总列表记录
+2026-04-08 11:38:25,645 - web_auto_test - INFO - ✅ 找到2条批次记录
+2026-04-08 11:38:25,653 - web_auto_test - INFO - 📋 批次记录文本：01 2026-04-08
+约定提货1个商品，共计2.000吨
+提货人：-- / --
+提货地址：-- / --
+实际提货人：-- / --
+实际提货地址：-- / --
+联系方式：-- / --
+身份证号：--
+车辆信息：-- / --
+收货人：-- / --
+收货地址：-- / --
+上传提货凭证
+2026-04-08 11:38:25,653 - web_auto_test - INFO - ✅ 从批次记录中获取到委托吨数：2.000
+2026-04-08 11:38:25,653 - web_auto_test - INFO - ✅ 货物明细中的委托吨数验证通过
+2026-04-08 11:38:25,653 - web_auto_test - INFO - ✅ 验证约定信息写入结果
+2026-04-08 11:38:25,654 - web_auto_test - INFO - ✅ 用例14测试通过
+2026-04-08 11:38:27,897 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:38:28,603 - web_auto_test - INFO - ==================================================
+2026-04-08 11:38:28,603 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:38:28,603 - web_auto_test - INFO - ==================================================
+2026-04-08 11:38:28,606 - web_auto_test - INFO - ==================================================
+2026-04-08 11:38:28,606 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 11:38:28,606 - web_auto_test - INFO - ==================================================
+2026-04-08 11:38:29,305 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 11:38:29,305 - web_auto_test - INFO - 无头模式: False
+2026-04-08 11:38:29,306 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 11:38:29,306 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 11:38:30,751 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 60828f8f79138872cf67fe1b1aa4f8a9
+2026-04-08 11:38:30,778 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 11:38:30,779 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 11:38:30,780 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 11:38:30,780 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 11:38:30,780 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 11:38:30,780 - web_auto_test - INFO - ============================================================
+2026-04-08 11:38:30,780 - web_auto_test - INFO - 开始测试：提货信息核对 - 提货凭证上传后写入实际信息验证
+2026-04-08 11:38:30,780 - web_auto_test - INFO - ============================================================
+2026-04-08 11:38:30,780 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 11:38:46,149 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:38:46,397 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_113846.png
+2026-04-08 11:38:46,460 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 11:38:46,481 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 11:38:46,575 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 11:38:46,576 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 11:38:46,580 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 11:38:46,644 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 11:38:46,645 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 11:38:46,646 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 11:38:46,660 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 11:38:46,666 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 11:38:46,704 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 11:38:46,764 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 11:38:48,765 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 11:38:59,286 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 11:38:59,293 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 11:38:59,300 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 11:38:59,301 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 11:38:59,301 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 11:39:10,882 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//span[@class='menu-title' and text()='提货管理']")
+2026-04-08 11:39:11,021 - web_auto_test - INFO - ✅ 成功进入提货管理页面
+2026-04-08 11:39:11,663 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[contains(@placeholder, '请输入订单编号')]")
+2026-04-08 11:39:11,712 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[contains(@placeholder, '请输入订单编号')]")中输入文本: SO232601210002
+2026-04-08 11:39:11,712 - web_auto_test - INFO - 📝 在提货管理页面输入订单号搜索：SO232601210002
+2026-04-08 11:39:11,759 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span/text()='查 询']")
+2026-04-08 11:39:11,759 - web_auto_test - INFO - 🔍 点击搜索按钮
+2026-04-08 11:39:12,010 - web_auto_test - INFO - ✅ 搜索成功，找到订单：SO232601210002
+2026-04-08 11:39:12,022 - web_auto_test - INFO - ✅ 找到订单号SO232601210002对应的div元素
+2026-04-08 11:39:12,038 - web_auto_test - INFO - ✅ 找到订单SO232601210002对应的行元素<tr>
+2026-04-08 11:39:12,046 - web_auto_test - INFO - ✅ 成功提取真实pickup_id：14357
+2026-04-08 11:39:12,046 - web_auto_test - INFO - ✅ 已获取真实pickup_id：14357
+2026-04-08 11:39:12,047 - web_auto_test - INFO - 📌 进入提货详情页面
+2026-04-08 11:39:12,121 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//tr[contains(@data-row-key, '14357')]//button[.//span/text()='详情']")
+2026-04-08 11:39:12,145 - web_auto_test - INFO - ✅ 成功进入提货单详情页（pickup_id: 14357）
+2026-04-08 11:39:12,145 - web_auto_test - INFO - 📌 上传提货凭证，填写实际提货信息并提交
+2026-04-08 11:39:12,145 - web_auto_test - INFO - 📤 开始上传提货凭证
+2026-04-08 11:39:13,294 - web_auto_test - WARNING - ⚠️  鼠标移入上传提货凭证按钮失败：'NoneType' object has no attribute 'sleep'，尝试直接上传
+2026-04-08 11:39:13,295 - web_auto_test - WARNING - ⚠️  未找到单据正常上传选项：WebDriverWait.until() got an unexpected keyword argument 'timeout'，继续执行
+2026-04-08 11:39:23,820 - web_auto_test - ERROR - ❌ 上传文件失败：Message: 未找到文件上传输入框
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:39:23,910 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\upload_file_failed_20260408_113923.png
+2026-04-08 11:39:23,910 - web_auto_test - INFO - 📝 设置实际提货信息
+2026-04-08 11:39:26,911 - web_auto_test - WARNING - ⚠️  设置提货时间失败：WebDriverWait.until() got an unexpected keyword argument 'timeout'
+2026-04-08 11:39:28,911 - web_auto_test - INFO - 尝试定位提交按钮（方法1）：//button[@class='css-1s5lla0 ant-btn ant-btn-primary' and .//span[text()='提 交']]
+2026-04-08 11:39:39,446 - web_auto_test - WARNING - 定位提交按钮失败（方法1）：Message: 未找到提交按钮（方法1）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:39:39,446 - web_auto_test - INFO - 尝试定位提交按钮（方法2）：//button[contains(@class, 'css-1s5lla0') and .//span[text()='提 交']]
+2026-04-08 11:39:50,000 - web_auto_test - WARNING - 定位提交按钮失败（方法2）：Message: 未找到提交按钮（方法2）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:39:50,001 - web_auto_test - INFO - 尝试定位提交按钮（方法3）：//button[.//span[text()='提 交']]
+2026-04-08 11:40:00,523 - web_auto_test - WARNING - 定位提交按钮失败（方法3）：Message: 未找到提交按钮（方法3）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:40:00,526 - web_auto_test - INFO - 尝试定位提交按钮（方法4）：//button[contains(text(), '提 交')]
+2026-04-08 11:40:11,059 - web_auto_test - WARNING - 定位提交按钮失败（方法4）：Message: 未找到提交按钮（方法4）
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 11:40:11,073 - web_auto_test - INFO - 页面上找到8个按钮
+2026-04-08 11:40:11,093 - web_auto_test - INFO - 按钮1：文本='', class='ant-tabs-tab-remove'
+2026-04-08 11:40:11,106 - web_auto_test - INFO - 按钮2：文本='', class='ant-tabs-tab-remove'
+2026-04-08 11:40:11,117 - web_auto_test - INFO - 按钮3：文本='', class='ant-tabs-tab-remove'
+2026-04-08 11:40:11,127 - web_auto_test - INFO - 按钮4：文本='生成提货委托书', class='css-1s5lla0 ant-btn ant-btn-default'
+2026-04-08 11:40:11,136 - web_auto_test - INFO - 按钮5：文本='上传提货委托书', class='css-1s5lla0 ant-btn ant-btn-primary ant-popover-open'
+2026-04-08 11:40:11,148 - web_auto_test - INFO - 按钮6：文本='上传提货凭证', class='css-1s5lla0 ant-btn ant-btn-link'
+2026-04-08 11:40:11,158 - web_auto_test - INFO - 按钮7：文本='删除本次提货', class='css-1s5lla0 ant-btn ant-btn-default'
+2026-04-08 11:40:11,167 - web_auto_test - INFO - 按钮8：文本='上传文件', class='css-1s5lla0 ant-btn ant-btn-primary'
+2026-04-08 11:40:11,168 - web_auto_test - ERROR - ❌ 点击提交按钮失败：所有定位方法都失败，未找到提交按钮
+2026-04-08 11:40:11,295 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_check_page_submit_failure_20260408_114011.png
+2026-04-08 11:40:11,295 - web_auto_test - WARNING - ⚠️  验证上传成功提示失败：WebDriverWait.until() got an unexpected keyword argument 'timeout'
+2026-04-08 11:40:11,295 - web_auto_test - INFO - ✅ 上传提货凭证成功
+2026-04-08 11:40:14,296 - web_auto_test - INFO - ✅ 上传成功，等待页面返回详情页并刷新
+2026-04-08 11:40:14,296 - web_auto_test - INFO - 📌 查看批次汇总列表和货物明细
+2026-04-08 11:40:14,296 - web_auto_test - INFO - 📋 获取批次汇总列表记录
+2026-04-08 11:40:14,316 - web_auto_test - INFO - ✅ 找到2条批次记录
+2026-04-08 11:40:14,316 - web_auto_test - INFO - 📌 验证批次列表的实际提货信息
+2026-04-08 11:40:14,324 - web_auto_test - INFO - 📋 批次记录信息：01 2026-04-08
+约定提货1个商品，共计2.000吨
+提货人：-- / --
+提货地址：-- / --
+实际提货人：-- / --
+实际提货地址：-- / --
+联系方式：-- / --
+身份证号：--
+车辆信息：-- / --
+收货人：-- / --
+收货地址：-- / --
+上传提货凭证
+2026-04-08 11:40:14,325 - web_auto_test - INFO - ✅ 批次列表的实际提货信息验证通过
+2026-04-08 11:40:14,325 - web_auto_test - INFO - 📌 验证货物明细中的实提吨数
+2026-04-08 11:40:14,347 - web_auto_test - INFO - ✅ 已提吨数：-
+2026-04-08 11:40:14,347 - web_auto_test - INFO - ✅ 货物明细中的实提吨数验证通过
+2026-04-08 11:40:14,347 - web_auto_test - INFO - 📌 测试通过后删除本次提货，还原测试环境
+2026-04-08 11:40:14,347 - web_auto_test - INFO - 🗑️  开始删除当前页面的提货记录
+2026-04-08 11:40:16,348 - web_auto_test - INFO - 🔍 开始查找删除本次提货按钮
+2026-04-08 11:40:16,355 - web_auto_test - INFO - 📋 找到8个按钮
+2026-04-08 11:40:16,383 - web_auto_test - INFO - ✅ 找到删除本次提货按钮
+2026-04-08 11:40:16,391 - web_auto_test - INFO - ✅ 删除本次提货按钮可见
+2026-04-08 11:40:17,395 - web_auto_test - INFO - 📌 尝试使用JavaScript点击删除按钮
+2026-04-08 11:40:17,414 - web_auto_test - INFO - ✅ 成功点击删除本次提货按钮
+2026-04-08 11:40:17,990 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[.//span[text()='确认删除']]")
+2026-04-08 11:40:17,990 - web_auto_test - INFO - 📌 确认删除提货记录
+2026-04-08 11:40:21,014 - web_auto_test - INFO - ✅ 提货记录删除成功，订单状态已还原
+2026-04-08 11:40:21,015 - web_auto_test - INFO - ✅ 成功删除本次提货，测试环境已还原
+2026-04-08 11:40:21,015 - web_auto_test - INFO - ✅ 用例15测试通过
+2026-04-08 11:40:23,292 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 11:40:24,015 - web_auto_test - INFO - ==================================================
+2026-04-08 11:40:24,016 - web_auto_test - INFO - 测试函数结束
+2026-04-08 11:40:24,017 - web_auto_test - INFO - ==================================================

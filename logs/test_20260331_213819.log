@@ -1,0 +1,622 @@
+2026-03-31 21:38:19,416 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-03-31 21:38:19,530 - web_auto_test - INFO - ============================================================
+2026-03-31 21:38:19,530 - web_auto_test - INFO - 测试环境初始化：production
+2026-03-31 21:38:19,530 - web_auto_test - INFO - 当前使用：正式环境
+2026-03-31 21:38:19,530 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-03-31 21:38:19,530 - web_auto_test - INFO - ============================================================
+2026-03-31 21:38:19,793 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:19,794 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:19,794 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:19,794 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:19,794 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:19,794 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:19,794 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:19,794 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:22,867 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:22,871 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:22,871 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:22,871 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:22,871 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:23,052 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:23,052 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:23,052 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:23,052 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:23,053 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:23,053 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:23,054 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:23,055 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:26,022 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:26,023 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:26,023 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:26,023 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:26,024 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:26,061 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:26,061 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:26,061 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:26,061 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:26,061 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:26,061 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:26,061 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:26,062 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:28,952 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:28,954 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:28,954 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:28,954 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:28,954 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:28,990 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:28,990 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:28,990 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:28,990 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:28,991 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:28,991 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:28,991 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:28,991 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:31,868 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:31,869 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:31,869 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:31,869 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:31,869 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:40,021 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:40,021 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:40,022 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:40,022 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:40,022 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:40,022 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:40,022 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:40,023 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:42,926 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:42,930 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:42,930 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:42,931 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:42,932 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:42,968 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:42,968 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:42,968 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:42,968 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:42,968 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:42,968 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:42,968 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:42,968 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:45,885 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:45,890 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:45,890 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:45,891 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:45,891 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:45,929 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:45,929 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:45,929 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:45,929 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:45,929 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:45,929 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:45,930 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:45,930 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:48,811 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:48,813 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:48,813 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:48,813 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:48,813 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:56,994 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:56,994 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:56,994 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:56,994 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:56,994 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:56,994 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:56,994 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:56,994 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-03-31 21:38:59,905 - web_auto_test - ERROR - 驱动版本不匹配！Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+解决方案：1. 确认本地chrome驱动版本和浏览器版本一致（比如Chrome 120对应驱动120版本）
+          2. 检查本地驱动路径是否正确：./drivers/chromedriver.exe
+          3. 下载对应版本驱动：ChromeDriver镜像(https://npm.taobao.org/mirrors/chromedriver/)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\conftest.py", line 203, in driver
+    driver = webdriver.Chrome(service=service, options=options)  # 创建Chrome驱动
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 56, in __init__
+    super().__init__(
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 208, in __init__
+    self.start_session(capabilities)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 292, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7dddf3045+14585]
+	chromedriver!GetHandleVerifier [0x7ff7dddf30b0+145f0]
+	chromedriver!(No symbol) [0x7ff7ddb5db7d]
+	chromedriver!(No symbol) [0x7ff7ddb9eb12]
+	chromedriver!(No symbol) [0x7ff7ddb99f69]
+	chromedriver!(No symbol) [0x7ff7ddbee681]
+	chromedriver!(No symbol) [0x7ff7ddbedee6]
+	chromedriver!(No symbol) [0x7ff7ddba9a18]
+	chromedriver!(No symbol) [0x7ff7ddbaa8f3]
+	chromedriver!GetHandleVerifier [0x7ff7de0fac5d+31c19d]
+	chromedriver!GetHandleVerifier [0x7ff7de0f536d+3168ad]
+	chromedriver!GetHandleVerifier [0x7ff7de117d8a+3392ca]
+	chromedriver!GetHandleVerifier [0x7ff7dde0f445+30985]
+	chromedriver!GetHandleVerifier [0x7ff7dde184dc+39a1c]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc634+1db74]
+	chromedriver!GetHandleVerifier [0x7ff7dddfc7e6+1dd26]
+	chromedriver!GetHandleVerifier [0x7ff7ddde1387+28c7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-03-31 21:38:59,907 - web_auto_test - WARNING - 驱动没初始化成功，不需要关闭
+2026-03-31 21:38:59,907 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:59,907 - web_auto_test - INFO - 测试函数结束
+2026-03-31 21:38:59,907 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:59,942 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:59,943 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-03-31 21:38:59,943 - web_auto_test - INFO - ==================================================
+2026-03-31 21:38:59,943 - web_auto_test - INFO - 浏览器类型: chrome
+2026-03-31 21:38:59,943 - web_auto_test - INFO - 无头模式: False
+2026-03-31 21:38:59,943 - web_auto_test - INFO - 使用自定义临时目录：C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\temp
+2026-03-31 21:38:59,944 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-03-31 21:38:59,944 - web_auto_test - INFO - 用selenium原生创建浏览器驱动

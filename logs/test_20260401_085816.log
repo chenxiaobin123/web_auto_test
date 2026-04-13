@@ -1,0 +1,23 @@
+2026-04-01 08:58:16,935 - web_auto_test - INFO - 🎉 启动Web自动化测试执行器
+2026-04-01 08:58:16,948 - web_auto_test - INFO - 📋 解析到的参数: Namespace(mode='specific', env='production', browser='chrome', headless=False, test_file='tests/test_ai_intelligent_add_page.py', no_email=False)
+2026-04-01 08:58:16,948 - web_auto_test - INFO - 测试环境: production
+2026-04-01 08:58:16,948 - web_auto_test - INFO - 项目根目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test
+2026-04-01 08:58:16,949 - web_auto_test - INFO - 测试用例目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests
+2026-04-01 08:58:16,949 - web_auto_test - INFO - 测试报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports
+2026-04-01 08:58:16,949 - web_auto_test - INFO - Allure结果目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results
+2026-04-01 08:58:16,949 - web_auto_test - INFO - Allure报告目录: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report
+2026-04-01 08:58:16,952 - web_auto_test - INFO - ✅ 测试目录结构已创建完成
+2026-04-01 08:58:16,952 - web_auto_test - INFO - 📢 选择模式: 运行指定测试
+2026-04-01 08:58:16,952 - web_auto_test - INFO - 🚀 开始执行指定测试: tests/test_ai_intelligent_add_page.py
+2026-04-01 08:58:16,952 - web_auto_test - INFO - 测试环境: production
+2026-04-01 09:36:43,360 - web_auto_test - INFO - 🏁 指定测试执行完成，成功，退出码: 0
+2026-04-01 09:36:43,360 - web_auto_test - INFO - 📝 准备生成Allure报告，路径: D:\allure\allure-2.33.0\bin\allure.bat
+2026-04-01 09:36:43,360 - web_auto_test - INFO - ✅ Allure可执行文件存在
+2026-04-01 09:36:43,360 - web_auto_test - INFO - 📝 执行命令: D:\allure\allure-2.33.0\bin\allure.bat generate C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-results -o C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report --clean
+2026-04-01 09:36:53,098 - web_auto_test - INFO - ✅ Allure报告生成成功！
+2026-04-01 09:36:53,098 - web_auto_test - INFO - 📧 开始发送测试报告邮件
+2026-04-01 09:36:53,103 - web_auto_test - INFO - 📦 准备打包Allure报告到: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-04-01 09:36:53,525 - web_auto_test - INFO - ✅ Allure报告已打包: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-04-01 09:36:53,526 - web_auto_test - INFO - 📤 发送测试报告: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\reports\allure-report.zip
+2026-04-01 09:36:55,244 - web_auto_test - INFO - ✅ 测试报告邮件发送成功！
+2026-04-01 09:36:55,244 - web_auto_test - INFO - 🎯 测试执行器完成，退出码: 0

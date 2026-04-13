@@ -1,0 +1,165 @@
+[32mINFO    [0m web_auto_test:conftest.py:82 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:83 开始创建浏览器驱动（本地驱动+selenium原生）
+[32mINFO    [0m web_auto_test:conftest.py:84 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:92 浏览器类型: chrome
+[32mINFO    [0m web_auto_test:conftest.py:93 无头模式: False
+[32mINFO    [0m web_auto_test:conftest.py:147 尝试使用本地驱动路径：./drivers/chromedriver.exe
+[32mINFO    [0m web_auto_test:conftest.py:191 用selenium原生创建浏览器驱动
+[32mINFO    [0m web_auto_test:conftest.py:202 chrome浏览器驱动创建成功（原生模式），会话ID: dd1058c1d11d5f6f67d1b2cf532f420b
+[32mINFO    [0m web_auto_test:conftest.py:207 浏览器已最大化
+[32mINFO    [0m web_auto_test:conftest.py:214 隐式等待时间设置为: 10秒（元素没找到时，最多等10秒）
+[32mINFO    [0m web_auto_test:login_page.py:39 初始化金塑E管家登录页面类
+[32mINFO    [0m web_auto_test:login_page.py:45 登录页URL已加载：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:global_access_page.py:56 初始化全局访问页面类
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:102 登录用户：手机号=18016788526
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:107 ✅ 打开登录页：https://eom.jinsubao.cn/user/login
+[32mINFO    [0m web_auto_test:login_page.py:172 已成功切换到密码登录选项卡
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:111 ✅ 切换到密码登录模式
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+[32mINFO    [0m web_auto_test:login_page.py:185 ✅ 输入手机号: 18016788526
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+[32mINFO    [0m web_auto_test:base_page.py:127 ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+[32mINFO    [0m web_auto_test:login_page.py:191 ✅ 输入密码: ********
+[32mINFO    [0m web_auto_test:login_page.py:52 开始执行勾选同意条款流程
+[32mINFO    [0m web_auto_test:login_page.py:59 同意条款区域已成功显示
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('id', 'basic_deal')
+[32mINFO    [0m web_auto_test:login_page.py:88 通过input元素勾选同意条款成功
+[32mINFO    [0m web_auto_test:login_page.py:236 ✅ 登录按钮点击成功
+[32mINFO    [0m web_auto_test:login_page.py:201 🔍 检查是否有多企业选择弹窗...
+[32mINFO    [0m web_auto_test:login_page.py:205 ✅ 检测到多企业选择弹窗
+[32mINFO    [0m web_auto_test:login_page.py:213 ✅ 已选择第一个企业
+[32mINFO    [0m web_auto_test:base_page.py:317 ✅ 页面加载完成
+[32mINFO    [0m web_auto_test:base_page.py:53 ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+[32mINFO    [0m web_auto_test:global_access_page.py:85 ✅ 当前处于工作台
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:64 ✅ 登录成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:67 当前页面标题: 金塑E管家 - 工作台
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:68 当前页面URL: https://eom.jinsubao.cn/dashboard
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:71 🔄 从销售订单入口打开AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:76 打开后页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:77 打开后页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:502 ============================================================
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:503 开始测试：上传文件后显示及移除验证
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:504 ============================================================
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:128 🔄 从销售订单入口打开AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:131    调用open_ai_intelligent_record_page方法...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:133    open_ai_intelligent_record_page方法执行完成
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:136    验证页面是否为AI智能录单页面...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:149    页面验证完成
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:156    最终页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:157    最终页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:511 当前页面标题: 金塑E管家 - AI智能录单
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:512 当前页面URL: https://eom.jinsubao.cn/ai-order-input
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:516 上传测试文件: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\test_files\test_order.png
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:528 ✅ 文件存在
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:536 1. 尝试点击上传文件图标...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:538 ✅ 点击上传文件图标成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:542 2. 验证上传弹窗是否显示...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:544 ✅ 上传弹窗显示成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:549 3. 尝试点击文件选择图标...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:552 ✅ 点击文件选择图标成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:558 4. 尝试上传文件...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:560 ✅ 文件上传成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:564 5. 尝试点击确定按钮...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:566 ✅ 点击确定按钮成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:581 文件显示状态: True
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:604 移除按钮可见状态: True
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:613 ✅ 点击移除文件按钮成功
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:623 开始验证文件是否已移除...
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:637 ✅ 检查1 - 图片元素已移除 (异常: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+)
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:648 ✅ 检查2 - 文件名已移除 (异常: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+)
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:659 ✅ 检查3 - 文件容器已移除 (异常: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+)
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:670 ✅ 检查4 - 移除按钮已移除 (异常: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b07729c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6b049a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6b01fdb2d]
+	chromedriver!(No symbol) [0x7ff6b0256b9e]
+	chromedriver!(No symbol) [0x7ff6b0256eac]
+	chromedriver!(No symbol) [0x7ff6b02a6fe7]
+	chromedriver!(No symbol) [0x7ff6b02a3b9b]
+	chromedriver!(No symbol) [0x7ff6b0249298]
+	chromedriver!(No symbol) [0x7ff6b024a183]
+	chromedriver!GetHandleVerifier [0x7ff6b079de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6b0798588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6b07b9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6b04b6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6b04bfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6b04a3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6b04a37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6b0487e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+)
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:679 ✅ 检查5 - is_file_displayed返回False
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:683 文件元素检查结果: 找到 0 个文件相关元素
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:696 ✅ 文件成功移除
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:701 ✅ 用例6测试通过
+[32mINFO    [0m web_auto_test:test_ai_intelligent_add_page.py:182 🧹 执行测试后清理...
+[32mINFO    [0m web_auto_test:conftest.py:257 chrome浏览器驱动已正常关闭（原生模式），会话ID: dd1058c1d11d5f6f67d1b2cf532f420b
+[32mINFO    [0m web_auto_test:conftest.py:263 ==================================================
+[32mINFO    [0m web_auto_test:conftest.py:264 测试函数结束
+[32mINFO    [0m web_auto_test:conftest.py:265 ==================================================

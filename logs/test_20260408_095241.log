@@ -1,0 +1,180 @@
+2026-04-08 09:52:41,876 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 09:52:41,958 - web_auto_test - INFO - ============================================================
+2026-04-08 09:52:41,958 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 09:52:41,958 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:52:41,958 - web_auto_test - INFO - ============================================================
+2026-04-08 09:52:42,197 - web_auto_test - INFO - ==================================================
+2026-04-08 09:52:42,197 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 09:52:42,197 - web_auto_test - INFO - ==================================================
+2026-04-08 09:52:42,912 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 09:52:42,912 - web_auto_test - INFO - 无头模式: False
+2026-04-08 09:52:42,913 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 09:52:42,914 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 09:52:44,370 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: a87222b040b28261ff1028e411aba059
+2026-04-08 09:52:44,392 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 09:52:44,393 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 09:52:44,393 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 09:52:44,393 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:52:44,416 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 09:52:44,417 - web_auto_test - INFO - 📱 开始登录，用户手机号：18016788526
+2026-04-08 09:52:50,991 - web_auto_test - INFO - ✅ 打开登录页面：https://erpdm.jinsubao.cn/user/login
+2026-04-08 09:53:01,502 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:53:01,738 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_095301.png
+2026-04-08 09:53:01,811 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 09:53:01,824 - web_auto_test - INFO - ✅ 切换到密码登录模式
+2026-04-08 09:53:01,829 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 09:53:01,929 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 09:53:01,929 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 09:53:01,934 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 09:53:01,998 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 09:53:01,998 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 09:53:01,998 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 09:53:02,010 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 09:53:02,018 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 09:53:02,060 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 09:53:02,118 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 09:53:04,120 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 09:53:14,689 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 09:53:14,693 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 09:53:14,699 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 09:53:14,699 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 09:53:15,700 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 09:53:15,759 - web_auto_test - INFO - 🔹 点击左侧「采销关联」按钮
+2026-04-08 09:53:16,524 - web_auto_test - INFO - ✅ 订单编号输入框已加载
+2026-04-08 09:53:16,524 - web_auto_test - INFO - ✅ 成功进入采销关联页面，页面加载完成
+2026-04-08 09:53:16,525 - web_auto_test - INFO - ✅ 进入采销关联页面成功
+2026-04-08 09:53:16,635 - web_auto_test - INFO - 🔹 点击「重置」按钮，清空所有筛选条件
+2026-04-08 09:53:19,022 - web_auto_test - INFO - 🔹 点击「查询」按钮，执行筛选
+2026-04-08 09:53:24,693 - web_auto_test - INFO - ✅ 提取表格数据完成，共11行
+2026-04-08 09:53:24,693 - web_auto_test - INFO - ✅ 列表页面加载成功，共11条数据
+2026-04-08 09:53:24,693 - web_auto_test - INFO - 重置所有选择
+2026-04-08 09:53:37,459 - web_auto_test - INFO - ✅ 提取表格数据完成，共11行
+2026-04-08 09:53:37,459 - web_auto_test - INFO - 🔍 总共获取到 11 行数据
+2026-04-08 09:53:37,459 - web_auto_test - INFO - 🔍 表格数据：[{'列1': '', '列2': '', '列3': '', '列4': '', '列5': '', '列6': '', '列7': '', '列8': '', '列9': '', '列10': '', '列11': '', '列12': '', '列13': '', '列14': '', '列15': '', '列16': '', '列17': '', '列18': '', '列19': ''}, {'列1': '', '列2': 'SO232602030001', '列3': '2025-09-28-提货', '列4': 'PP', '列5': '抚顺石化-T30S', '列6': '10.000\n( 已关联：0.000 未关联：10.000 )', '列7': '￥1.00(含税)', '列8': '￥10.00', '列9': '2025-09-28', '列10': '超管2', '列11': '福建金塑宝供应链有限公司:619', '列12': '现货', '列13': '款到发货', '列14': '待上传', '列15': '未收款', '列16': '待提货', '列17': '未开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232602030002', '列3': '2025-09-28-提货', '列4': 'PP', '列5': '抚顺石化-T30S', '列6': '10.000\n( 已关联：0.000 未关联：10.000 )', '列7': '￥1.00(含税)', '列8': '￥10.00', '列9': '2026-02-03', '列10': '超管2', '列11': '福建金塑宝供应链有限公司:619', '列12': '现货', '列13': '款到发货', '列14': '待上传', '列15': '未收款', '列16': '待提货', '列17': '未开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232602030004', '列3': '2025-09-28-提货', '列4': 'PP', '列5': '抚顺石化-T30S', '列6': '10.000\n( 已关联：0.000 未关联：10.000 )', '列7': '￥1.00(含税)', '列8': '￥10.00', '列9': '2026-02-03', '列10': '超管2', '列11': '福建金塑宝供应链有限公司:619', '列12': '现货', '列13': '款到发货', '列14': '待上传', '列15': '未收款', '列16': '已全部提货*', '列17': '未开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232602030003', '列3': '2025-09-28-提货', '列4': 'PP', '列5': '抚顺石化-T30S', '列6': '10.000\n( 已关联：0.000 未关联：10.000 )', '列7': '￥1.00(含税)', '列8': '￥10.00', '列9': '2026-02-03', '列10': '超管2', '列11': '福建金塑宝供应链有限公司:619', '列12': '现货', '列13': '款到发货', '列14': '待上传', '列15': '未收款', '列16': '待提货', '列17': '未开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232509040007', '列3': '2025-09-29-提货', '列4': 'SBS', '列5': '意大利Franplast-Franprene A FA 2970B', '列6': '1015.000\n( 已关联：10.000 未关联：1005.000 )', '列7': '￥15.00(含税)', '列8': '￥15225.00', '列9': '2025-09-04', '列10': '超管2', '列11': '厦门金塑得财务管理有限公司:1269', '列12': '现货', '列13': '款到发货', '列14': '已上传', '列15': '已结清', '列16': '待提货', '列17': '已全部开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232509280001', '列3': '2025-10-05-货转', '列4': 'SBS', '列5': '美国科腾-D1118K', '列6': '15.000\n( 已关联：14.565 未关联：0.435 )', '列7': '￥20.00(含税)', '列8': '￥300.00', '列9': '2025-09-28', '列10': '超管2', '列11': '福建金塑宝供应链有限公司:703', '列12': '现货', '列13': '款到发货', '列14': '已上传', '列15': '已结清', '列16': '已全部货转*', '列17': '已全部开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232509290001', '列3': '2025-10-06-发货\n2025-10-13-收货', '列4': '', '列5': '意大利Franplast-Franprene A FA 2970B', '列6': '20.000\n( 已关联：10.000 未关联：10.000 )', '列7': '￥15.00(含税)', '列8': '￥300.00', '列9': '', '列10': '', '列11': '福建金塑宝供应链有限公司:590', '列12': '现货', '列13': '款到发货', '列14': '已上传*', '列15': '已结清*', '列16': '已全部收货', '列17': '已全部开票*', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232510090001', '列3': '2025-10-10-发货\n2025-10-10-收货', '列4': 'SBS', '列5': '美国科腾-D1118K', '列6': '152.000\n( 已关联：10.000 未关联：142.000 )', '列7': '￥20.00(含税)', '列8': '￥3040.00', '列9': '2025-10-09', '列10': '超管2', '列11': '盛虹石化集团有限公司:1149', '列12': '现货', '列13': '款到发货', '列14': '已上传*', '列15': '已结清*', '列16': '已部分收货*', '列17': '已全部开票*', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232510100002', '列3': '2025-10-17-提货', '列4': 'SBS', '列5': '美国科腾-D1118K', '列6': '152.000\n( 已关联：20.000 未关联：132.000 )', '列7': '￥20.00(含税)', '列8': '￥3040.00', '列9': '2025-10-10', '列10': '超管2', '列11': '福建金塑宝供应链有限公司:549', '列12': '现货', '列13': '款到发货', '列14': '已上传', '列15': '已结清', '列16': '已全部提货', '列17': '已全部开票', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}, {'列1': '', '列2': 'SO232510100003', '列3': '2025-10-17-提货', '列4': 'SBS', '列5': '美国科腾-D1118K', '列6': '152.000\n( 已关联：0.000 未关联：152.000 )', '列7': '￥20.00(含税)', '列8': '￥3040.00', '列9': '2025-10-10', '列10': '张嘻嘻', '列11': '福建金塑宝供应链有限公司:703', '列12': '现货', '列13': '款到发货', '列14': '已上传*', '列15': '已结清*', '列16': '已部分提货*', '列17': '已全部开票*', '列18': '线下录入', '列19': '生成采购订单\n关联已有采购'}]
+2026-04-08 09:53:37,460 - web_auto_test - INFO - 尝试选择 3 行
+2026-04-08 09:53:37,467 - web_auto_test - INFO - 找到 11 行数据
+2026-04-08 09:53:48,198 - web_auto_test - INFO - 成功选择了 2 行
+2026-04-08 09:53:48,268 - web_auto_test - INFO - ✅ 点击批量生成采购按钮
+2026-04-08 09:53:49,270 - web_auto_test - INFO - 🔍 检查批量生成采购页面是否加载完成
+2026-04-08 09:53:49,272 - web_auto_test - INFO - ✅ URL包含关键字，当前URL: https://erpdm.jinsubao.cn/batch-generation-procurement?ids=28821,28822
+2026-04-08 09:53:49,273 - web_auto_test - INFO - ============================================================
+2026-04-08 09:53:49,273 - web_auto_test - INFO - 📝 开始测试：用例16 - 批量生成采购 - 下拉列表新增弹窗验证
+2026-04-08 09:53:49,273 - web_auto_test - INFO - ============================================================
+2026-04-08 09:53:49,273 - web_auto_test - INFO - 🔍 检查批量生成采购页面是否加载完成
+2026-04-08 09:53:49,275 - web_auto_test - INFO - ✅ URL包含关键字，当前URL: https://erpdm.jinsubao.cn/batch-generation-procurement?ids=28821,28822
+2026-04-08 09:53:59,782 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@id='form_item_szyCustomerSupplier_typeList']")
+2026-04-08 09:54:00,026 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@id='form_item_szyCustomerSupplier_typeLis_20260408_095359.png
+2026-04-08 09:54:00,027 - web_auto_test - WARNING - ⚠️ 使用定位器 ('xpath', "//input[@id='form_item_szyCustomerSupplier_typeList']") 失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 09:54:10,562 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[@id='form_item_szyCustomerSupplier_typeList']/ancestor::div[contains(@class, 'ant-select-selector')]")
+2026-04-08 09:54:10,677 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[@id='form_item_szyCustomerSupplier_typeLis_20260408_095410.png
+2026-04-08 09:54:10,677 - web_auto_test - WARNING - ⚠️ 使用定位器 ('xpath', "//input[@id='form_item_szyCustomerSupplier_typeList']/ancestor::div[contains(@class, 'ant-select-selector')]") 失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 09:54:21,213 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_szyCustomerSupplier_typeList']]")
+2026-04-08 09:54:21,340 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//div[contains(@class, 'ant-select') and .//input[_20260408_095421.png
+2026-04-08 09:54:21,340 - web_auto_test - WARNING - ⚠️ 使用定位器 ('xpath', "//div[contains(@class, 'ant-select') and .//input[@id='form_item_szyCustomerSupplier_typeList']]") 失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 09:54:31,847 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//input[contains(@placeholder, '供应商名称') or contains(@name, 'supplier') or contains(@id, 'supplier')]")
+2026-04-08 09:54:31,956 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//input[contains(@placeholder, '供应商名称') or contain_20260408_095431.png
+2026-04-08 09:54:31,956 - web_auto_test - WARNING - ⚠️ 使用定位器 ('xpath', "//input[contains(@placeholder, '供应商名称') or contains(@name, 'supplier') or contains(@id, 'supplier')]") 失败: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f23429c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6f206a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6f1dcdb2d]
+	chromedriver!(No symbol) [0x7ff6f1e26b9e]
+	chromedriver!(No symbol) [0x7ff6f1e26eac]
+	chromedriver!(No symbol) [0x7ff6f1e76fe7]
+	chromedriver!(No symbol) [0x7ff6f1e73b9b]
+	chromedriver!(No symbol) [0x7ff6f1e19298]
+	chromedriver!(No symbol) [0x7ff6f1e1a183]
+	chromedriver!GetHandleVerifier [0x7ff6f236de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6f2368588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6f2389d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6f2086785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6f208facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6f2073634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6f20737e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6f2057e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 09:54:31,956 - web_auto_test - ERROR - ❌ supplier_dropdown_add_modal - 未预期的错误：无法找到供应商输入框
+Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_purchase_batch_generate.py", line 312, in _execute_with_enhanced_error_handling
+    return test_func()
+           ^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_purchase_batch_generate.py", line 1138, in <lambda>
+    lambda: self._test_supplier_dropdown_add_modal(),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\tests\test_purchase_batch_generate.py", line 1150, in _test_supplier_dropdown_add_modal
+    self.batch_generate_page.click_supplier_name_select()
+  File "C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\purchase_batch_generate_page.py", line 1033, in click_supplier_name_select
+    raise Exception("无法找到供应商输入框")
+Exception: 无法找到供应商输入框
+2026-04-08 09:54:32,041 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\supplier_dropdown_add_modal_unexpected_error_20260408_095431.png
+2026-04-08 09:54:32,165 - web_auto_test - INFO - 🧹 开始执行测试后清理操作...
+2026-04-08 09:54:32,174 - web_auto_test - INFO - ✅ 测试清理操作完成
+2026-04-08 09:54:34,599 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 09:54:35,375 - web_auto_test - INFO - ==================================================
+2026-04-08 09:54:35,375 - web_auto_test - INFO - 测试函数结束
+2026-04-08 09:54:35,376 - web_auto_test - INFO - ==================================================

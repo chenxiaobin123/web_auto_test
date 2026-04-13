@@ -29,6 +29,7 @@ if not (valid_user and valid_user.get('phone') and valid_user.get('password')):
     logger.warning(f"⚠️  config.yaml中test_data.login.valid_user配置不完整！当前读取到：{valid_user}")
 
 
+@pytest.mark.nondestructive  # 加上这个标记，避免测试被跳过
 class TestDepartmentManagement:
     """成员与部门核心测试类（包含7条端到端测试用例）"""
     driver: WebDriver
@@ -333,7 +334,7 @@ class TestDepartmentManagement:
                 self.dept_page.click_move_up_option()
                 self.logger.info(f"✅ 已执行部门上移操作：{dept_name}")
                 time.sleep(2)
-                
+                self.driver.find_element(By.TAG_NAME, "body").click()
                 self.logger.info(f"   重新鼠标移入部门【{dept_name}】并点击操作图标")
                 self.dept_page.hover_and_click_action_icon(dept_name)
             except Exception as e:

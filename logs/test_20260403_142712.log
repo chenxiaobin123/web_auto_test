@@ -1,0 +1,5 @@
+2026-04-03 14:27:12,913 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-03 14:27:12,947 - web_auto_test - INFO - ============================================================
+2026-04-03 14:27:12,947 - web_auto_test - INFO - 测试环境：production
+2026-04-03 14:27:12,947 - web_auto_test - INFO - Base URL: https://eom.jinsubao.cn/user/login
+2026-04-03 14:27:12,947 - web_auto_test - INFO - ============================================================

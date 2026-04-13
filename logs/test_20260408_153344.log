@@ -1,0 +1,101 @@
+2026-04-08 15:33:44,723 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-08 15:33:44,801 - web_auto_test - INFO - ============================================================
+2026-04-08 15:33:44,801 - web_auto_test - INFO - 测试环境：staging
+2026-04-08 15:33:44,801 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-08 15:33:44,801 - web_auto_test - INFO - ============================================================
+2026-04-08 15:33:44,968 - web_auto_test - INFO - ==================================================
+2026-04-08 15:33:44,969 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-08 15:33:44,969 - web_auto_test - INFO - ==================================================
+2026-04-08 15:33:45,654 - web_auto_test - INFO - 浏览器类型: chrome
+2026-04-08 15:33:45,654 - web_auto_test - INFO - 无头模式: False
+2026-04-08 15:33:45,655 - web_auto_test - INFO - 尝试使用本地驱动路径：./drivers/chromedriver.exe
+2026-04-08 15:33:45,655 - web_auto_test - INFO - 用selenium原生创建浏览器驱动
+2026-04-08 15:33:47,101 - web_auto_test - INFO - chrome浏览器驱动创建成功，会话ID: 3b311a27a58461b59dd425dbd94bbfe2
+2026-04-08 15:33:47,139 - web_auto_test - INFO - 浏览器已最大化
+2026-04-08 15:33:47,141 - web_auto_test - INFO - 隐式等待时间设置为: 10秒
+2026-04-08 15:33:47,141 - web_auto_test - INFO - 初始化金塑E管家登录页面类
+2026-04-08 15:33:47,142 - web_auto_test - INFO - 登录页URL已加载：https://erpdm.jinsubao.cn/user/login
+2026-04-08 15:33:47,142 - web_auto_test - INFO - 初始化全局访问页面类
+2026-04-08 15:33:47,142 - web_auto_test - INFO - 🔍 验证测试配置...
+2026-04-08 15:33:47,143 - web_auto_test - INFO - 当前登录用户数据：手机号=18016788526，密码=x9245733
+2026-04-08 15:34:10,318 - web_auto_test - ERROR - ❌ 超时未找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 15:34:10,581 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\element_not_found_xpath_//*[@id='rc-tabs-0-tab-/dashboard']/div_20260408_153410.png
+2026-04-08 15:34:10,653 - web_auto_test - INFO - 已成功切换到密码登录选项卡
+2026-04-08 15:34:10,672 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入手机号']")
+2026-04-08 15:34:10,763 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入手机号']")中输入文本: 18016788526
+2026-04-08 15:34:10,763 - web_auto_test - INFO - ✅ 输入手机号: 18016788526
+2026-04-08 15:34:10,768 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@placeholder='请输入密码']")
+2026-04-08 15:34:10,833 - web_auto_test - INFO - ✅ 在元素('xpath', "//input[@placeholder='请输入密码']")中输入文本: x9245733
+2026-04-08 15:34:10,834 - web_auto_test - INFO - ✅ 输入密码: ********
+2026-04-08 15:34:10,834 - web_auto_test - INFO - 开始执行勾选同意条款流程
+2026-04-08 15:34:10,846 - web_auto_test - INFO - 同意条款区域已成功显示
+2026-04-08 15:34:10,852 - web_auto_test - INFO - ✅ 成功找到元素: ('id', 'basic_deal')
+2026-04-08 15:34:10,891 - web_auto_test - INFO - 通过input元素勾选同意条款成功
+2026-04-08 15:34:10,953 - web_auto_test - INFO - ✅ 登录按钮点击成功
+2026-04-08 15:34:12,954 - web_auto_test - INFO - 🔍 检查是否有多企业选择弹窗...
+2026-04-08 15:34:23,484 - web_auto_test - INFO - ℹ️  未检测到多企业选择弹窗，跳过企业选择
+2026-04-08 15:34:23,491 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 15:34:23,497 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//*[@id='rc-tabs-0-tab-/dashboard']/div")
+2026-04-08 15:34:23,497 - web_auto_test - INFO - ✅ 当前处于工作台
+2026-04-08 15:34:23,497 - web_auto_test - INFO - ✅ 账号18016788526登录成功，已进入工作台
+2026-04-08 15:34:24,498 - web_auto_test - INFO - ✅ 登录成功
+2026-04-08 15:34:24,498 - web_auto_test - INFO - 📌 导航到销售订单管理页面
+2026-04-08 15:34:24,561 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//li[@data-menu-id='SalesOrderTable']")
+2026-04-08 15:34:24,561 - web_auto_test - INFO - ✅ 点击销售订单菜单（定位器：('xpath', "//li[@data-menu-id='SalesOrderTable']")）
+2026-04-08 15:34:27,670 - web_auto_test - INFO - ✅ 页面加载完成
+2026-04-08 15:34:27,670 - web_auto_test - INFO - ✅ 成功进入销售订单管理页面
+2026-04-08 15:34:27,671 - web_auto_test - INFO - ✅ 进入销售订单管理页面成功
+2026-04-08 15:34:27,671 - web_auto_test - INFO - ============================================================
+2026-04-08 15:34:27,671 - web_auto_test - INFO - 📝 开始测试：用例7 - 联系人 - 选择客户后默认带入验证
+2026-04-08 15:34:27,671 - web_auto_test - INFO - ============================================================
+2026-04-08 15:34:28,673 - web_auto_test - INFO - 📌 进入新建销售订单页面
+2026-04-08 15:34:28,673 - web_auto_test - INFO - 📌 点击新增订单按钮
+2026-04-08 15:34:28,769 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span[text()='新增订单']]")
+2026-04-08 15:34:31,770 - web_auto_test - INFO - ✅ 点击新增订单按钮成功
+2026-04-08 15:34:34,770 - web_auto_test - INFO - 📍 选择客户：新增客户测试
+2026-04-08 15:34:34,770 - web_auto_test - INFO - 📌 选择客户：新增客户测试
+2026-04-08 15:34:34,924 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//div[contains(@class, 'ant-select') and .//span[contains(text(), '请选择客户')]] | //input[@placeholder='请选择客户']")
+2026-04-08 15:34:37,932 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[contains(@class, 'ant-modal') and .//div[contains(text(), '选择客户')]]")
+2026-04-08 15:34:37,946 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//div[text()='新增客户测试']/ancestor::tr//input[@type='radio']")
+2026-04-08 15:34:37,960 - web_auto_test - INFO - ✅ 点击客户 新增客户测试 的单选按钮成功，使用定位器：('xpath', "//div[text()='新增客户测试']/ancestor::tr//input[@type='radio']")
+2026-04-08 15:34:39,061 - web_auto_test - INFO - ✅ 点击元素: ('xpath', "//button[contains(@class, 'ant-btn-primary') and .//span[text()='确 认']]")
+2026-04-08 15:34:41,062 - web_auto_test - INFO - ✅ 点击确认按钮成功
+2026-04-08 15:34:43,064 - web_auto_test - INFO - 📍 验证联系人字段值
+2026-04-08 15:34:43,083 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_contact'] | //div[contains(text(), '联系人')]/following::input[1]")
+2026-04-08 15:34:43,117 - web_auto_test - INFO - ✅ 获取联系人值：测试
+2026-04-08 15:34:43,118 - web_auto_test - INFO - 📍 验证联系方式字段值
+2026-04-08 15:34:43,125 - web_auto_test - INFO - ✅ 成功找到元素: ('xpath', "//input[@id='form_item_phone'] | //div[contains(text(), '联系方式')]/following::input[1]")
+2026-04-08 15:34:43,130 - web_auto_test - INFO - ✅ 获取联系方式值：18016788522
+2026-04-08 15:34:43,130 - web_auto_test - INFO - 📌 点击取消按钮
+2026-04-08 15:34:53,666 - web_auto_test - ERROR - ❌ 元素不可点击或未找到: ('xpath', "//button[contains(@class, 'ant-btn-default') and .//span/text()='取消编辑']")
+2026-04-08 15:34:53,746 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_failed_xpath_//button[contains(@class, 'ant-btn-default') and ._20260408_153453.png
+2026-04-08 15:34:53,747 - web_auto_test - ERROR - ❌ 点击取消按钮失败：Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6456229c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff64534a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6450adb2d]
+	chromedriver!(No symbol) [0x7ff645106b9e]
+	chromedriver!(No symbol) [0x7ff645106eac]
+	chromedriver!(No symbol) [0x7ff645156fe7]
+	chromedriver!(No symbol) [0x7ff645153b9b]
+	chromedriver!(No symbol) [0x7ff6450f9298]
+	chromedriver!(No symbol) [0x7ff6450fa183]
+	chromedriver!GetHandleVerifier [0x7ff64564de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff645648588+313348]
+	chromedriver!GetHandleVerifier [0x7ff645669d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff645366785+31545]
+	chromedriver!GetHandleVerifier [0x7ff64536facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff645353634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6453537e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff645337e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff92e97374+14]
+	ntdll!RtlUserThreadStart [0x7fff943fcc91+21]
+
+2026-04-08 15:34:53,825 - web_auto_test - INFO - 📸 截图已保存: C:\Users\Administrator\PycharmProjects\PythonProject\web_auto_test\pages\../screenshots\click_cancel_failure_20260408_153453.png
+2026-04-08 15:34:55,827 - web_auto_test - INFO - ✅ 测试用例 用例7 执行成功
+2026-04-08 15:34:55,827 - web_auto_test - INFO - 🧹 开始清理测试数据...
+2026-04-08 15:34:55,827 - web_auto_test - INFO - ✅ 测试数据清理完成
+2026-04-08 15:34:58,276 - web_auto_test - INFO - chrome浏览器驱动已正常关闭
+2026-04-08 15:34:58,987 - web_auto_test - INFO - ==================================================
+2026-04-08 15:34:58,987 - web_auto_test - INFO - 测试函数结束
+2026-04-08 15:34:58,987 - web_auto_test - INFO - ==================================================

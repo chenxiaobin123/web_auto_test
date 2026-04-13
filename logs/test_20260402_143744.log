@@ -1,0 +1,13 @@
+2026-04-02 14:37:44,665 - web_auto_test - INFO - webdriver-manager 已启用，自动管理驱动版本
+2026-04-02 14:37:44,697 - web_auto_test - INFO - ============================================================
+2026-04-02 14:37:44,697 - web_auto_test - INFO - 测试环境初始化：staging
+2026-04-02 14:37:44,697 - web_auto_test - INFO - 当前使用：预发环境
+2026-04-02 14:37:44,698 - web_auto_test - INFO - Base URL: https://erpdm.jinsubao.cn/user/login
+2026-04-02 14:37:44,698 - web_auto_test - INFO - ============================================================
+2026-04-02 14:37:44,756 - web_auto_test - INFO - ==================================================
+2026-04-02 14:37:44,756 - web_auto_test - INFO - 开始创建浏览器驱动（本地驱动+selenium原生）
+2026-04-02 14:37:44,757 - web_auto_test - INFO - ==================================================
+2026-04-02 14:37:45,470 - web_auto_test - INFO - 浏览器类型: firefox
+2026-04-02 14:37:45,471 - web_auto_test - INFO - 无头模式: False
+2026-04-02 14:37:45,472 - web_auto_test - WARNING - 本地驱动不存在或路径错误：./drivers/geckodriver.exe
+2026-04-02 14:37:45,472 - web_auto_test - INFO - 尝试使用webdriver-manager自动管理驱动版本
